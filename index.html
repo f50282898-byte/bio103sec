@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSS103BT Second Exam Master Bank — JUST</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Institutional Header -->
+    <header class="portal-header">
+      <div class="container header-inner">
+        <div class="header-titles">
+          <div class="institution-kicker">Jordan University of Science and Technology (JUST) &middot; Department of Biotechnology &amp; Biological Sciences</div>
+          <h1 class="portal-title">General Biology (HSS103BT) &mdash; Second Exam Master Bank</h1>
+        </div>
+        <div class="header-meta">
+          <span class="meta-item">Scope: Ch 10 (10.1&ndash;10.5), Ch 12, Ch 13, Ch 14 (14.1&ndash;14.3)</span>
+          <span class="meta-sep">|</span>
+          <span class="meta-item">Total Verified Items: <strong id="meta-total-count">340</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Always-Visible 30/30 Mastery & Readiness Top Strip -->
+    <section class="readiness-strip" aria-label="30/30 Mastery and Readiness Tracker">
+      <div class="container">
+        <div class="readiness-bar-row">
+          <div class="readiness-primary">
+            <span class="readiness-label">30/30 Exam Readiness:</span>
+            <strong id="readiness-percent" class="readiness-percent">0.0%</strong>
+            <span id="readiness-projected" class="readiness-projected">(Projected: 0.0 / 30)</span>
+          </div>
+
+          <div class="readiness-meter-wrap" aria-hidden="true">
+            <div id="readiness-meter-fill" class="readiness-meter-fill" style="width: 0%;"></div>
+          </div>
+
+          <div class="readiness-actions">
+            <button type="button" id="top-mistakes-jump-btn" class="btn btn-subtle">
+              Mistakes Bank (<span id="top-mistakes-count">0</span>)
+            </button>
+            <button type="button" id="toggle-breakdown-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="readiness-breakdown-panel">
+              Breakdown
+            </button>
+          </div>
+        </div>
+
+        <div id="storage-warning-banner" class="inline-notice inline-notice-warn hidden" role="status"></div>
+
+        <!-- Expandable Readiness Breakdown Table -->
+        <div id="readiness-breakdown-panel" class="breakdown-panel hidden">
+          <div class="breakdown-weights">
+            <div class="weight-cell">
+              <span class="weight-title">70% Bank Coverage &amp; Mastery</span>
+              <strong id="weight-coverage-val">0.0 / 70.0</strong>
+              <span id="weight-coverage-sub" class="weight-sub">0 of 340 mastered</span>
+            </div>
+            <div class="weight-cell">
+              <span class="weight-title">20% Zero-Mistakes Clearance</span>
+              <strong id="weight-clearance-val">0.0 / 20.0</strong>
+              <span id="weight-clearance-sub" class="weight-sub">0 unresolved mistakes</span>
+            </div>
+            <div class="weight-cell">
+              <span class="weight-title">10% Mock Exam Proof</span>
+              <strong id="weight-mock-val">0.0 / 10.0</strong>
+              <span id="weight-mock-sub" class="weight-sub">Mocks best avg: 0.0 / 30</span>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="academic-table" id="readiness-chapter-table">
+              <thead>
+                <tr>
+                  <th>Chapter</th>
+                  <th>Total</th>
+                  <th>Mastered</th>
+                  <th>Unresolved Mistakes</th>
+                  <th>Remaining</th>
+                  <th>Mastery %</th>
+                </tr>
+              </thead>
+              <tbody id="readiness-chapter-tbody"></tbody>
+            </table>
+          </div>
+
+          <div id="readiness-remaining-line" class="remaining-summary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary Mode Navigation -->
+    <nav class="mode-nav" aria-label="Application Modes">
+      <div class="container mode-nav-inner">
+        <button type="button" class="mode-tab active" data-mode="practice" id="nav-tab-practice">
+          Mode 1: Practice Bank
+        </button>
+        <button type="button" class="mode-tab" data-mode="mock" id="nav-tab-mock">
+          Mode 2: Official Mock Exams (1&ndash;3)
+        </button>
+        <button type="button" class="mode-tab" data-mode="mistakes" id="nav-tab-mistakes">
+          Mode 3: Unified Mistakes Bank (<span id="nav-mistakes-count">0</span>)
+        </button>
+        <button type="button" class="mode-tab" data-mode="settings" id="nav-tab-settings">
+          Settings &amp; Data Safety
+        </button>
+      </div>
+    </nav>
+
+    <!-- Inline Mode-Switch Confirmation Guard (for active unsubmitted Mock Exam) -->
+    <div id="mode-switch-guard" class="container hidden">
+      <div class="inline-guard-box" role="alertdialog" aria-labelledby="guard-message">
+        <span id="guard-message">Active Mock Exam in progress &mdash; leave and discard current attempt?</span>
+        <div class="guard-actions">
+          <button type="button" id="guard-confirm-btn" class="btn btn-danger">Discard &amp; Switch</button>
+          <button type="button" id="guard-cancel-btn" class="btn btn-secondary">Stay in Exam</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="container main-workspace">
+
+      <!-- MODE 1: CATEGORIZED PRACTICE BANK -->
+      <section id="view-practice" class="mode-view" aria-labelledby="nav-tab-practice">
+        <div class="panel-header-bar">
+          <h2 class="section-heading">Categorized Practice Bank</h2>
+          <p class="section-subtitle">Immediate academic feedback with Arabic + English explanations and &lt;15-second shortcuts.</p>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group">
+            <label for="practice-chapter-filter">Chapter:</label>
+            <select id="practice-chapter-filter" class="form-control">
+              <option value="all">All Chapters (340)</option>
+              <option value="10">Chapter 10 &mdash; Cell Respiration (90)</option>
+              <option value="12">Chapter 12 &mdash; Mitosis &amp; Cell Cycle (85)</option>
+              <option value="13">Chapter 13 &mdash; Meiosis &amp; Sexual Cycles (85)</option>
+              <option value="14">Chapter 14 &mdash; Mendelian Genetics (80)</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="practice-type-filter">Question Type:</label>
+            <select id="practice-type-filter" class="form-control">
+              <option value="all">All Types</option>
+              <option value="past_exam">Past JUST Exams Only</option>
+              <option value="figure">Real Figure Questions Only</option>
+              <option value="calculation">Calculations &amp; Genetics Problems</option>
+              <option value="conceptual_trap">Conceptual &amp; Traps</option>
+            </select>
+          </div>
+
+          <div class="filter-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="practice-unattempted-toggle">
+              <span>Unattempted Only</span>
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" id="practice-reshuffle-btn" class="btn btn-secondary">Reshuffle Session</button>
+          </div>
+        </div>
+
+        <div id="practice-empty-state" class="empty-state-box hidden">
+          <p id="practice-empty-text">No questions match the current filters.</p>
+          <button type="button" id="practice-reset-filters-btn" class="btn btn-primary">Reset Filters</button>
+        </div>
+
+        <div id="practice-question-workspace">
+          <div class="session-nav-bar">
+            <div class="session-counter">
+              <span id="practice-counter-text">Question 1 of 340</span>
+            </div>
+            <div class="session-jump-controls">
+              <label for="practice-jump-input">Jump to #:</label>
+              <input type="number" id="practice-jump-input" class="form-control jump-input" min="1" value="1">
+              <button type="button" id="practice-jump-btn" class="btn btn-secondary">Go</button>
+            </div>
+          </div>
+
+          <article id="practice-card" class="question-card">
+            <div class="question-meta-row" id="practice-meta-row"></div>
+            <div class="question-stem" id="practice-question-stem" dir="ltr"></div>
+            <div class="figure-box hidden" id="practice-figure-box"></div>
+            <div class="options-list" id="practice-options-list" dir="ltr"></div>
+            <div class="feedback-panel hidden" id="practice-feedback-panel" dir="rtl"></div>
+          </article>
+
+          <div class="pager-bar">
+            <button type="button" id="practice-prev-btn" class="btn btn-secondary">&larr; Previous</button>
+            <button type="button" id="practice-next-btn" class="btn btn-primary">Next &rarr;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODE 2: OFFICIAL MOCK EXAMS (1-3) -->
+      <section id="view-mock" class="mode-view hidden" aria-labelledby="nav-tab-mock">
+        <!-- Mock Selector Subview -->
+        <div id="mock-selector-subview">
+          <div class="panel-header-bar">
+            <h2 class="section-heading">Official Full Mock Exams (Exams 1, 2, 3)</h2>
+            <p class="section-subtitle">Each exam contains exactly 30 questions following the JUST Second Exam blueprint: 9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14.</p>
+          </div>
+
+          <div class="mock-options-bar">
+            <label class="checkbox-label">
+              <input type="checkbox" id="mock-timer-toggle" checked>
+              <span>Enable official 40-minute countdown timer (auto-submits at 00:00)</span>
+            </label>
+          </div>
+
+          <div id="mock-exam-cards" class="mock-list"></div>
+        </div>
+
+        <!-- Active Mock Exam Subview -->
+        <div id="mock-active-subview" class="hidden">
+          <div class="mock-exam-topbar">
+            <div class="mock-topbar-left">
+              <strong id="mock-active-title">Official Mock Exam 1</strong>
+              <span class="meta-sep">|</span>
+              <span id="mock-active-progress">Question 1 of 30</span>
+            </div>
+            <div class="mock-topbar-right">
+              <span id="mock-timer-display" class="timer-readout">40:00</span>
+              <button type="button" id="mock-flag-btn" class="btn btn-secondary">Flag for Review</button>
+              <button type="button" id="mock-submit-btn" class="btn btn-primary" dir="auto">&#1573;&#1606;&#1607;&#1575;&#1569; &#1608;&#1578;&#1587;&#1604;&#1610;&#1605; &#1575;&#1604;&#1575;&#1605;&#1578;&#1581;&#1575;&#1606; (Submit Exam)</button>
+            </div>
+          </div>
+
+          <div class="mock-layout-grid">
+            <aside class="mock-palette-panel" aria-label="Question Navigator">
+              <div class="palette-title">Question Navigator (1&ndash;30)</div>
+              <div id="mock-palette-grid" class="palette-grid"></div>
+              <div class="palette-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-current"></span> Current</span>
+                <span class="legend-item"><span class="legend-swatch swatch-answered"></span> Answered</span>
+                <span class="legend-item"><span class="legend-swatch swatch-flagged"></span> Flagged</span>
+              </div>
+            </aside>
+
+            <div class="mock-question-area">
+              <article id="mock-question-card" class="question-card">
+                <div class="question-meta-row" id="mock-meta-row"></div>
+                <div class="question-stem" id="mock-question-stem" dir="ltr"></div>
+                <div class="figure-box hidden" id="mock-figure-box"></div>
+                <div class="options-list" id="mock-options-list" dir="ltr"></div>
+              </article>
+
+              <div class="pager-bar">
+                <button type="button" id="mock-prev-btn" class="btn btn-secondary">&larr; Previous</button>
+                <button type="button" id="mock-next-btn" class="btn btn-primary">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post-Exam Review Subview -->
+        <div id="mock-review-subview" class="hidden">
+          <div class="review-header-bar">
+            <div>
+              <h2 id="mock-review-title" class="section-heading">Mock Exam Review</h2>
+              <p id="mock-review-summary-line" class="section-subtitle"></p>
+            </div>
+            <div class="review-header-actions">
+              <button type="button" id="mock-back-to-list-btn" class="btn btn-secondary">&larr; Back to Mock Exams</button>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="academic-table" id="mock-review-chapter-table">
+              <thead>
+                <tr>
+                  <th>Chapter</th>
+                  <th>Score</th>
+                  <th>Out Of</th>
+                  <th>Accuracy %</th>
+                </tr>
+              </thead>
+              <tbody id="mock-review-chapter-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="filter-toolbar review-filter-bar">
+            <div class="filter-group">
+              <span>Review Filter:</span>
+              <button type="button" id="mock-review-filter-all" class="btn btn-primary">All 30 Questions</button>
+              <button type="button" id="mock-review-filter-wrong" class="btn btn-secondary">Wrong Answers Only</button>
+            </div>
+          </div>
+
+          <div id="mock-review-list" class="review-questions-list"></div>
+        </div>
+      </section>
+
+      <!-- MODE 3: UNIFIED MISTAKES BANK -->
+      <section id="view-mistakes" class="mode-view hidden" aria-labelledby="nav-tab-mistakes">
+        <div class="panel-header-bar">
+          <h2 class="section-heading">Unified Mistakes Bank &mdash; Mastery Loop</h2>
+          <p class="section-subtitle">Every wrong or unanswered question from Practice Bank and Mock Exams appears here until answered correctly.</p>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group">
+            <label for="mistakes-chapter-filter">Filter Chapter:</label>
+            <select id="mistakes-chapter-filter" class="form-control">
+              <option value="all">All Chapters</option>
+              <option value="10">Chapter 10</option>
+              <option value="12">Chapter 12</option>
+              <option value="13">Chapter 13</option>
+              <option value="14">Chapter 14</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" id="mistakes-start-btn" class="btn btn-primary">Start / Reshuffle Mistakes Drill</button>
+          </div>
+
+          <div class="filter-group">
+            <span id="mistakes-total-label" class="meta-label"></span>
+          </div>
+        </div>
+
+        <div id="mistakes-zero-state" class="empty-state-box empty-state-success hidden" dir="rtl">
+          <p class="arabic-banner-title" id="mistakes-zero-text">&#1578;&#1605; &#1573;&#1578;&#1602;&#1575;&#1606; &#1580;&#1605;&#1610;&#1593; &#1575;&#1604;&#1571;&#1587;&#1574;&#1604;&#1577; &mdash; &#1604;&#1575; &#1578;&#1608;&#1580;&#1583; &#1571;&#1582;&#1591;&#1575;&#1569; &#1605;&#1578;&#1576;&#1602;&#1610;&#1577; (0 Mistakes)</p>
+        </div>
+
+        <div id="mistakes-chapter-empty-state" class="empty-state-box hidden">
+          <p id="mistakes-chapter-empty-text">No unresolved mistakes in this chapter.</p>
+          <button type="button" id="mistakes-show-all-btn" class="btn btn-secondary">Show All Chapters</button>
+        </div>
+
+        <div id="mistakes-drill-workspace" class="hidden">
+          <div class="session-nav-bar">
+            <div class="session-counter">
+              <span id="mistakes-counter-text">Question 1 of 1</span>
+            </div>
+          </div>
+
+          <div id="mistakes-mastered-banner" class="mastery-banner hidden" dir="rtl"></div>
+
+          <article id="mistakes-card" class="question-card">
+            <div class="question-meta-row" id="mistakes-meta-row"></div>
+            <div class="question-stem" id="mistakes-question-stem" dir="ltr"></div>
+            <div class="figure-box hidden" id="mistakes-figure-box"></div>
+            <div class="options-list" id="mistakes-options-list" dir="ltr"></div>
+            <div class="feedback-panel hidden" id="mistakes-feedback-panel" dir="rtl"></div>
+          </article>
+
+          <div class="pager-bar">
+            <button type="button" id="mistakes-prev-btn" class="btn btn-secondary">&larr; Previous</button>
+            <button type="button" id="mistakes-next-btn" class="btn btn-primary">Next &rarr;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODE 4: SETTINGS & DATA SAFETY -->
+      <section id="view-settings" class="mode-view hidden" aria-labelledby="nav-tab-settings">
+        <div class="panel-header-bar">
+          <h2 class="section-heading">Settings &amp; Data Safety</h2>
+          <p class="section-subtitle">Back up your mastery progress, restore from a saved JSON file, or permanently reset all local progress.</p>
+        </div>
+
+        <div class="settings-stack">
+          <div class="settings-box">
+            <h3 class="settings-title">Export Progress JSON</h3>
+            <p class="settings-desc">Download a complete snapshot of your mastered questions, unresolved mistakes, mock best scores, and last mock reviews.</p>
+            <button type="button" id="settings-export-btn" class="btn btn-primary">Export Progress JSON</button>
+          </div>
+
+          <div class="settings-box">
+            <h3 class="settings-title">Import Progress JSON</h3>
+            <p class="settings-desc">Restore progress from a previously exported <code>hss103bt_progress_*.json</code> file. All IDs and scores are validated automatically.</p>
+            <div class="import-row">
+              <input type="file" id="settings-import-input" accept=".json,application/json" class="form-control-file">
+            </div>
+            <div id="settings-import-status" class="inline-notice hidden" role="status"></div>
+          </div>
+
+          <div class="settings-box settings-box-danger">
+            <h3 class="settings-title">Reset All Progress</h3>
+            <p class="settings-desc">Permanently clear all mastered questions, Unified Mistakes Bank items, Mock Exam scores/reviews, and active timers from this browser.</p>
+            <button type="button" id="settings-reset-step1-btn" class="btn btn-danger">Reset All Progress</button>
+
+            <div id="settings-reset-step2" class="inline-guard-box hidden">
+              <span>Are you sure? This will permanently erase all saved progress and reset Readiness to 0.0%.</span>
+              <div class="guard-actions">
+                <button type="button" id="settings-reset-confirm-btn" class="btn btn-danger">Confirm Permanent Reset</button>
+                <button type="button" id="settings-reset-cancel-btn" class="btn btn-secondary">Cancel</button>
+              </div>
+            </div>
+
+            <div id="settings-reset-status" class="inline-notice hidden" role="status"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="portal-footer">
+      <div class="container footer-inner">
+        <span>HSS103BT Second Exam Master Bank &mdash; Jordan University of Science and Technology (JUST)</span>
+        <span>Local Browser Persistence (No Server Required)</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Click-to-Zoom Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox-modal hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <span id="lightbox-caption" class="lightbox-caption">Figure Preview</span>
+        <button type="button" id="lightbox-close-btn" class="btn btn-secondary lightbox-close-btn" aria-label="Close figure preview">&times;</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="Full resolution figure">
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
