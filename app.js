@@ -31,7 +31,15 @@
       navPractice: "Mode 1: Practice Bank",
       navMock: "Mode 2: Official Mock Exams (1\u20133)",
       navMistakesLabel: "Mode 3: Unified Mistakes Bank",
+      navStudy: "Study Guide (Ch 10)",
       navSettings: "Settings & Data Safety",
+      studyHeading: "Interactive Course Study Guide",
+      studySubtitle: "Complete slide-by-slide explanations in clear Arabic with Campbell English terminology, real figures, exam traps, and live topic quizzes synced with your Mistakes Bank.",
+      studySelectChapter: "Select Chapter:",
+      studyCh10Btn: "Chapter 10: Cellular Respiration (10.1\u201310.5)",
+      studyCh12Btn: "Chapter 12 (Soon)",
+      studyCh13Btn: "Chapter 13 (Soon)",
+      studyCh14Btn: "Chapter 14 (Soon)",
       guardMessage: "Active Mock Exam in progress \u2014 leave and discard current attempt?",
       guardConfirm: "Discard & Switch",
       guardCancel: "Stay in Exam",
@@ -125,7 +133,15 @@
       navPractice: "\u0627\u0644\u0648\u0636\u0639 1: \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628",
       navMock: "\u0627\u0644\u0648\u0636\u0639 2: \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 (1\u20133)",
       navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
+      navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u0634\u0627\u0628\u062a\u0631 10)",
       navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      studyHeading: "\u062f\u0644\u064a\u0644 \u0627\u0644\u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a \u0644\u0644\u0645\u0627\u062f\u0629",
+      studySubtitle: "\u0634\u0631\u062d \u0634\u0627\u0645\u0644 \u0633\u0644\u0627\u064a\u062f \u0628\u0633\u0644\u0627\u064a\u062f \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0648\u0627\u0636\u062d\u0629 \u0645\u0639 \u0645\u0635\u0637\u0644\u062d\u0627\u062a \u0643\u0627\u0645\u0628\u0644 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u060c \u0627\u0644\u0635\u0648\u0631 \u0627\u0644\u0623\u0635\u0644\u064a\u0629\u060c \u0641\u062e\u0627\u062e \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u060c \u0648\u0623\u0633\u0626\u0644\u0629 \u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0645\u0628\u0627\u0634\u0631\u0629 \u0628\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.",
+      studySelectChapter: "\u0627\u062e\u062a\u0631 \u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
+      studyCh10Btn: "\u0634\u0627\u0628\u062a\u0631 10: \u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a (10.1\u201310.5)",
+      studyCh12Btn: "\u0634\u0627\u0628\u062a\u0631 12 (\u0642\u0631\u064a\u0628\u0627\u064b)",
+      studyCh13Btn: "\u0634\u0627\u0628\u062a\u0631 13 (\u0642\u0631\u064a\u0628\u0627\u064b)",
+      studyCh14Btn: "\u0634\u0627\u0628\u062a\u0631 14 (\u0642\u0631\u064a\u0628\u0627\u064b)",
       guardMessage: "\u064a\u0648\u062c\u062f \u0627\u0645\u062a\u062d\u0627\u0646 \u062a\u062c\u0631\u064a\u0628\u064a \u0642\u064a\u062f \u0627\u0644\u062a\u0642\u062f\u064a\u0645 \u062d\u0627\u0644\u064a\u0627\u064b \u2014 \u0647\u0644 \u062a\u0631\u064a\u062f \u0627\u0644\u0645\u063a\u0627\u062f\u0631\u0629 \u0648\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629\u061f",
       guardConfirm: "\u0625\u0644\u063a\u0627\u0621 \u0648\u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644",
       guardCancel: "\u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646",
@@ -899,6 +915,11 @@
       answers: Object.create(null)
     },
 
+    study: {
+      activeChapter: 10,
+      answers: Object.create(null)
+    },
+
     status: {
       importFeedback: null,
       resetDone: false
@@ -1012,6 +1033,8 @@
       renderMockView();
     } else if (runtime.activeMode === "mistakes") {
       renderMistakesView();
+    } else if (runtime.activeMode === "study") {
+      renderStudyView();
     }
     refreshSettingsStatusMessages();
   }
@@ -1271,11 +1294,12 @@
     runtime.pendingModeSwitch = null;
     el("mode-switch-guard").classList.add("hidden");
 
-    var modes = ["practice", "mock", "mistakes", "settings"];
+    var modes = ["practice", "mock", "mistakes", "study", "settings"];
     for (var i = 0; i < modes.length; i++) {
       var m = modes[i];
       var view = el("view-" + m);
       var tab = el("nav-tab-" + m);
+      if (!view || !tab) continue;
       if (m === targetMode) {
         view.classList.remove("hidden");
         tab.classList.add("active");
@@ -1294,6 +1318,8 @@
       runtime.mistakes.index = 0;
       runtime.mistakes.answers = Object.create(null);
       renderMistakesView();
+    } else if (targetMode === "study") {
+      renderStudyView();
     }
   }
 
@@ -1993,7 +2019,523 @@
   }
 
   /* --------------------------------------------------------------------------
-   * Mode 4: Settings & Data Safety (Export / Import / Double-Confirm Reset)
+   * Mode 4: Interactive Study Guide (Modular Chapter Registry)
+   * ----------------------------------------------------------------------- */
+
+  function getStudyModule(chapterNum) {
+    var registry = root.STUDY_MODULES || {};
+    return registry[chapterNum] || registry[String(chapterNum)] || null;
+  }
+
+  function updateStudyChapterButtons() {
+    var btns = document.querySelectorAll(".study-ch-btn");
+    for (var i = 0; i < btns.length; i++) {
+      var btn = btns[i];
+      var ch = Number(btn.getAttribute("data-study-ch"));
+      var hasMod = Boolean(getStudyModule(ch));
+      if (ch === runtime.study.activeChapter) {
+        btn.className = "btn btn-primary study-ch-btn";
+      } else {
+        btn.className = "btn btn-secondary study-ch-btn";
+      }
+      btn.disabled = !hasMod && ch !== runtime.study.activeChapter;
+    }
+  }
+
+  function countMasteredInIds(idList) {
+    var set = Object.create(null);
+    for (var i = 0; i < runtime.state.masteredIds.length; i++) {
+      set[runtime.state.masteredIds[i]] = true;
+    }
+    var count = 0;
+    for (var j = 0; j < idList.length; j++) {
+      if (set[idList[j]]) count += 1;
+    }
+    return count;
+  }
+
+  function renderSingleStudyQuizItem(itemEl, q, idxInSub, totalInSub, onAnswered) {
+    clearNode(itemEl);
+    var ar = runtime.lang === "ar";
+
+    var metaRow = document.createElement("div");
+    metaRow.className = "question-meta-row";
+    buildMetaTags(metaRow, q);
+
+    var numTag = document.createElement("span");
+    numTag.className = "meta-tag";
+    numTag.textContent = (ar ? "\u0633\u0624\u0627\u0644 " : "Q ") + (idxInSub + 1) + " / " + totalInSub;
+    metaRow.insertBefore(numTag, metaRow.firstChild);
+    itemEl.appendChild(metaRow);
+
+    var stem = document.createElement("div");
+    stem.className = "question-stem";
+    stem.dir = "ltr";
+    stem.textContent = q.question;
+    itemEl.appendChild(stem);
+
+    if (q.imagePath) {
+      var figBox = document.createElement("div");
+      figBox.className = "figure-box";
+      renderFigureBox(figBox, q);
+      itemEl.appendChild(figBox);
+    }
+
+    var saved = runtime.study.answers[q.id];
+    if (!saved) {
+      saved = {
+        shuffledOptions: prepareShuffledOptions(q),
+        chosenText: null,
+        isCorrect: null
+      };
+      runtime.study.answers[q.id] = saved;
+    }
+
+    var optionsList = document.createElement("div");
+    optionsList.className = "options-list";
+    optionsList.dir = "ltr";
+    var letters = ["A", "B", "C", "D"];
+    var isLocked = saved.chosenText !== null;
+
+    for (var i = 0; i < saved.shuffledOptions.length; i++) {
+      (function (opt, optIdx) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.disabled = isLocked;
+
+        if (isLocked) {
+          if (opt.text === q.correctAnswerText) {
+            btn.classList.add("option-correct");
+          } else if (opt.text === saved.chosenText) {
+            btn.classList.add("option-wrong");
+          }
+        }
+
+        var lSpan = document.createElement("span");
+        lSpan.className = "option-letter";
+        lSpan.textContent = letters[optIdx] + ".";
+        btn.appendChild(lSpan);
+
+        var tSpan = document.createElement("span");
+        tSpan.className = "option-text";
+        tSpan.textContent = opt.text;
+        btn.appendChild(tSpan);
+
+        if (!isLocked) {
+          btn.addEventListener("click", function () {
+            var correct = gradeOption(q, opt.text);
+            saved.chosenText = opt.text;
+            saved.isCorrect = correct;
+            runtime.state = applyPracticeAnswer(runtime.state, q.id, correct);
+            persistCurrentState();
+            renderReadinessStrip();
+            renderSingleStudyQuizItem(itemEl, q, idxInSub, totalInSub, onAnswered);
+            if (typeof onAnswered === "function") {
+              onAnswered();
+            }
+          });
+        }
+
+        optionsList.appendChild(btn);
+      })(saved.shuffledOptions[i], i);
+    }
+    itemEl.appendChild(optionsList);
+
+    if (isLocked) {
+      if (!saved.isCorrect) {
+        var mNotice = document.createElement("div");
+        mNotice.className = "study-mistakes-notice";
+        mNotice.textContent = ar
+          ? "\u062a\u0645\u062a \u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0633\u0624\u0627\u0644 \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b \u0625\u0644\u0649 \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f."
+          : "Added automatically to Unified Mistakes Bank (\u062a\u0645\u062a \u0625\u0636\u0627\u0641\u0629 \u0627\u0644\u0633\u0624\u0627\u0644 \u0644\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621).";
+        itemEl.appendChild(mNotice);
+      }
+      var fb = document.createElement("div");
+      fb.className = "feedback-panel";
+      fb.dir = "rtl";
+      renderFeedbackPanel(fb, q, saved.chosenText, saved.isCorrect);
+      itemEl.appendChild(fb);
+    }
+  }
+
+  function renderStudyTopicQuiz(sub) {
+    var ar = runtime.lang === "ar";
+    var qIds = Array.isArray(sub.questionIds) ? sub.questionIds : [];
+    var resolved = [];
+    for (var i = 0; i < qIds.length; i++) {
+      if (runtime.byId[qIds[i]]) {
+        resolved.push(runtime.byId[qIds[i]]);
+      }
+    }
+
+    var box = document.createElement("div");
+    box.className = "study-quiz-box";
+    box.setAttribute("data-study-quiz", sub.id);
+
+    var header = document.createElement("div");
+    header.className = "study-quiz-header";
+
+    var title = document.createElement("h4");
+    title.className = "study-quiz-title";
+    title.textContent = ar
+      ? ("\u0627\u062e\u062a\u0628\u0631 \u0641\u0647\u0645\u0643 \u0641\u0648\u0631\u0627\u064b \u2014 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0628\u0646\u0643 \u0639\u0644\u0649 \u0647\u0630\u0647 \u0627\u0644\u0641\u0642\u0631\u0629 (" + resolved.length + " \u0633\u0624\u0627\u0644)")
+      : ("Live Topic Check \u2014 Matching Bank MCQs (" + resolved.length + " Questions)");
+    header.appendChild(title);
+
+    var statusSpan = document.createElement("span");
+    statusSpan.className = "study-quiz-status";
+    function updateStatus() {
+      var mastered = countMasteredInIds(qIds);
+      statusSpan.textContent = ar
+        ? ("\u0627\u0644\u0645\u064f\u062a\u0642\u064e\u0646: " + mastered + " / " + resolved.length)
+        : ("Mastered: " + mastered + " / " + resolved.length);
+    }
+    updateStatus();
+    header.appendChild(statusSpan);
+    box.appendChild(header);
+
+    var itemsWrap = document.createElement("div");
+    itemsWrap.className = "study-quiz-items";
+
+    for (var j = 0; j < resolved.length; j++) {
+      var itemEl = document.createElement("div");
+      itemEl.className = "study-quiz-item";
+      itemEl.setAttribute("data-qid", resolved[j].id);
+      renderSingleStudyQuizItem(itemEl, resolved[j], j, resolved.length, updateStatus);
+      itemsWrap.appendChild(itemEl);
+    }
+
+    box.appendChild(itemsWrap);
+    return box;
+  }
+
+  function renderStudyFigureCard(fig) {
+    var ar = runtime.lang === "ar";
+    var card = document.createElement("div");
+    card.className = "study-figure-card";
+
+    var figBox = document.createElement("div");
+    figBox.className = "figure-box";
+
+    var img = document.createElement("img");
+    img.className = "figure-img";
+    img.src = fig.imagePath;
+    img.alt = fig.figureRef;
+    img.addEventListener("click", function () {
+      openLightbox(fig.imagePath, fig.figureRef);
+    });
+    figBox.appendChild(img);
+
+    var capRow = document.createElement("div");
+    capRow.className = "figure-caption-row";
+    var refSpan = document.createElement("span");
+    refSpan.textContent = fig.figureRef;
+    capRow.appendChild(refSpan);
+    var hintSpan = document.createElement("span");
+    hintSpan.textContent = ar ? "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629 \u0644\u0644\u062a\u0643\u0628\u064a\u0631" : "Click image to enlarge";
+    capRow.appendChild(hintSpan);
+    figBox.appendChild(capRow);
+    card.appendChild(figBox);
+
+    var capAr = document.createElement("p");
+    capAr.className = "study-figure-caption-ar";
+    capAr.innerHTML = fig.captionAr;
+    card.appendChild(capAr);
+
+    if (Array.isArray(fig.breakdownPointers) && fig.breakdownPointers.length > 0) {
+      var ptrBox = document.createElement("div");
+      ptrBox.className = "study-pointers-box";
+      var ptrTitle = document.createElement("strong");
+      ptrTitle.textContent = "\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0634\u0643\u0644 \u0648\u0627\u0644\u0645\u0624\u0634\u0631\u0627\u062a:";
+      ptrBox.appendChild(ptrTitle);
+
+      var ul = document.createElement("ul");
+      ul.className = "study-pointers-list";
+      for (var p = 0; p < fig.breakdownPointers.length; p++) {
+        var li = document.createElement("li");
+        li.innerHTML = fig.breakdownPointers[p];
+        ul.appendChild(li);
+      }
+      ptrBox.appendChild(ul);
+      card.appendChild(ptrBox);
+    }
+
+    if (fig.trapsAndHack) {
+      var trapBox = document.createElement("div");
+      trapBox.className = "study-traps-box";
+      trapBox.innerHTML = fig.trapsAndHack;
+      card.appendChild(trapBox);
+    }
+
+    return card;
+  }
+
+  function renderStudyGoldenSummary(mod) {
+    var ar = runtime.lang === "ar";
+    var gs = mod.goldenSummary;
+    var box = document.createElement("section");
+    box.className = "study-golden-summary";
+    box.id = "study-golden-summary";
+
+    var header = document.createElement("div");
+    header.className = "study-golden-header";
+    var h3 = document.createElement("h3");
+    h3.className = "study-golden-title";
+    h3.innerHTML = gs.titleAr;
+    header.appendChild(h3);
+    box.appendChild(header);
+
+    var tableScroll = document.createElement("div");
+    tableScroll.className = "table-scroll";
+    var table = document.createElement("table");
+    table.className = "academic-table";
+    table.dir = "ltr";
+
+    var thead = document.createElement("thead");
+    var headRow = document.createElement("tr");
+    var headers = ar
+      ? ["Stage (\u0627\u0644\u0645\u0631\u062d\u0644\u0629)", "Eukaryotes", "Prokaryotes", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"]
+      : ["Stage", "Eukaryote Location", "Prokaryote Location", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"];
+    for (var h = 0; h < headers.length; h++) {
+      var th = document.createElement("th");
+      th.textContent = headers[h];
+      headRow.appendChild(th);
+    }
+    thead.appendChild(headRow);
+    table.appendChild(thead);
+
+    var tbody = document.createElement("tbody");
+    var allRows = gs.stageTableRows.concat([gs.totalSummaryRow]);
+    for (var r = 0; r < allRows.length; r++) {
+      var row = allRows[r];
+      var tr = document.createElement("tr");
+      if (r === allRows.length - 1) tr.className = "table-total-row";
+      var vals = [row.stage, row.eukLoc, row.prokLoc, row.directAtp, row.nadh, row.fadh2, row.co2, row.indirectAtp, row.totalAtp];
+      for (var c = 0; c < vals.length; c++) {
+        var td = document.createElement("td");
+        td.textContent = vals[c];
+        tr.appendChild(td);
+      }
+      tbody.appendChild(tr);
+    }
+    table.appendChild(tbody);
+    tableScroll.appendChild(table);
+    box.appendChild(tableScroll);
+
+    var grid = document.createElement("div");
+    grid.className = "study-summary-grid";
+
+    var ratiosPanel = document.createElement("div");
+    ratiosPanel.className = "study-summary-panel";
+    var rTitle = document.createElement("h4");
+    rTitle.textContent = "\u0627\u0644\u0646\u0651\u0650\u0633\u0628 \u0648\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0627\u062a \u0627\u0644\u062d\u0633\u0627\u0628\u064a\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629:";
+    ratiosPanel.appendChild(rTitle);
+    var rList = document.createElement("ul");
+    for (var ri = 0; ri < gs.keyRatiosHtml.length; ri++) {
+      var rli = document.createElement("li");
+      rli.innerHTML = gs.keyRatiosHtml[ri];
+      rList.appendChild(rli);
+    }
+    ratiosPanel.appendChild(rList);
+    grid.appendChild(ratiosPanel);
+
+    var trapsPanel = document.createElement("div");
+    trapsPanel.className = "study-summary-panel";
+    var tTitle = document.createElement("h4");
+    tTitle.textContent = "\u0623\u0634\u0647\u0631 \u0641\u062e\u0627\u062e \u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a JUST \u0641\u064a \u0634\u0627\u0628\u062a\u0631 10:";
+    trapsPanel.appendChild(tTitle);
+    var tList = document.createElement("ul");
+    for (var ti = 0; ti < gs.topTrapsHtml.length; ti++) {
+      var tli = document.createElement("li");
+      tli.innerHTML = gs.topTrapsHtml[ti];
+      tList.appendChild(tli);
+    }
+    trapsPanel.appendChild(tList);
+    grid.appendChild(trapsPanel);
+
+    box.appendChild(grid);
+
+    var ctaBar = document.createElement("div");
+    ctaBar.className = "study-cta-bar";
+    var ctaNote = document.createElement("span");
+    ctaNote.className = "meta-label";
+    ctaNote.textContent = ar
+      ? "\u062c\u0627\u0647\u0632 \u0644\u0644\u062a\u062f\u0631\u064a\u0628 \u0627\u0644\u0645\u0643\u062b\u0651\u0641 \u0639\u0644\u0649 \u062c\u0645\u064a\u0639 \u0623\u0633\u0626\u0644\u0629 \u0634\u0627\u0628\u062a\u0631 10 \u0628\u062a\u0631\u062a\u064a\u0628 \u0639\u0634\u0648\u0627\u0626\u064a\u061f"
+      : "Ready to drill all 90 Chapter 10 questions in shuffled Practice Bank mode?";
+    ctaBar.appendChild(ctaNote);
+
+    var ctaBtn = document.createElement("button");
+    ctaBtn.type = "button";
+    ctaBtn.id = "study-launch-practice-cta";
+    ctaBtn.className = "btn btn-primary";
+    ctaBtn.textContent = ar
+      ? "\u0627\u0628\u062f\u0623 \u0628\u0646\u0643 \u062a\u062f\u0631\u064a\u0628 \u0634\u0627\u0628\u062a\u0631 10 \u0627\u0644\u0643\u0627\u0645\u0644 (90 \u0633\u0624\u0627\u0644\u0627\u064b)"
+      : "Launch Full Chapter 10 Practice Bank (90 Questions)";
+    ctaBtn.addEventListener("click", function () {
+      runtime.practice.chapter = String(mod.chapter);
+      runtime.practice.type = "all";
+      runtime.practice.unattemptedOnly = false;
+      el("practice-chapter-filter").value = String(mod.chapter);
+      el("practice-type-filter").value = "all";
+      el("practice-unattempted-toggle").checked = false;
+      applyModeSwitch("practice");
+      rebuildPracticeSession(true);
+    });
+    ctaBar.appendChild(ctaBtn);
+    box.appendChild(ctaBar);
+
+    return box;
+  }
+
+  function renderStudyView() {
+    updateStudyChapterButtons();
+    var rootEl = el("study-content-root");
+    if (!rootEl) return;
+    clearNode(rootEl);
+
+    var mod = getStudyModule(runtime.study.activeChapter);
+    var ar = runtime.lang === "ar";
+    if (!mod) {
+      var empty = document.createElement("div");
+      empty.className = "empty-state-box";
+      empty.textContent = ar
+        ? "\u0634\u0631\u062d \u0647\u0630\u0627 \u0627\u0644\u0634\u0627\u0628\u062a\u0631 \u0633\u064a\u064f\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u0627\u064b."
+        : "This chapter study guide module will be added soon.";
+      rootEl.appendChild(empty);
+      return;
+    }
+
+    var modHead = document.createElement("div");
+    modHead.className = "study-module-header";
+    var modTitle = document.createElement("h3");
+    modTitle.className = "study-module-title";
+    modTitle.textContent = mod.titleAr;
+    modHead.appendChild(modTitle);
+    var modScope = document.createElement("p");
+    modScope.className = "study-module-scope";
+    modScope.innerHTML = mod.scopeAr;
+    modHead.appendChild(modScope);
+    rootEl.appendChild(modHead);
+
+    var toc = document.createElement("nav");
+    toc.className = "study-toc";
+    toc.setAttribute("aria-label", ar ? "\u0641\u0647\u0631\u0633 \u0627\u0644\u0634\u0627\u0628\u062a\u0631" : "Chapter Table of Contents");
+    var tocTitle = document.createElement("h4");
+    tocTitle.className = "study-toc-title";
+    tocTitle.textContent = ar
+      ? "\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0625\u062a\u0642\u0627\u0646 \u0641\u064a \u0633\u0627\u0639\u0629 \u0648\u0627\u062d\u062f\u0629 (60 \u062f\u0642\u064a\u0642\u0629):"
+      : "1-Hour Mastery Outline (60 Minutes):";
+    toc.appendChild(tocTitle);
+
+    var tocList = document.createElement("ol");
+    tocList.className = "study-toc-list";
+    for (var c = 0; c < mod.concepts.length; c++) {
+      var con = mod.concepts[c];
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.className = "study-toc-link";
+      a.href = "#" + con.id;
+      a.innerHTML = con.titleAr;
+      li.appendChild(a);
+      tocList.appendChild(li);
+    }
+    var gsLi = document.createElement("li");
+    var gsA = document.createElement("a");
+    gsA.className = "study-toc-link";
+    gsA.href = "#study-golden-summary";
+    gsA.textContent = "\u0627\u0644\u0645\u0644\u062e\u0635 \u0627\u0644\u0630\u0647\u0628\u064a + \u0628\u062f\u0621 \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 (90 \u0633\u0624\u0627\u0644\u0627\u064b)";
+    gsLi.appendChild(gsA);
+    tocList.appendChild(gsLi);
+    toc.appendChild(tocList);
+    rootEl.appendChild(toc);
+
+    for (var ci = 0; ci < mod.concepts.length; ci++) {
+      var concept = mod.concepts[ci];
+      var block = document.createElement("article");
+      block.className = "study-concept-block";
+      block.id = concept.id;
+
+      var cHead = document.createElement("div");
+      cHead.className = "study-concept-header";
+      var cH = document.createElement("h3");
+      cH.className = "study-concept-title";
+      cH.innerHTML = concept.titleAr;
+      cHead.appendChild(cH);
+      var cSub = document.createElement("p");
+      cSub.className = "study-concept-sub";
+      cSub.textContent = "Concept " + concept.conceptNumber + ": " + concept.titleEn;
+      cHead.appendChild(cSub);
+      block.appendChild(cHead);
+
+      for (var si = 0; si < concept.subsections.length; si++) {
+        var sub = concept.subsections[si];
+        var subEl = document.createElement("div");
+        subEl.className = "study-subsection";
+        subEl.id = sub.id;
+
+        var subHead = document.createElement("div");
+        subHead.className = "study-sub-header";
+        var subAr = document.createElement("h4");
+        subAr.className = "study-sub-title-ar";
+        subAr.innerHTML = sub.titleAr;
+        subHead.appendChild(subAr);
+        var subEn = document.createElement("p");
+        subEn.className = "study-sub-title-en";
+        subEn.textContent = sub.titleEn;
+        subHead.appendChild(subEn);
+        subEl.appendChild(subHead);
+
+        if (sub.intuitionHtml) {
+          var intBox = document.createElement("div");
+          intBox.className = "study-intuition-box";
+          var kicker = document.createElement("span");
+          kicker.className = "study-box-kicker";
+          kicker.textContent = "\u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u0628\u0633\u0627\u0637\u0629 (\u0644\u0645\u0627\u0630\u0627 \u064a\u062d\u062f\u062b \u0647\u0630\u0627\u061f):";
+          intBox.appendChild(kicker);
+          var intBody = document.createElement("div");
+          intBody.innerHTML = sub.intuitionHtml;
+          intBox.appendChild(intBody);
+          subEl.appendChild(intBox);
+        }
+
+        if (Array.isArray(sub.bulletsHtml) && sub.bulletsHtml.length > 0) {
+          var bulUl = document.createElement("ul");
+          bulUl.className = "study-bullets";
+          for (var bi = 0; bi < sub.bulletsHtml.length; bi++) {
+            var bli = document.createElement("li");
+            bli.innerHTML = sub.bulletsHtml[bi];
+            bulUl.appendChild(bli);
+          }
+          subEl.appendChild(bulUl);
+        }
+
+        if (Array.isArray(sub.figures) && sub.figures.length > 0) {
+          var figStack = document.createElement("div");
+          figStack.className = "study-figures-stack";
+          for (var fi = 0; fi < sub.figures.length; fi++) {
+            figStack.appendChild(renderStudyFigureCard(sub.figures[fi]));
+          }
+          subEl.appendChild(figStack);
+        }
+
+        if (Array.isArray(sub.questionIds) && sub.questionIds.length > 0) {
+          subEl.appendChild(renderStudyTopicQuiz(sub));
+        }
+
+        block.appendChild(subEl);
+      }
+
+      rootEl.appendChild(block);
+    }
+
+    if (mod.goldenSummary) {
+      rootEl.appendChild(renderStudyGoldenSummary(mod));
+    }
+  }
+
+  /* --------------------------------------------------------------------------
+   * Mode 5: Settings & Data Safety (Export / Import / Double-Confirm Reset)
    * ----------------------------------------------------------------------- */
 
   function setInlineStatus(targetId, message, variantClass) {
@@ -2051,12 +2593,16 @@
       runtime.mistakes.queue = [];
       runtime.mistakes.index = 0;
       runtime.mistakes.answers = Object.create(null);
+      runtime.study.answers = Object.create(null);
 
       runtime.state = res.state;
       persistCurrentState();
       renderReadinessStrip();
       rebuildPracticeSession(true);
       renderMockView();
+      if (runtime.activeMode === "study") {
+        renderStudyView();
+      }
 
       runtime.status.importFeedback = {
         ok: true,
@@ -2105,6 +2651,7 @@
     runtime.mistakes.queue = [];
     runtime.mistakes.index = 0;
     runtime.mistakes.answers = Object.create(null);
+    runtime.study.answers = Object.create(null);
 
     el("settings-reset-step2").classList.add("hidden");
     el("mode-switch-guard").classList.add("hidden");
@@ -2112,6 +2659,9 @@
     renderReadinessStrip();
     renderMockView();
     renderMistakesView();
+    if (runtime.activeMode === "study") {
+      renderStudyView();
+    }
     runtime.status.importFeedback = null;
     setInlineStatus("settings-import-status", "");
     runtime.status.resetDone = true;
@@ -2283,7 +2833,21 @@
       }
     });
 
-    // Mode 4: Settings
+    // Mode 4: Study Guide chapter selector
+    var studyChBtns = document.querySelectorAll(".study-ch-btn");
+    for (var sIdx = 0; sIdx < studyChBtns.length; sIdx++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          var ch = Number(btn.getAttribute("data-study-ch"));
+          if (getStudyModule(ch)) {
+            runtime.study.activeChapter = ch;
+            renderStudyView();
+          }
+        });
+      })(studyChBtns[sIdx]);
+    }
+
+    // Mode 5: Settings
     el("settings-export-btn").addEventListener("click", handleExportProgress);
     el("settings-import-input").addEventListener("change", handleImportFileChange);
     el("settings-reset-step1-btn").addEventListener("click", function () {
