@@ -116,6 +116,9 @@
         <button type="button" class="mode-tab" data-mode="review" id="nav-tab-review" data-i18n="navReview">
           Rapid Review &amp; Sniper
         </button>
+        <button type="button" class="mode-tab" data-mode="gap60" id="nav-tab-gap60" data-i18n="navGap60">
+          Campbell Gap-Filler (60)
+        </button>
         <button type="button" class="mode-tab" data-mode="settings" id="nav-tab-settings" data-i18n="navSettings">
           Settings &amp; Data Safety
         </button>
@@ -420,6 +423,57 @@
         <div id="review-content-root" class="review-content-root"></div>
       </section>
 
+      <!-- CAMPBELL 12TH ED TEST BANK & TEXTBOOK GAP-FILLER (60 QUESTIONS) -->
+      <section id="view-gap60" class="mode-view hidden" aria-labelledby="nav-tab-gap60">
+        <div class="panel-header-bar">
+          <h2 class="section-heading" data-i18n="gap60Heading">Campbell 12th Ed Test Bank &amp; Textbook Gap-Filler (60 Questions)</h2>
+          <p class="section-subtitle" data-i18n="gap60Subtitle">60 brand-new analytical and experimental questions (15 per chapter) covering Campbell Test Bank gaps, with instant &lt;15s feedback and full Mistakes Bank sync.</p>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group">
+            <label for="gap60-chapter-filter" data-i18n="labelChapter">Chapter:</label>
+            <select id="gap60-chapter-filter" class="form-control">
+              <option value="all" data-i18n="optGapAll">All Chapters (60)</option>
+              <option value="10" data-i18n="optGap10">Chapter 10 &mdash; Cell Respiration (15)</option>
+              <option value="12" data-i18n="optGap12">Chapter 12 &mdash; Mitosis &amp; Cell Cycle (15)</option>
+              <option value="13" data-i18n="optGap13">Chapter 13 &mdash; Meiosis &amp; Sexual Cycles (15)</option>
+              <option value="14" data-i18n="optGap14">Chapter 14 &mdash; Mendelian Genetics (15)</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" id="gap60-reshuffle-btn" class="btn btn-secondary" data-i18n="reshuffleBtn">Reshuffle Session</button>
+          </div>
+        </div>
+
+        <div id="gap60-workspace">
+          <div class="session-nav-bar">
+            <div class="session-counter">
+              <span id="gap60-counter-text">Question 1 of 60</span>
+            </div>
+            <div class="session-jump-controls">
+              <label for="gap60-jump-input" data-i18n="jumpToLabel">Jump to #:</label>
+              <input type="number" id="gap60-jump-input" class="form-control jump-input" min="1" value="1">
+              <button type="button" id="gap60-jump-btn" class="btn btn-secondary" data-i18n="jumpBtn">Go</button>
+            </div>
+          </div>
+
+          <article id="gap60-card" class="question-card">
+            <div class="question-meta-row" id="gap60-meta-row"></div>
+            <div class="question-stem" id="gap60-question-stem" dir="ltr"></div>
+            <div class="figure-box hidden" id="gap60-figure-box"></div>
+            <div class="options-list" id="gap60-options-list" dir="ltr"></div>
+            <div class="feedback-panel hidden" id="gap60-feedback-panel" dir="rtl"></div>
+          </article>
+
+          <div class="pager-bar">
+            <button type="button" id="gap60-prev-btn" class="btn btn-secondary" data-i18n="prevBtn">&larr; Previous</button>
+            <button type="button" id="gap60-next-btn" class="btn btn-primary" data-i18n="nextBtn">Next &rarr;</button>
+          </div>
+        </div>
+      </section>
+
       <!-- MODE 5: SETTINGS & DATA SAFETY -->
       <section id="view-settings" class="mode-view hidden" aria-labelledby="nav-tab-settings">
         <div class="panel-header-bar">
@@ -497,6 +551,7 @@
   <script src="study_ch14.js"></script>
   <script src="rapid_review.js"></script>
   <script src="sniper_exam.js"></script>
+  <script src="campbell_gap60.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

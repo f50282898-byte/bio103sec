@@ -33,7 +33,15 @@
       navMistakesLabel: "Mode 3: Unified Mistakes Bank",
       navStudy: "Study Guide (All Chapters)",
       navReview: "Rapid Review & Sniper",
+      navGap60: "Campbell Gap-Filler (60)",
       navSettings: "Settings & Data Safety",
+      gap60Heading: "Campbell 12th Ed Test Bank & Textbook Gap-Filler (60 Questions)",
+      gap60Subtitle: "60 brand-new analytical and experimental questions (15 per chapter) covering Campbell Test Bank gaps, with instant <15s feedback and full Mistakes Bank sync.",
+      optGapAll: "All Chapters (60)",
+      optGap10: "Chapter 10 \u2014 Cell Respiration (15)",
+      optGap12: "Chapter 12 \u2014 Mitosis & Cell Cycle (15)",
+      optGap13: "Chapter 13 \u2014 Meiosis & Sexual Cycles (15)",
+      optGap14: "Chapter 14 \u2014 Mendelian Genetics (15)",
       reviewHeading: "Rapid Final Review \u2014 20 Minutes Before Exam",
       reviewSubtitle: "Ultra-dense high-yield summary for Ch 10 (10.1\u201310.5), Ch 12, Ch 13, Ch 14 (14.1\u201314.3 ONLY) + Deadly 15 JUST Traps.",
       reviewJumpTrapsBtn: "Deadly 15 JUST Traps",
@@ -145,7 +153,15 @@
       navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
       navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a)",
       navReview: "\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629 \u0648\u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a",
+      navGap60: "\u0645\u0643\u0645\u0651\u0644 \u0627\u0644\u062a\u0633\u062a \u0628\u0627\u0646\u0643 (60)",
       navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      gap60Heading: "\u0645\u0643\u0645\u0651\u0644 \u0627\u0644\u062a\u0633\u062a \u0628\u0627\u0646\u0643 \u0648\u0627\u0644\u0643\u062a\u0627\u0628 \u0627\u0644\u0645\u0639\u062a\u0645\u062f \u2014 60 \u0633\u0624\u0627\u0644\u0627\u064b \u0644\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 (Campbell 12th Ed Gap-Filler)",
+      gap60Subtitle: "60 \u0633\u0624\u0627\u0644\u0627\u064b \u062c\u062f\u064a\u062f\u0627\u064b \u063a\u064a\u0631 \u0645\u0643\u0631\u0631 \u062a\u063a\u0637\u064a \u0627\u0644\u0641\u062c\u0648\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u0648\u0627\u0644\u062a\u062d\u0644\u064a\u0644\u064a\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (15 \u0633\u0624\u0627\u0644\u0627\u064b \u0644\u0643\u0644 \u0634\u0627\u0628\u062a\u0631) \u0645\u0639 \u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0648\u0645\u0632\u0627\u0645\u0646\u0629 \u062a\u0644\u0642\u0627\u0626\u064a\u0629 \u0645\u0639 \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.",
+      optGapAll: "\u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a (60)",
+      optGap10: "\u0634\u0627\u0628\u062a\u0631 10 \u2014 \u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a (15)",
+      optGap12: "\u0634\u0627\u0628\u062a\u0631 12 \u2014 \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a \u0648\u062f\u0648\u0631\u0629 \u0627\u0644\u062e\u0644\u064a\u0629 (15)",
+      optGap13: "\u0634\u0627\u0628\u062a\u0631 13 \u2014 \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u0646\u0635\u0651\u0641 \u0648\u0627\u0644\u062f\u0648\u0631\u0627\u062a \u0627\u0644\u062c\u0646\u0633\u064a\u0629 (15)",
+      optGap14: "\u0634\u0627\u0628\u062a\u0631 14 \u2014 \u0627\u0644\u0648\u0631\u0627\u062b\u0629 \u0627\u0644\u0645\u0646\u062f\u0644\u064a\u0629 (15)",
       reviewHeading: "\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629 \u0627\u0644\u062e\u0627\u0637\u0641\u0629 \u2014 20 \u062f\u0642\u064a\u0642\u0629 \u0642\u0628\u0644 \u0627\u0644\u0642\u0627\u0639\u0629",
       reviewSubtitle: "\u0645\u0644\u062e\u0635 \u0645\u0643\u062b\u0641 \u0641\u0627\u0626\u0642 \u0627\u0644\u0633\u0631\u0639\u0629 \u0644\u0634\u0628\u0627\u062a\u0631 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a: 10 (10.1\u201310.5)\u060c 12\u060c 13\u060c 14 (14.1\u201314.3 \u0641\u0642\u0637) + \u0623\u062e\u0637\u0631 15 \u0641\u062e\u0627\u064b \u0641\u064a \u0627\u0644\u062a\u0643\u0646\u0648.",
       reviewJumpTrapsBtn: "\u0631\u0627\u062f\u0627\u0631 \u0623\u062e\u0637\u0631 15 \u0641\u062e\u0627\u064b",
@@ -290,6 +306,23 @@
     return out;
   }
 
+  function getGlobalGap60Questions() {
+    var list = [];
+    if (root && root.CAMPBELL_GAP60_DATA && Array.isArray(root.CAMPBELL_GAP60_DATA.questions)) {
+      list = root.CAMPBELL_GAP60_DATA.questions;
+    } else if (root && Array.isArray(root.CAMPBELL_GAP60_QUESTIONS)) {
+      list = root.CAMPBELL_GAP60_QUESTIONS;
+    }
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var q = list[i];
+      if (q && typeof q.id === "string") {
+        out.push(q);
+      }
+    }
+    return out;
+  }
+
   function createDefaultState() {
     return {
       version: 1,
@@ -317,6 +350,13 @@
       var sq = sniperList[s];
       if (!byId[sq.id]) {
         byId[sq.id] = sq;
+      }
+    }
+    var gapList = getGlobalGap60Questions();
+    for (var g = 0; g < gapList.length; g++) {
+      var gq = gapList[g];
+      if (!byId[gq.id]) {
+        byId[gq.id] = gq;
       }
     }
     return byId;
@@ -483,11 +523,12 @@
   }
 
   function recordQuestionOutcome(state, questionId, isCorrect) {
-    var isSniperQ = typeof questionId === "string" && questionId.indexOf("sniper_") === 0;
+    var isExtraTrackOnly = typeof questionId === "string" &&
+      (questionId.indexOf("sniper_") === 0 || questionId.indexOf("gap_") === 0);
     var nextMastered = state.masteredIds.filter(function (id) { return id !== questionId; });
     var nextMistakes = state.mistakesIds.filter(function (id) { return id !== questionId; });
     if (isCorrect) {
-      if (!isSniperQ) {
+      if (!isExtraTrackOnly) {
         nextMastered.push(questionId);
       }
     } else {
@@ -1039,6 +1080,13 @@
       activeTab: "ch10"
     },
 
+    gap60: {
+      chapter: "all",
+      queue: [],
+      index: 0,
+      answers: Object.create(null)
+    },
+
     status: {
       importFeedback: null,
       resetDone: false
@@ -1156,6 +1204,8 @@
       renderStudyView();
     } else if (runtime.activeMode === "review") {
       renderReviewView();
+    } else if (runtime.activeMode === "gap60") {
+      renderGap60View();
     }
     refreshSettingsStatusMessages();
   }
@@ -1289,10 +1339,11 @@
     }
     panel.appendChild(rationale);
 
+    var richHtml = Boolean(q.isSniper || q.isGap60 || q.isRichHtml);
     if (!isCorrect && q.wrongReason) {
       var trapNote = document.createElement("p");
       trapNote.className = "feedback-rationale-row";
-      if (q.isSniper) {
+      if (richHtml) {
         trapNote.innerHTML = "<strong>\u0633\u0628\u0628 \u0627\u0644\u062e\u0637\u0623 / \u0627\u0644\u0641\u062e:</strong> " + q.wrongReason;
       } else {
         trapNote.textContent = q.wrongReason;
@@ -1302,7 +1353,7 @@
 
     var expBody = document.createElement("p");
     expBody.className = "feedback-explanation-body";
-    if (q.isSniper) {
+    if (richHtml) {
       expBody.innerHTML = q.explanation || "";
     } else {
       expBody.textContent = q.explanation || "";
@@ -1318,7 +1369,7 @@
     shortcutBox.appendChild(shortcutTitle);
 
     var shortcutText = document.createElement("span");
-    if (q.isSniper) {
+    if (richHtml) {
       shortcutText.innerHTML = q.shortcut || "";
     } else {
       shortcutText.textContent = q.shortcut || "";
@@ -1449,7 +1500,7 @@
     runtime.pendingModeSwitch = null;
     el("mode-switch-guard").classList.add("hidden");
 
-    var modes = ["practice", "mock", "mistakes", "study", "review", "settings"];
+    var modes = ["practice", "mock", "mistakes", "study", "review", "gap60", "settings"];
     for (var i = 0; i < modes.length; i++) {
       var m = modes[i];
       var view = el("view-" + m);
@@ -1477,6 +1528,8 @@
       renderStudyView();
     } else if (targetMode === "review") {
       renderReviewView();
+    } else if (targetMode === "gap60") {
+      renderGap60View();
     }
   }
 
@@ -3032,6 +3085,117 @@
   }
 
   /* --------------------------------------------------------------------------
+   * Campbell 12th Ed Test Bank & Textbook Gap-Filler (60 Questions)
+   * ----------------------------------------------------------------------- */
+
+  function rebuildGap60Session(resetAnswers) {
+    var allGap = getGlobalGap60Questions();
+    var ch = runtime.gap60.chapter || "all";
+    var filtered = allGap.filter(function (q) {
+      return ch === "all" || String(q.chapter) === String(ch);
+    });
+    runtime.gap60.queue = fisherYatesShuffle(filtered);
+    runtime.gap60.index = 0;
+    if (resetAnswers) {
+      runtime.gap60.answers = Object.create(null);
+    }
+    renderGap60View();
+  }
+
+  function renderGap60View() {
+    var workspace = el("gap60-workspace");
+    if (!workspace) return;
+    var queue = runtime.gap60.queue;
+    if (!queue || queue.length === 0) {
+      workspace.classList.add("hidden");
+      return;
+    }
+    workspace.classList.remove("hidden");
+
+    if (runtime.gap60.index < 0) runtime.gap60.index = 0;
+    if (runtime.gap60.index >= queue.length) runtime.gap60.index = queue.length - 1;
+
+    var q = queue[runtime.gap60.index];
+    var ar = runtime.lang === "ar";
+    el("gap60-counter-text").textContent = ar
+      ? ("\u0627\u0644\u0633\u0624\u0627\u0644 " + (runtime.gap60.index + 1) + " \u0645\u0646 " + queue.length)
+      : ("Question " + (runtime.gap60.index + 1) + " of " + queue.length);
+    el("gap60-jump-input").max = String(queue.length);
+    el("gap60-jump-input").value = String(runtime.gap60.index + 1);
+
+    el("gap60-prev-btn").disabled = runtime.gap60.index === 0;
+    el("gap60-next-btn").disabled = runtime.gap60.index >= queue.length - 1;
+
+    buildMetaTags(el("gap60-meta-row"), q);
+    el("gap60-question-stem").textContent = q.question;
+    renderFigureBox(el("gap60-figure-box"), q);
+
+    var savedAnswer = runtime.gap60.answers[q.id] || null;
+    if (!savedAnswer) {
+      savedAnswer = {
+        shuffledOptions: prepareShuffledOptions(q),
+        chosenText: null,
+        isCorrect: null
+      };
+      runtime.gap60.answers[q.id] = savedAnswer;
+    }
+
+    var optionsList = el("gap60-options-list");
+    clearNode(optionsList);
+    var letters = ["A", "B", "C", "D"];
+    var isLocked = savedAnswer.chosenText !== null;
+
+    for (var i = 0; i < savedAnswer.shuffledOptions.length; i++) {
+      (function (opt, idx) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.disabled = isLocked;
+
+        if (isLocked) {
+          if (opt.text === q.correctAnswerText) {
+            btn.classList.add("option-correct");
+          } else if (opt.text === savedAnswer.chosenText) {
+            btn.classList.add("option-wrong");
+          }
+        }
+
+        var letterSpan = document.createElement("span");
+        letterSpan.className = "option-letter";
+        letterSpan.textContent = letters[idx] + ".";
+        btn.appendChild(letterSpan);
+
+        var textSpan = document.createElement("span");
+        textSpan.className = "option-text";
+        textSpan.textContent = opt.text;
+        btn.appendChild(textSpan);
+
+        if (!isLocked) {
+          btn.addEventListener("click", function () {
+            var correct = gradeOption(q, opt.text);
+            savedAnswer.chosenText = opt.text;
+            savedAnswer.isCorrect = correct;
+            runtime.state = applyPracticeAnswer(runtime.state, q.id, correct);
+            persistCurrentState();
+            renderReadinessStrip();
+            renderGap60View();
+          });
+        }
+
+        optionsList.appendChild(btn);
+      })(savedAnswer.shuffledOptions[i], i);
+    }
+
+    var fbPanel = el("gap60-feedback-panel");
+    if (isLocked) {
+      renderFeedbackPanel(fbPanel, q, savedAnswer.chosenText, savedAnswer.isCorrect);
+    } else {
+      clearNode(fbPanel);
+      fbPanel.classList.add("hidden");
+    }
+  }
+
+  /* --------------------------------------------------------------------------
    * Mode 5: Settings & Data Safety (Export / Import / Double-Confirm Reset)
    * ----------------------------------------------------------------------- */
 
@@ -3096,11 +3260,14 @@
       persistCurrentState();
       renderReadinessStrip();
       rebuildPracticeSession(true);
+      rebuildGap60Session(true);
       renderMockView();
       if (runtime.activeMode === "study") {
         renderStudyView();
       } else if (runtime.activeMode === "review") {
         renderReviewView();
+      } else if (runtime.activeMode === "gap60") {
+        renderGap60View();
       }
 
       runtime.status.importFeedback = {
@@ -3152,6 +3319,10 @@
     runtime.mistakes.answers = Object.create(null);
     runtime.study.answers = Object.create(null);
 
+    runtime.gap60.chapter = "all";
+    if (el("gap60-chapter-filter")) el("gap60-chapter-filter").value = "all";
+    rebuildGap60Session(true);
+
     el("settings-reset-step2").classList.add("hidden");
     el("mode-switch-guard").classList.add("hidden");
 
@@ -3162,6 +3333,8 @@
       renderStudyView();
     } else if (runtime.activeMode === "review") {
       renderReviewView();
+    } else if (runtime.activeMode === "gap60") {
+      renderGap60View();
     }
     runtime.status.importFeedback = null;
     setInlineStatus("settings-import-status", "");
@@ -3376,6 +3549,44 @@
       });
     }
 
+    // Campbell Gap-Filler 60
+    if (el("gap60-chapter-filter")) {
+      el("gap60-chapter-filter").addEventListener("change", function (e) {
+        runtime.gap60.chapter = e.target.value;
+        rebuildGap60Session(false);
+      });
+    }
+    if (el("gap60-reshuffle-btn")) {
+      el("gap60-reshuffle-btn").addEventListener("click", function () {
+        rebuildGap60Session(true);
+      });
+    }
+    if (el("gap60-prev-btn")) {
+      el("gap60-prev-btn").addEventListener("click", function () {
+        if (runtime.gap60.index > 0) {
+          runtime.gap60.index -= 1;
+          renderGap60View();
+        }
+      });
+    }
+    if (el("gap60-next-btn")) {
+      el("gap60-next-btn").addEventListener("click", function () {
+        if (runtime.gap60.index < runtime.gap60.queue.length - 1) {
+          runtime.gap60.index += 1;
+          renderGap60View();
+        }
+      });
+    }
+    if (el("gap60-jump-btn")) {
+      el("gap60-jump-btn").addEventListener("click", function () {
+        var val = parseInt(el("gap60-jump-input").value, 10);
+        if (!isNaN(val) && val >= 1 && val <= runtime.gap60.queue.length) {
+          runtime.gap60.index = val - 1;
+          renderGap60View();
+        }
+      });
+    }
+
     // Mode 5: Settings
     el("settings-export-btn").addEventListener("click", handleExportProgress);
     el("settings-import-input").addEventListener("change", handleImportFileChange);
@@ -3420,6 +3631,7 @@
     applyStaticTranslations();
     renderReadinessStrip();
     rebuildPracticeSession(true);
+    rebuildGap60Session(true);
     renderMockView();
   }
 
