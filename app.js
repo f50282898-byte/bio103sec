@@ -31,13 +31,13 @@
       navPractice: "Mode 1: Practice Bank",
       navMock: "Mode 2: Official Mock Exams (1\u20133)",
       navMistakesLabel: "Mode 3: Unified Mistakes Bank",
-      navStudy: "Study Guide (Ch 10)",
+      navStudy: "Study Guide (Ch 10 & 12)",
       navSettings: "Settings & Data Safety",
       studyHeading: "Interactive Course Study Guide",
       studySubtitle: "Complete slide-by-slide explanations in clear Arabic with Campbell English terminology, real figures, exam traps, and live topic quizzes synced with your Mistakes Bank.",
       studySelectChapter: "Select Chapter:",
       studyCh10Btn: "Chapter 10: Cellular Respiration (10.1\u201310.5)",
-      studyCh12Btn: "Chapter 12 (Soon)",
+      studyCh12Btn: "Chapter 12: Mitosis & Cell Cycle (12.1\u201312.3)",
       studyCh13Btn: "Chapter 13 (Soon)",
       studyCh14Btn: "Chapter 14 (Soon)",
       guardMessage: "Active Mock Exam in progress \u2014 leave and discard current attempt?",
@@ -133,13 +133,13 @@
       navPractice: "\u0627\u0644\u0648\u0636\u0639 1: \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628",
       navMock: "\u0627\u0644\u0648\u0636\u0639 2: \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 (1\u20133)",
       navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
-      navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u0634\u0627\u0628\u062a\u0631 10)",
+      navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u0634\u0627\u0628\u062a\u0631 10 \u0648 12)",
       navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
       studyHeading: "\u062f\u0644\u064a\u0644 \u0627\u0644\u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a \u0644\u0644\u0645\u0627\u062f\u0629",
       studySubtitle: "\u0634\u0631\u062d \u0634\u0627\u0645\u0644 \u0633\u0644\u0627\u064a\u062f \u0628\u0633\u0644\u0627\u064a\u062f \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0648\u0627\u0636\u062d\u0629 \u0645\u0639 \u0645\u0635\u0637\u0644\u062d\u0627\u062a \u0643\u0627\u0645\u0628\u0644 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u060c \u0627\u0644\u0635\u0648\u0631 \u0627\u0644\u0623\u0635\u0644\u064a\u0629\u060c \u0641\u062e\u0627\u062e \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u060c \u0648\u0623\u0633\u0626\u0644\u0629 \u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0645\u0628\u0627\u0634\u0631\u0629 \u0628\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.",
       studySelectChapter: "\u0627\u062e\u062a\u0631 \u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
       studyCh10Btn: "\u0634\u0627\u0628\u062a\u0631 10: \u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a (10.1\u201310.5)",
-      studyCh12Btn: "\u0634\u0627\u0628\u062a\u0631 12 (\u0642\u0631\u064a\u0628\u0627\u064b)",
+      studyCh12Btn: "\u0634\u0627\u0628\u062a\u0631 12: \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a \u0648\u062f\u0648\u0631\u0629 \u0627\u0644\u062e\u0644\u064a\u0629 (12.1\u201312.3)",
       studyCh13Btn: "\u0634\u0627\u0628\u062a\u0631 13 (\u0642\u0631\u064a\u0628\u0627\u064b)",
       studyCh14Btn: "\u0634\u0627\u0628\u062a\u0631 14 (\u0642\u0631\u064a\u0628\u0627\u064b)",
       guardMessage: "\u064a\u0648\u062c\u062f \u0627\u0645\u062a\u062d\u0627\u0646 \u062a\u062c\u0631\u064a\u0628\u064a \u0642\u064a\u062f \u0627\u0644\u062a\u0642\u062f\u064a\u0645 \u062d\u0627\u0644\u064a\u0627\u064b \u2014 \u0647\u0644 \u062a\u0631\u064a\u062f \u0627\u0644\u0645\u063a\u0627\u062f\u0631\u0629 \u0648\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629\u061f",
@@ -2274,6 +2274,8 @@
   function renderStudyGoldenSummary(mod) {
     var ar = runtime.lang === "ar";
     var gs = mod.goldenSummary;
+    var chNum = mod.chapter;
+    var chCount = runtime.bank.filter(function (q) { return q.chapter === chNum; }).length;
     var box = document.createElement("section");
     box.className = "study-golden-summary";
     box.id = "study-golden-summary";
@@ -2292,11 +2294,14 @@
     table.className = "academic-table";
     table.dir = "ltr";
 
+    var useGenericTable = Array.isArray(gs.tableHeadersEn) && Array.isArray(gs.tableRows);
     var thead = document.createElement("thead");
     var headRow = document.createElement("tr");
-    var headers = ar
-      ? ["Stage (\u0627\u0644\u0645\u0631\u062d\u0644\u0629)", "Eukaryotes", "Prokaryotes", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"]
-      : ["Stage", "Eukaryote Location", "Prokaryote Location", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"];
+    var headers = useGenericTable
+      ? (ar && Array.isArray(gs.tableHeadersAr) ? gs.tableHeadersAr : gs.tableHeadersEn)
+      : (ar
+        ? ["Stage (\u0627\u0644\u0645\u0631\u062d\u0644\u0629)", "Eukaryotes", "Prokaryotes", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"]
+        : ["Stage", "Eukaryote Location", "Prokaryote Location", "Direct ATP", "NADH", "FADH2", "CO2", "Indirect ATP", "Total ATP"]);
     for (var h = 0; h < headers.length; h++) {
       var th = document.createElement("th");
       th.textContent = headers[h];
@@ -2306,18 +2311,35 @@
     table.appendChild(thead);
 
     var tbody = document.createElement("tbody");
-    var allRows = gs.stageTableRows.concat([gs.totalSummaryRow]);
-    for (var r = 0; r < allRows.length; r++) {
-      var row = allRows[r];
-      var tr = document.createElement("tr");
-      if (r === allRows.length - 1) tr.className = "table-total-row";
-      var vals = [row.stage, row.eukLoc, row.prokLoc, row.directAtp, row.nadh, row.fadh2, row.co2, row.indirectAtp, row.totalAtp];
-      for (var c = 0; c < vals.length; c++) {
-        var td = document.createElement("td");
-        td.textContent = vals[c];
-        tr.appendChild(td);
+    if (useGenericTable) {
+      for (var gr = 0; gr < gs.tableRows.length; gr++) {
+        var gRow = gs.tableRows[gr];
+        var gTr = document.createElement("tr");
+        var gCells = Array.isArray(gRow) ? gRow : (gRow && Array.isArray(gRow.cells) ? gRow.cells : []);
+        if (!Array.isArray(gRow) && gRow && gRow.isTotal) {
+          gTr.className = "table-total-row";
+        }
+        for (var gc = 0; gc < gCells.length; gc++) {
+          var gTd = document.createElement("td");
+          gTd.textContent = gCells[gc];
+          gTr.appendChild(gTd);
+        }
+        tbody.appendChild(gTr);
       }
-      tbody.appendChild(tr);
+    } else {
+      var allRows = gs.stageTableRows.concat([gs.totalSummaryRow]);
+      for (var r = 0; r < allRows.length; r++) {
+        var row = allRows[r];
+        var tr = document.createElement("tr");
+        if (r === allRows.length - 1) tr.className = "table-total-row";
+        var vals = [row.stage, row.eukLoc, row.prokLoc, row.directAtp, row.nadh, row.fadh2, row.co2, row.indirectAtp, row.totalAtp];
+        for (var c = 0; c < vals.length; c++) {
+          var td = document.createElement("td");
+          td.textContent = vals[c];
+          tr.appendChild(td);
+        }
+        tbody.appendChild(tr);
+      }
     }
     table.appendChild(tbody);
     tableScroll.appendChild(table);
@@ -2329,7 +2351,7 @@
     var ratiosPanel = document.createElement("div");
     ratiosPanel.className = "study-summary-panel";
     var rTitle = document.createElement("h4");
-    rTitle.textContent = "\u0627\u0644\u0646\u0651\u0650\u0633\u0628 \u0648\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0627\u062a \u0627\u0644\u062d\u0633\u0627\u0628\u064a\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629:";
+    rTitle.innerHTML = gs.ratiosTitleAr || "\u0627\u0644\u0646\u0651\u0650\u0633\u0628 \u0648\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0627\u062a \u0627\u0644\u062d\u0633\u0627\u0628\u064a\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629:";
     ratiosPanel.appendChild(rTitle);
     var rList = document.createElement("ul");
     for (var ri = 0; ri < gs.keyRatiosHtml.length; ri++) {
@@ -2343,7 +2365,7 @@
     var trapsPanel = document.createElement("div");
     trapsPanel.className = "study-summary-panel";
     var tTitle = document.createElement("h4");
-    tTitle.textContent = "\u0623\u0634\u0647\u0631 \u0641\u062e\u0627\u062e \u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a JUST \u0641\u064a \u0634\u0627\u0628\u062a\u0631 10:";
+    tTitle.innerHTML = gs.trapsTitleAr || ("\u0623\u0634\u0647\u0631 \u0641\u062e\u0627\u062e \u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a JUST \u0641\u064a \u0634\u0627\u0628\u062a\u0631 " + chNum + ":");
     trapsPanel.appendChild(tTitle);
     var tList = document.createElement("ul");
     for (var ti = 0; ti < gs.topTrapsHtml.length; ti++) {
@@ -2361,8 +2383,8 @@
     var ctaNote = document.createElement("span");
     ctaNote.className = "meta-label";
     ctaNote.textContent = ar
-      ? "\u062c\u0627\u0647\u0632 \u0644\u0644\u062a\u062f\u0631\u064a\u0628 \u0627\u0644\u0645\u0643\u062b\u0651\u0641 \u0639\u0644\u0649 \u062c\u0645\u064a\u0639 \u0623\u0633\u0626\u0644\u0629 \u0634\u0627\u0628\u062a\u0631 10 \u0628\u062a\u0631\u062a\u064a\u0628 \u0639\u0634\u0648\u0627\u0626\u064a\u061f"
-      : "Ready to drill all 90 Chapter 10 questions in shuffled Practice Bank mode?";
+      ? ("\u062c\u0627\u0647\u0632 \u0644\u0644\u062a\u062f\u0631\u064a\u0628 \u0627\u0644\u0645\u0643\u062b\u0651\u0641 \u0639\u0644\u0649 \u062c\u0645\u064a\u0639 \u0623\u0633\u0626\u0644\u0629 \u0634\u0627\u0628\u062a\u0631 " + chNum + " \u0628\u062a\u0631\u062a\u064a\u0628 \u0639\u0634\u0648\u0627\u0626\u064a\u061f")
+      : ("Ready to drill all " + chCount + " Chapter " + chNum + " questions in shuffled Practice Bank mode?");
     ctaBar.appendChild(ctaNote);
 
     var ctaBtn = document.createElement("button");
@@ -2370,8 +2392,8 @@
     ctaBtn.id = "study-launch-practice-cta";
     ctaBtn.className = "btn btn-primary";
     ctaBtn.textContent = ar
-      ? "\u0627\u0628\u062f\u0623 \u0628\u0646\u0643 \u062a\u062f\u0631\u064a\u0628 \u0634\u0627\u0628\u062a\u0631 10 \u0627\u0644\u0643\u0627\u0645\u0644 (90 \u0633\u0624\u0627\u0644\u0627\u064b)"
-      : "Launch Full Chapter 10 Practice Bank (90 Questions)";
+      ? ("\u0627\u0628\u062f\u0623 \u0628\u0646\u0643 \u062a\u062f\u0631\u064a\u0628 \u0634\u0627\u0628\u062a\u0631 " + chNum + " \u0627\u0644\u0643\u0627\u0645\u0644 (" + chCount + " \u0633\u0624\u0627\u0644\u0627\u064b)")
+      : ("Launch Full Chapter " + chNum + " Practice Bank (" + chCount + " Questions)");
     ctaBtn.addEventListener("click", function () {
       runtime.practice.chapter = String(mod.chapter);
       runtime.practice.type = "all";
@@ -2440,11 +2462,12 @@
       li.appendChild(a);
       tocList.appendChild(li);
     }
+    var chQuestionCount = runtime.bank.filter(function (q) { return q.chapter === mod.chapter; }).length;
     var gsLi = document.createElement("li");
     var gsA = document.createElement("a");
     gsA.className = "study-toc-link";
     gsA.href = "#study-golden-summary";
-    gsA.textContent = "\u0627\u0644\u0645\u0644\u062e\u0635 \u0627\u0644\u0630\u0647\u0628\u064a + \u0628\u062f\u0621 \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 (90 \u0633\u0624\u0627\u0644\u0627\u064b)";
+    gsA.textContent = "\u0627\u0644\u0645\u0644\u062e\u0635 \u0627\u0644\u0630\u0647\u0628\u064a + \u0628\u062f\u0621 \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 (" + chQuestionCount + " \u0633\u0624\u0627\u0644\u0627\u064b)";
     gsLi.appendChild(gsA);
     tocList.appendChild(gsLi);
     toc.appendChild(tocList);
