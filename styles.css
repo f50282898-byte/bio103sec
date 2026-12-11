@@ -79,9 +79,54 @@ body {
   color: #FFFFFF;
 }
 
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .header-meta {
   font-size: 12.5px;
   color: #E2E8F0;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  direction: ltr;
+  border: 1px solid #4A6894;
+  border-radius: 3px;
+  overflow: hidden;
+  background-color: var(--navy-hover);
+}
+
+.lang-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #D8E1EC;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 4px 10px;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.lang-btn:hover {
+  background-color: #244575;
+  color: #FFFFFF;
+}
+
+.lang-btn.active {
+  background-color: #FFFFFF;
+  color: var(--navy-primary);
+}
+
+.lang-btn:focus {
+  outline: 2px solid #FFFFFF;
+  outline-offset: -2px;
 }
 
 .meta-sep {
@@ -474,6 +519,9 @@ body {
 }
 
 .question-stem {
+  direction: ltr;
+  text-align: left;
+  font-family: var(--font-sans);
   font-size: 16px;
   font-weight: 600;
   color: var(--text-primary);
@@ -515,12 +563,16 @@ body {
 
 /* Options List */
 .options-list {
+  direction: ltr;
+  text-align: left;
+  font-family: var(--font-sans);
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
 .option-btn {
+  direction: ltr;
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -1094,4 +1146,32 @@ body {
   .palette-grid {
     grid-template-columns: repeat(6, 1fr);
   }
+}
+
+/* RTL Bilingual Interface Support (Questions & Options remain strictly LTR English) */
+html[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
+
+html[dir="rtl"] .portal-title,
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .mock-row-title,
+html[dir="rtl"] .settings-title {
+  font-family: var(--font-arabic);
+}
+
+html[dir="rtl"] .academic-table th,
+html[dir="rtl"] .academic-table td {
+  text-align: right;
+}
+
+html[dir="rtl"] .btn,
+html[dir="rtl"] .form-control,
+html[dir="rtl"] .mode-tab,
+html[dir="rtl"] .palette-btn {
+  font-family: var(--font-arabic);
+}
+
+html[dir="rtl"] .timer-readout {
+  direction: ltr;
 }

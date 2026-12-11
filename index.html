@@ -12,13 +12,19 @@
     <header class="portal-header">
       <div class="container header-inner">
         <div class="header-titles">
-          <div class="institution-kicker">Jordan University of Science and Technology (JUST) &middot; Department of Biotechnology &amp; Biological Sciences</div>
-          <h1 class="portal-title">General Biology (HSS103BT) &mdash; Second Exam Master Bank</h1>
+          <div class="institution-kicker" data-i18n="institutionKicker">Jordan University of Science and Technology (JUST) &middot; Department of Biotechnology &amp; Biological Sciences</div>
+          <h1 class="portal-title" data-i18n="portalTitle">General Biology (HSS103BT) &mdash; Second Exam Master Bank</h1>
         </div>
-        <div class="header-meta">
-          <span class="meta-item">Scope: Ch 10 (10.1&ndash;10.5), Ch 12, Ch 13, Ch 14 (14.1&ndash;14.3)</span>
-          <span class="meta-sep">|</span>
-          <span class="meta-item">Total Verified Items: <strong id="meta-total-count">340</strong></span>
+        <div class="header-right">
+          <div class="header-meta">
+            <span class="meta-item" data-i18n="headerScope">Scope: Ch 10 (10.1&ndash;10.5), Ch 12, Ch 13, Ch 14 (14.1&ndash;14.3)</span>
+            <span class="meta-sep">|</span>
+            <span class="meta-item"><span data-i18n="headerTotalLabel">Total Verified Items:</span> <strong id="meta-total-count">340</strong></span>
+          </div>
+          <div class="lang-switcher" role="group" aria-label="Interface Language">
+            <button type="button" id="lang-btn-en" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" id="lang-btn-ar" class="lang-btn" data-lang="ar" aria-pressed="false">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</button>
+          </div>
         </div>
       </div>
     </header>
@@ -28,7 +34,7 @@
       <div class="container">
         <div class="readiness-bar-row">
           <div class="readiness-primary">
-            <span class="readiness-label">30/30 Exam Readiness:</span>
+            <span class="readiness-label" data-i18n="readinessLabel">30/30 Exam Readiness:</span>
             <strong id="readiness-percent" class="readiness-percent">0.0%</strong>
             <span id="readiness-projected" class="readiness-projected">(Projected: 0.0 / 30)</span>
           </div>
@@ -39,9 +45,9 @@
 
           <div class="readiness-actions">
             <button type="button" id="top-mistakes-jump-btn" class="btn btn-subtle">
-              Mistakes Bank (<span id="top-mistakes-count">0</span>)
+              <span data-i18n="topMistakesLabel">Mistakes Bank</span> (<span id="top-mistakes-count">0</span>)
             </button>
-            <button type="button" id="toggle-breakdown-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="readiness-breakdown-panel">
+            <button type="button" id="toggle-breakdown-btn" class="btn btn-secondary" aria-expanded="false" aria-controls="readiness-breakdown-panel" data-i18n="breakdownBtn">
               Breakdown
             </button>
           </div>
@@ -53,17 +59,17 @@
         <div id="readiness-breakdown-panel" class="breakdown-panel hidden">
           <div class="breakdown-weights">
             <div class="weight-cell">
-              <span class="weight-title">70% Bank Coverage &amp; Mastery</span>
+              <span class="weight-title" data-i18n="weightCoverageTitle">70% Bank Coverage &amp; Mastery</span>
               <strong id="weight-coverage-val">0.0 / 70.0</strong>
               <span id="weight-coverage-sub" class="weight-sub">0 of 340 mastered</span>
             </div>
             <div class="weight-cell">
-              <span class="weight-title">20% Zero-Mistakes Clearance</span>
+              <span class="weight-title" data-i18n="weightClearanceTitle">20% Zero-Mistakes Clearance</span>
               <strong id="weight-clearance-val">0.0 / 20.0</strong>
               <span id="weight-clearance-sub" class="weight-sub">0 unresolved mistakes</span>
             </div>
             <div class="weight-cell">
-              <span class="weight-title">10% Mock Exam Proof</span>
+              <span class="weight-title" data-i18n="weightMockTitle">10% Mock Exam Proof</span>
               <strong id="weight-mock-val">0.0 / 10.0</strong>
               <span id="weight-mock-sub" class="weight-sub">Mocks best avg: 0.0 / 30</span>
             </div>
@@ -73,12 +79,12 @@
             <table class="academic-table" id="readiness-chapter-table">
               <thead>
                 <tr>
-                  <th>Chapter</th>
-                  <th>Total</th>
-                  <th>Mastered</th>
-                  <th>Unresolved Mistakes</th>
-                  <th>Remaining</th>
-                  <th>Mastery %</th>
+                  <th data-i18n="thChapter">Chapter</th>
+                  <th data-i18n="thTotal">Total</th>
+                  <th data-i18n="thMastered">Mastered</th>
+                  <th data-i18n="thMistakes">Unresolved Mistakes</th>
+                  <th data-i18n="thRemaining">Remaining</th>
+                  <th data-i18n="thMasteryPct">Mastery %</th>
                 </tr>
               </thead>
               <tbody id="readiness-chapter-tbody"></tbody>
@@ -93,16 +99,16 @@
     <!-- Primary Mode Navigation -->
     <nav class="mode-nav" aria-label="Application Modes">
       <div class="container mode-nav-inner">
-        <button type="button" class="mode-tab active" data-mode="practice" id="nav-tab-practice">
+        <button type="button" class="mode-tab active" data-mode="practice" id="nav-tab-practice" data-i18n="navPractice">
           Mode 1: Practice Bank
         </button>
-        <button type="button" class="mode-tab" data-mode="mock" id="nav-tab-mock">
+        <button type="button" class="mode-tab" data-mode="mock" id="nav-tab-mock" data-i18n="navMock">
           Mode 2: Official Mock Exams (1&ndash;3)
         </button>
         <button type="button" class="mode-tab" data-mode="mistakes" id="nav-tab-mistakes">
-          Mode 3: Unified Mistakes Bank (<span id="nav-mistakes-count">0</span>)
+          <span data-i18n="navMistakesLabel">Mode 3: Unified Mistakes Bank</span> (<span id="nav-mistakes-count">0</span>)
         </button>
-        <button type="button" class="mode-tab" data-mode="settings" id="nav-tab-settings">
+        <button type="button" class="mode-tab" data-mode="settings" id="nav-tab-settings" data-i18n="navSettings">
           Settings &amp; Data Safety
         </button>
       </div>
@@ -111,10 +117,10 @@
     <!-- Inline Mode-Switch Confirmation Guard (for active unsubmitted Mock Exam) -->
     <div id="mode-switch-guard" class="container hidden">
       <div class="inline-guard-box" role="alertdialog" aria-labelledby="guard-message">
-        <span id="guard-message">Active Mock Exam in progress &mdash; leave and discard current attempt?</span>
+        <span id="guard-message" data-i18n="guardMessage">Active Mock Exam in progress &mdash; leave and discard current attempt?</span>
         <div class="guard-actions">
-          <button type="button" id="guard-confirm-btn" class="btn btn-danger">Discard &amp; Switch</button>
-          <button type="button" id="guard-cancel-btn" class="btn btn-secondary">Stay in Exam</button>
+          <button type="button" id="guard-confirm-btn" class="btn btn-danger" data-i18n="guardConfirm">Discard &amp; Switch</button>
+          <button type="button" id="guard-cancel-btn" class="btn btn-secondary" data-i18n="guardCancel">Stay in Exam</button>
         </div>
       </div>
     </div>
@@ -125,48 +131,48 @@
       <!-- MODE 1: CATEGORIZED PRACTICE BANK -->
       <section id="view-practice" class="mode-view" aria-labelledby="nav-tab-practice">
         <div class="panel-header-bar">
-          <h2 class="section-heading">Categorized Practice Bank</h2>
-          <p class="section-subtitle">Immediate academic feedback with Arabic + English explanations and &lt;15-second shortcuts.</p>
+          <h2 class="section-heading" data-i18n="practiceHeading">Categorized Practice Bank</h2>
+          <p class="section-subtitle" data-i18n="practiceSubtitle">Immediate academic feedback with Arabic + English explanations and &lt;15-second shortcuts.</p>
         </div>
 
         <div class="filter-toolbar">
           <div class="filter-group">
-            <label for="practice-chapter-filter">Chapter:</label>
+            <label for="practice-chapter-filter" data-i18n="labelChapter">Chapter:</label>
             <select id="practice-chapter-filter" class="form-control">
-              <option value="all">All Chapters (340)</option>
-              <option value="10">Chapter 10 &mdash; Cell Respiration (90)</option>
-              <option value="12">Chapter 12 &mdash; Mitosis &amp; Cell Cycle (85)</option>
-              <option value="13">Chapter 13 &mdash; Meiosis &amp; Sexual Cycles (85)</option>
-              <option value="14">Chapter 14 &mdash; Mendelian Genetics (80)</option>
+              <option value="all" data-i18n="optChAll">All Chapters (340)</option>
+              <option value="10" data-i18n="optCh10">Chapter 10 &mdash; Cell Respiration (90)</option>
+              <option value="12" data-i18n="optCh12">Chapter 12 &mdash; Mitosis &amp; Cell Cycle (85)</option>
+              <option value="13" data-i18n="optCh13">Chapter 13 &mdash; Meiosis &amp; Sexual Cycles (85)</option>
+              <option value="14" data-i18n="optCh14">Chapter 14 &mdash; Mendelian Genetics (80)</option>
             </select>
           </div>
 
           <div class="filter-group">
-            <label for="practice-type-filter">Question Type:</label>
+            <label for="practice-type-filter" data-i18n="labelType">Question Type:</label>
             <select id="practice-type-filter" class="form-control">
-              <option value="all">All Types</option>
-              <option value="past_exam">Past JUST Exams Only</option>
-              <option value="figure">Real Figure Questions Only</option>
-              <option value="calculation">Calculations &amp; Genetics Problems</option>
-              <option value="conceptual_trap">Conceptual &amp; Traps</option>
+              <option value="all" data-i18n="optTypeAll">All Types</option>
+              <option value="past_exam" data-i18n="optTypePast">Past JUST Exams Only</option>
+              <option value="figure" data-i18n="optTypeFigure">Real Figure Questions Only</option>
+              <option value="calculation" data-i18n="optTypeCalc">Calculations &amp; Genetics Problems</option>
+              <option value="conceptual_trap" data-i18n="optTypeTrap">Conceptual &amp; Traps</option>
             </select>
           </div>
 
           <div class="filter-group checkbox-group">
             <label class="checkbox-label">
               <input type="checkbox" id="practice-unattempted-toggle">
-              <span>Unattempted Only</span>
+              <span data-i18n="unattemptedOnly">Unattempted Only</span>
             </label>
           </div>
 
           <div class="filter-group">
-            <button type="button" id="practice-reshuffle-btn" class="btn btn-secondary">Reshuffle Session</button>
+            <button type="button" id="practice-reshuffle-btn" class="btn btn-secondary" data-i18n="reshuffleBtn">Reshuffle Session</button>
           </div>
         </div>
 
         <div id="practice-empty-state" class="empty-state-box hidden">
-          <p id="practice-empty-text">No questions match the current filters.</p>
-          <button type="button" id="practice-reset-filters-btn" class="btn btn-primary">Reset Filters</button>
+          <p id="practice-empty-text" data-i18n="practiceEmptyText">No questions match the current filters.</p>
+          <button type="button" id="practice-reset-filters-btn" class="btn btn-primary" data-i18n="resetFiltersBtn">Reset Filters</button>
         </div>
 
         <div id="practice-question-workspace">
@@ -175,9 +181,9 @@
               <span id="practice-counter-text">Question 1 of 340</span>
             </div>
             <div class="session-jump-controls">
-              <label for="practice-jump-input">Jump to #:</label>
+              <label for="practice-jump-input" data-i18n="jumpToLabel">Jump to #:</label>
               <input type="number" id="practice-jump-input" class="form-control jump-input" min="1" value="1">
-              <button type="button" id="practice-jump-btn" class="btn btn-secondary">Go</button>
+              <button type="button" id="practice-jump-btn" class="btn btn-secondary" data-i18n="jumpBtn">Go</button>
             </div>
           </div>
 
@@ -190,8 +196,8 @@
           </article>
 
           <div class="pager-bar">
-            <button type="button" id="practice-prev-btn" class="btn btn-secondary">&larr; Previous</button>
-            <button type="button" id="practice-next-btn" class="btn btn-primary">Next &rarr;</button>
+            <button type="button" id="practice-prev-btn" class="btn btn-secondary" data-i18n="prevBtn">&larr; Previous</button>
+            <button type="button" id="practice-next-btn" class="btn btn-primary" data-i18n="nextBtn">Next &rarr;</button>
           </div>
         </div>
       </section>
@@ -201,14 +207,14 @@
         <!-- Mock Selector Subview -->
         <div id="mock-selector-subview">
           <div class="panel-header-bar">
-            <h2 class="section-heading">Official Full Mock Exams (Exams 1, 2, 3)</h2>
-            <p class="section-subtitle">Each exam contains exactly 30 questions following the JUST Second Exam blueprint: 9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14.</p>
+            <h2 class="section-heading" data-i18n="mockHeading">Official Full Mock Exams (Exams 1, 2, 3)</h2>
+            <p class="section-subtitle" data-i18n="mockSubtitle">Each exam contains exactly 30 questions following the JUST Second Exam blueprint: 9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14.</p>
           </div>
 
           <div class="mock-options-bar">
             <label class="checkbox-label">
               <input type="checkbox" id="mock-timer-toggle" checked>
-              <span>Enable official 40-minute countdown timer (auto-submits at 00:00)</span>
+              <span data-i18n="mockTimerToggle">Enable official 40-minute countdown timer (auto-submits at 00:00)</span>
             </label>
           </div>
 
@@ -224,20 +230,20 @@
               <span id="mock-active-progress">Question 1 of 30</span>
             </div>
             <div class="mock-topbar-right">
-              <span id="mock-timer-display" class="timer-readout">40:00</span>
+              <span id="mock-timer-display" class="timer-readout" dir="ltr">40:00</span>
               <button type="button" id="mock-flag-btn" class="btn btn-secondary">Flag for Review</button>
-              <button type="button" id="mock-submit-btn" class="btn btn-primary" dir="auto">&#1573;&#1606;&#1607;&#1575;&#1569; &#1608;&#1578;&#1587;&#1604;&#1610;&#1605; &#1575;&#1604;&#1575;&#1605;&#1578;&#1581;&#1575;&#1606; (Submit Exam)</button>
+              <button type="button" id="mock-submit-btn" class="btn btn-primary" dir="auto" data-i18n="mockSubmitBtn">&#1573;&#1606;&#1607;&#1575;&#1569; &#1608;&#1578;&#1587;&#1604;&#1610;&#1605; &#1575;&#1604;&#1575;&#1605;&#1578;&#1581;&#1575;&#1606; (Submit Exam)</button>
             </div>
           </div>
 
           <div class="mock-layout-grid">
             <aside class="mock-palette-panel" aria-label="Question Navigator">
-              <div class="palette-title">Question Navigator (1&ndash;30)</div>
+              <div class="palette-title" data-i18n="paletteTitle">Question Navigator (1&ndash;30)</div>
               <div id="mock-palette-grid" class="palette-grid"></div>
               <div class="palette-legend">
-                <span class="legend-item"><span class="legend-swatch swatch-current"></span> Current</span>
-                <span class="legend-item"><span class="legend-swatch swatch-answered"></span> Answered</span>
-                <span class="legend-item"><span class="legend-swatch swatch-flagged"></span> Flagged</span>
+                <span class="legend-item"><span class="legend-swatch swatch-current"></span> <span data-i18n="legendCurrent">Current</span></span>
+                <span class="legend-item"><span class="legend-swatch swatch-answered"></span> <span data-i18n="legendAnswered">Answered</span></span>
+                <span class="legend-item"><span class="legend-swatch swatch-flagged"></span> <span data-i18n="legendFlagged">Flagged</span></span>
               </div>
             </aside>
 
@@ -250,8 +256,8 @@
               </article>
 
               <div class="pager-bar">
-                <button type="button" id="mock-prev-btn" class="btn btn-secondary">&larr; Previous</button>
-                <button type="button" id="mock-next-btn" class="btn btn-primary">Next &rarr;</button>
+                <button type="button" id="mock-prev-btn" class="btn btn-secondary" data-i18n="prevBtn">&larr; Previous</button>
+                <button type="button" id="mock-next-btn" class="btn btn-primary" data-i18n="nextBtn">Next &rarr;</button>
               </div>
             </div>
           </div>
@@ -265,7 +271,7 @@
               <p id="mock-review-summary-line" class="section-subtitle"></p>
             </div>
             <div class="review-header-actions">
-              <button type="button" id="mock-back-to-list-btn" class="btn btn-secondary">&larr; Back to Mock Exams</button>
+              <button type="button" id="mock-back-to-list-btn" class="btn btn-secondary" data-i18n="backToMocksBtn">&larr; Back to Mock Exams</button>
             </div>
           </div>
 
@@ -273,10 +279,10 @@
             <table class="academic-table" id="mock-review-chapter-table">
               <thead>
                 <tr>
-                  <th>Chapter</th>
-                  <th>Score</th>
-                  <th>Out Of</th>
-                  <th>Accuracy %</th>
+                  <th data-i18n="thChapter">Chapter</th>
+                  <th data-i18n="thScore">Score</th>
+                  <th data-i18n="thOutOf">Out Of</th>
+                  <th data-i18n="thAccuracy">Accuracy %</th>
                 </tr>
               </thead>
               <tbody id="mock-review-chapter-tbody"></tbody>
@@ -285,9 +291,9 @@
 
           <div class="filter-toolbar review-filter-bar">
             <div class="filter-group">
-              <span>Review Filter:</span>
-              <button type="button" id="mock-review-filter-all" class="btn btn-primary">All 30 Questions</button>
-              <button type="button" id="mock-review-filter-wrong" class="btn btn-secondary">Wrong Answers Only</button>
+              <span data-i18n="reviewFilterLabel">Review Filter:</span>
+              <button type="button" id="mock-review-filter-all" class="btn btn-primary" data-i18n="reviewFilterAll">All 30 Questions</button>
+              <button type="button" id="mock-review-filter-wrong" class="btn btn-secondary" data-i18n="reviewFilterWrong">Wrong Answers Only</button>
             </div>
           </div>
 
@@ -298,24 +304,24 @@
       <!-- MODE 3: UNIFIED MISTAKES BANK -->
       <section id="view-mistakes" class="mode-view hidden" aria-labelledby="nav-tab-mistakes">
         <div class="panel-header-bar">
-          <h2 class="section-heading">Unified Mistakes Bank &mdash; Mastery Loop</h2>
-          <p class="section-subtitle">Every wrong or unanswered question from Practice Bank and Mock Exams appears here until answered correctly.</p>
+          <h2 class="section-heading" data-i18n="mistakesHeading">Unified Mistakes Bank &mdash; Mastery Loop</h2>
+          <p class="section-subtitle" data-i18n="mistakesSubtitle">Every wrong or unanswered question from Practice Bank and Mock Exams appears here until answered correctly.</p>
         </div>
 
         <div class="filter-toolbar">
           <div class="filter-group">
-            <label for="mistakes-chapter-filter">Filter Chapter:</label>
+            <label for="mistakes-chapter-filter" data-i18n="filterChapterLabel">Filter Chapter:</label>
             <select id="mistakes-chapter-filter" class="form-control">
-              <option value="all">All Chapters</option>
-              <option value="10">Chapter 10</option>
-              <option value="12">Chapter 12</option>
-              <option value="13">Chapter 13</option>
-              <option value="14">Chapter 14</option>
+              <option value="all" data-i18n="optMistakesAll">All Chapters</option>
+              <option value="10" data-i18n="optMistakes10">Chapter 10</option>
+              <option value="12" data-i18n="optMistakes12">Chapter 12</option>
+              <option value="13" data-i18n="optMistakes13">Chapter 13</option>
+              <option value="14" data-i18n="optMistakes14">Chapter 14</option>
             </select>
           </div>
 
           <div class="filter-group">
-            <button type="button" id="mistakes-start-btn" class="btn btn-primary">Start / Reshuffle Mistakes Drill</button>
+            <button type="button" id="mistakes-start-btn" class="btn btn-primary" data-i18n="mistakesStartBtn">Start / Reshuffle Mistakes Drill</button>
           </div>
 
           <div class="filter-group">
@@ -324,12 +330,12 @@
         </div>
 
         <div id="mistakes-zero-state" class="empty-state-box empty-state-success hidden" dir="rtl">
-          <p class="arabic-banner-title" id="mistakes-zero-text">&#1578;&#1605; &#1573;&#1578;&#1602;&#1575;&#1606; &#1580;&#1605;&#1610;&#1593; &#1575;&#1604;&#1571;&#1587;&#1574;&#1604;&#1577; &mdash; &#1604;&#1575; &#1578;&#1608;&#1580;&#1583; &#1571;&#1582;&#1591;&#1575;&#1569; &#1605;&#1578;&#1576;&#1602;&#1610;&#1577; (0 Mistakes)</p>
+          <p class="arabic-banner-title" id="mistakes-zero-text" data-i18n="mistakesZeroText">&#1578;&#1605; &#1573;&#1578;&#1602;&#1575;&#1606; &#1580;&#1605;&#1610;&#1593; &#1575;&#1604;&#1571;&#1587;&#1574;&#1604;&#1577; &mdash; &#1604;&#1575; &#1578;&#1608;&#1580;&#1583; &#1571;&#1582;&#1591;&#1575;&#1569; &#1605;&#1578;&#1576;&#1602;&#1610;&#1577; (0 Mistakes)</p>
         </div>
 
         <div id="mistakes-chapter-empty-state" class="empty-state-box hidden">
-          <p id="mistakes-chapter-empty-text">No unresolved mistakes in this chapter.</p>
-          <button type="button" id="mistakes-show-all-btn" class="btn btn-secondary">Show All Chapters</button>
+          <p id="mistakes-chapter-empty-text" data-i18n="mistakesChapterEmpty">No unresolved mistakes in this chapter.</p>
+          <button type="button" id="mistakes-show-all-btn" class="btn btn-secondary" data-i18n="showAllChaptersBtn">Show All Chapters</button>
         </div>
 
         <div id="mistakes-drill-workspace" class="hidden">
@@ -350,8 +356,8 @@
           </article>
 
           <div class="pager-bar">
-            <button type="button" id="mistakes-prev-btn" class="btn btn-secondary">&larr; Previous</button>
-            <button type="button" id="mistakes-next-btn" class="btn btn-primary">Next &rarr;</button>
+            <button type="button" id="mistakes-prev-btn" class="btn btn-secondary" data-i18n="prevBtn">&larr; Previous</button>
+            <button type="button" id="mistakes-next-btn" class="btn btn-primary" data-i18n="nextBtn">Next &rarr;</button>
           </div>
         </div>
       </section>
@@ -359,20 +365,24 @@
       <!-- MODE 4: SETTINGS & DATA SAFETY -->
       <section id="view-settings" class="mode-view hidden" aria-labelledby="nav-tab-settings">
         <div class="panel-header-bar">
-          <h2 class="section-heading">Settings &amp; Data Safety</h2>
-          <p class="section-subtitle">Back up your mastery progress, restore from a saved JSON file, or permanently reset all local progress.</p>
+          <h2 class="section-heading" data-i18n="settingsHeading">Settings &amp; Data Safety</h2>
+          <p class="section-subtitle" data-i18n="settingsSubtitle">Back up your mastery progress, restore from a saved JSON file, or permanently reset all local progress.</p>
         </div>
 
         <div class="settings-stack">
           <div class="settings-box">
-            <h3 class="settings-title">Export Progress JSON</h3>
-            <p class="settings-desc">Download a complete snapshot of your mastered questions, unresolved mistakes, mock best scores, and last mock reviews.</p>
-            <button type="button" id="settings-export-btn" class="btn btn-primary">Export Progress JSON</button>
+            <h3 class="settings-title" data-i18n="exportTitle">Export Progress JSON</h3>
+            <p class="settings-desc" data-i18n="exportDesc">Download a complete snapshot of your mastered questions, unresolved mistakes, mock best scores, and last mock reviews.</p>
+            <button type="button" id="settings-export-btn" class="btn btn-primary" data-i18n="exportBtn">Export Progress JSON</button>
           </div>
 
           <div class="settings-box">
-            <h3 class="settings-title">Import Progress JSON</h3>
-            <p class="settings-desc">Restore progress from a previously exported <code>hss103bt_progress_*.json</code> file. All IDs and scores are validated automatically.</p>
+            <h3 class="settings-title" data-i18n="importTitle">Import Progress JSON</h3>
+            <p class="settings-desc">
+              <span data-i18n="importDescPrefix">Restore progress from a previously exported</span>
+              <code dir="ltr">hss103bt_progress_*.json</code>
+              <span data-i18n="importDescSuffix">file. All IDs and scores are validated automatically.</span>
+            </p>
             <div class="import-row">
               <input type="file" id="settings-import-input" accept=".json,application/json" class="form-control-file">
             </div>
@@ -380,15 +390,15 @@
           </div>
 
           <div class="settings-box settings-box-danger">
-            <h3 class="settings-title">Reset All Progress</h3>
-            <p class="settings-desc">Permanently clear all mastered questions, Unified Mistakes Bank items, Mock Exam scores/reviews, and active timers from this browser.</p>
-            <button type="button" id="settings-reset-step1-btn" class="btn btn-danger">Reset All Progress</button>
+            <h3 class="settings-title" data-i18n="resetTitle">Reset All Progress</h3>
+            <p class="settings-desc" data-i18n="resetDesc">Permanently clear all mastered questions, Unified Mistakes Bank items, Mock Exam scores/reviews, and active timers from this browser.</p>
+            <button type="button" id="settings-reset-step1-btn" class="btn btn-danger" data-i18n="resetBtn">Reset All Progress</button>
 
             <div id="settings-reset-step2" class="inline-guard-box hidden">
-              <span>Are you sure? This will permanently erase all saved progress and reset Readiness to 0.0%.</span>
+              <span data-i18n="resetConfirmPrompt">Are you sure? This will permanently erase all saved progress and reset Readiness to 0.0%.</span>
               <div class="guard-actions">
-                <button type="button" id="settings-reset-confirm-btn" class="btn btn-danger">Confirm Permanent Reset</button>
-                <button type="button" id="settings-reset-cancel-btn" class="btn btn-secondary">Cancel</button>
+                <button type="button" id="settings-reset-confirm-btn" class="btn btn-danger" data-i18n="resetConfirmBtn">Confirm Permanent Reset</button>
+                <button type="button" id="settings-reset-cancel-btn" class="btn btn-secondary" data-i18n="cancelBtn">Cancel</button>
               </div>
             </div>
 
@@ -402,8 +412,8 @@
     <!-- Footer -->
     <footer class="portal-footer">
       <div class="container footer-inner">
-        <span>HSS103BT Second Exam Master Bank &mdash; Jordan University of Science and Technology (JUST)</span>
-        <span>Local Browser Persistence (No Server Required)</span>
+        <span data-i18n="footerLeft">HSS103BT Second Exam Master Bank &mdash; Jordan University of Science and Technology (JUST)</span>
+        <span data-i18n="footerRight">Local Browser Persistence (No Server Required)</span>
       </div>
     </footer>
   </div>

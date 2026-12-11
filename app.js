@@ -2,10 +2,209 @@
   "use strict";
 
   var STORAGE_KEY = "hss103bt_master_bank_v1";
+  var LANG_STORAGE_KEY = "hss103bt_ui_lang_v1";
   var CHAPTER_ORDER = [10, 12, 13, 14];
   var DEFAULT_CHAPTER_TOTALS = { 10: 90, 12: 85, 13: 85, 14: 80 };
   var MOCK_BLUEPRINT_DIST = { 10: 9, 12: 7, 13: 7, 14: 7 };
   var MOCK_DURATION_SECONDS = 40 * 60;
+
+  var I18N = {
+    en: {
+      pageTitle: "HSS103BT Second Exam Master Bank \u2014 JUST",
+      langSwitcherLabel: "Interface Language",
+      institutionKicker: "Jordan University of Science and Technology (JUST) \u00b7 Department of Biotechnology & Biological Sciences",
+      portalTitle: "General Biology (HSS103BT) \u2014 Second Exam Master Bank",
+      headerScope: "Scope: Ch 10 (10.1\u201310.5), Ch 12, Ch 13, Ch 14 (14.1\u201314.3)",
+      headerTotalLabel: "Total Verified Items:",
+      readinessLabel: "30/30 Exam Readiness:",
+      topMistakesLabel: "Mistakes Bank",
+      breakdownBtn: "Breakdown",
+      weightCoverageTitle: "70% Bank Coverage & Mastery",
+      weightClearanceTitle: "20% Zero-Mistakes Clearance",
+      weightMockTitle: "10% Mock Exam Proof",
+      thChapter: "Chapter",
+      thTotal: "Total",
+      thMastered: "Mastered",
+      thMistakes: "Unresolved Mistakes",
+      thRemaining: "Remaining",
+      thMasteryPct: "Mastery %",
+      navPractice: "Mode 1: Practice Bank",
+      navMock: "Mode 2: Official Mock Exams (1\u20133)",
+      navMistakesLabel: "Mode 3: Unified Mistakes Bank",
+      navSettings: "Settings & Data Safety",
+      guardMessage: "Active Mock Exam in progress \u2014 leave and discard current attempt?",
+      guardConfirm: "Discard & Switch",
+      guardCancel: "Stay in Exam",
+      practiceHeading: "Categorized Practice Bank",
+      practiceSubtitle: "Immediate academic feedback with Arabic + English explanations and <15-second shortcuts.",
+      labelChapter: "Chapter:",
+      optChAll: "All Chapters (340)",
+      optCh10: "Chapter 10 \u2014 Cell Respiration (90)",
+      optCh12: "Chapter 12 \u2014 Mitosis & Cell Cycle (85)",
+      optCh13: "Chapter 13 \u2014 Meiosis & Sexual Cycles (85)",
+      optCh14: "Chapter 14 \u2014 Mendelian Genetics (80)",
+      labelType: "Question Type:",
+      optTypeAll: "All Types",
+      optTypePast: "Past JUST Exams Only",
+      optTypeFigure: "Real Figure Questions Only",
+      optTypeCalc: "Calculations & Genetics Problems",
+      optTypeTrap: "Conceptual & Traps",
+      unattemptedOnly: "Unattempted Only",
+      reshuffleBtn: "Reshuffle Session",
+      practiceEmptyText: "No questions match the current filters.",
+      resetFiltersBtn: "Reset Filters",
+      jumpToLabel: "Jump to #:",
+      jumpBtn: "Go",
+      prevBtn: "\u2190 Previous",
+      nextBtn: "Next \u2192",
+      mockHeading: "Official Full Mock Exams (Exams 1, 2, 3)",
+      mockSubtitle: "Each exam contains exactly 30 questions following the JUST Second Exam blueprint: 9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14.",
+      mockTimerToggle: "Enable official 40-minute countdown timer (auto-submits at 00:00)",
+      mockSubmitBtn: "\u0625\u0646\u0647\u0627\u0621 \u0648\u062a\u0633\u0644\u064a\u0645 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 (Submit Exam)",
+      paletteTitle: "Question Navigator (1\u201330)",
+      legendCurrent: "Current",
+      legendAnswered: "Answered",
+      legendFlagged: "Flagged",
+      backToMocksBtn: "\u2190 Back to Mock Exams",
+      thScore: "Score",
+      thOutOf: "Out Of",
+      thAccuracy: "Accuracy %",
+      reviewFilterLabel: "Review Filter:",
+      reviewFilterAll: "All 30 Questions",
+      reviewFilterWrong: "Wrong Answers Only",
+      mistakesHeading: "Unified Mistakes Bank \u2014 Mastery Loop",
+      mistakesSubtitle: "Every wrong or unanswered question from Practice Bank and Mock Exams appears here until answered correctly.",
+      filterChapterLabel: "Filter Chapter:",
+      optMistakesAll: "All Chapters",
+      optMistakes10: "Chapter 10",
+      optMistakes12: "Chapter 12",
+      optMistakes13: "Chapter 13",
+      optMistakes14: "Chapter 14",
+      mistakesStartBtn: "Start / Reshuffle Mistakes Drill",
+      mistakesZeroText: "\u062a\u0645 \u0625\u062a\u0642\u0627\u0646 \u062c\u0645\u064a\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u2014 \u0644\u0627 \u062a\u0648\u062c\u062f \u0623\u062e\u0637\u0627\u0621 \u0645\u062a\u0628\u0642\u064a\u0629 (0 Mistakes)",
+      mistakesChapterEmpty: "No unresolved mistakes in this chapter.",
+      showAllChaptersBtn: "Show All Chapters",
+      settingsHeading: "Settings & Data Safety",
+      settingsSubtitle: "Back up your mastery progress, restore from a saved JSON file, or permanently reset all local progress.",
+      exportTitle: "Export Progress JSON",
+      exportDesc: "Download a complete snapshot of your mastered questions, unresolved mistakes, mock best scores, and last mock reviews.",
+      exportBtn: "Export Progress JSON",
+      importTitle: "Import Progress JSON",
+      importDescPrefix: "Restore progress from a previously exported",
+      importDescSuffix: "file. All IDs and scores are validated automatically.",
+      resetTitle: "Reset All Progress",
+      resetDesc: "Permanently clear all mastered questions, Unified Mistakes Bank items, Mock Exam scores/reviews, and active timers from this browser.",
+      resetBtn: "Reset All Progress",
+      resetConfirmPrompt: "Are you sure? This will permanently erase all saved progress and reset Readiness to 0.0%.",
+      resetConfirmBtn: "Confirm Permanent Reset",
+      cancelBtn: "Cancel",
+      footerLeft: "HSS103BT Second Exam Master Bank \u2014 Jordan University of Science and Technology (JUST)",
+      footerRight: "Local Browser Persistence (No Server Required)",
+      lightboxCloseLabel: "Close figure preview",
+      lightboxDefaultCaption: "Figure Preview"
+    },
+    ar: {
+      pageTitle: "\u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0634\u0627\u0645\u0644 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a HSS103BT \u2014 \u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0639\u0644\u0648\u0645 \u0648\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627",
+      langSwitcherLabel: "\u0644\u063a\u0629 \u0627\u0644\u0648\u0627\u062c\u0647\u0629",
+      institutionKicker: "\u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0639\u0644\u0648\u0645 \u0648\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u0627\u0644\u0623\u0631\u062f\u0646\u064a\u0629 (JUST) \u00b7 \u0642\u0633\u0645 \u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u0627\u0644\u062d\u064a\u0648\u064a\u0629 \u0648\u0627\u0644\u0639\u0644\u0648\u0645 \u0627\u0644\u0628\u064a\u0648\u0644\u0648\u062c\u064a\u0629",
+      portalTitle: "\u0627\u0644\u0623\u062d\u064a\u0627\u0621 \u0627\u0644\u0639\u0627\u0645\u0629 (HSS103BT) \u2014 \u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0634\u0627\u0645\u0644 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a",
+      headerScope: "\u0627\u0644\u0645\u0627\u062f\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u0629: \u0634\u0627\u0628\u062a\u0631 10 (10.1\u201310.5)\u060c \u0634\u0627\u0628\u062a\u0631 12\u060c \u0634\u0627\u0628\u062a\u0631 13\u060c \u0634\u0627\u0628\u062a\u0631 14 (14.1\u201314.3)",
+      headerTotalLabel: "\u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629:",
+      readinessLabel: "\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0644\u0639\u0644\u0627\u0645\u0629 30/30:",
+      topMistakesLabel: "\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621",
+      breakdownBtn: "\u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629",
+      weightCoverageTitle: "70% \u062a\u063a\u0637\u064a\u0629 \u0648\u0625\u062a\u0642\u0627\u0646 \u0627\u0644\u0628\u0646\u0643",
+      weightClearanceTitle: "20% \u0635\u0641\u0631\u064a\u0651\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621",
+      weightMockTitle: "10% \u0625\u062b\u0628\u0627\u062a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629",
+      thChapter: "\u0627\u0644\u0634\u0627\u0628\u062a\u0631",
+      thTotal: "\u0627\u0644\u0645\u062c\u0645\u0648\u0639",
+      thMastered: "\u0627\u0644\u0645\u064f\u062a\u0642\u064e\u0646",
+      thMistakes: "\u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629",
+      thRemaining: "\u0627\u0644\u0645\u062a\u0628\u0642\u064a",
+      thMasteryPct: "\u0646\u0633\u0628\u0629 \u0627\u0644\u0625\u062a\u0642\u0627\u0646",
+      navPractice: "\u0627\u0644\u0648\u0636\u0639 1: \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628",
+      navMock: "\u0627\u0644\u0648\u0636\u0639 2: \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 (1\u20133)",
+      navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
+      navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      guardMessage: "\u064a\u0648\u062c\u062f \u0627\u0645\u062a\u062d\u0627\u0646 \u062a\u062c\u0631\u064a\u0628\u064a \u0642\u064a\u062f \u0627\u0644\u062a\u0642\u062f\u064a\u0645 \u062d\u0627\u0644\u064a\u0627\u064b \u2014 \u0647\u0644 \u062a\u0631\u064a\u062f \u0627\u0644\u0645\u063a\u0627\u062f\u0631\u0629 \u0648\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629\u061f",
+      guardConfirm: "\u0625\u0644\u063a\u0627\u0621 \u0648\u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644",
+      guardCancel: "\u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646",
+      practiceHeading: "\u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 \u0627\u0644\u0645\u0635\u0646\u0651\u0641",
+      practiceSubtitle: "\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0645\u0639 \u0634\u0631\u062d \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0648\u0627\u0644\u0645\u0635\u0637\u0644\u062d\u0627\u062a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629 \u0648\u0627\u062e\u062a\u0635\u0627\u0631 \u0627\u0644\u062d\u0644 \u0641\u064a \u0623\u0642\u0644 \u0645\u0646 15 \u062b\u0627\u0646\u064a\u0629.",
+      labelChapter: "\u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
+      optChAll: "\u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a (340)",
+      optCh10: "\u0634\u0627\u0628\u062a\u0631 10 \u2014 \u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a (90)",
+      optCh12: "\u0634\u0627\u0628\u062a\u0631 12 \u2014 \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a \u0648\u062f\u0648\u0631\u0629 \u0627\u0644\u062e\u0644\u064a\u0629 (85)",
+      optCh13: "\u0634\u0627\u0628\u062a\u0631 13 \u2014 \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u0646\u0635\u0651\u0641 \u0648\u0627\u0644\u062f\u0648\u0631\u0627\u062a \u0627\u0644\u062c\u0646\u0633\u064a\u0629 (85)",
+      optCh14: "\u0634\u0627\u0628\u062a\u0631 14 \u2014 \u0627\u0644\u0648\u0631\u0627\u062b\u0629 \u0627\u0644\u0645\u0646\u062f\u0644\u064a\u0629 (80)",
+      labelType: "\u0646\u0648\u0639 \u0627\u0644\u0633\u0624\u0627\u0644:",
+      optTypeAll: "\u062c\u0645\u064a\u0639 \u0627\u0644\u0623\u0646\u0648\u0627\u0639",
+      optTypePast: "\u0623\u0633\u0626\u0644\u0629 \u0633\u0646\u0648\u0627\u062a \u0633\u0627\u0628\u0642\u0629 (JUST) \u0641\u0642\u0637",
+      optTypeFigure: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0635\u0648\u0631 \u0648\u0627\u0644\u0631\u0633\u0648\u0645\u0627\u062a \u0641\u0642\u0637",
+      optTypeCalc: "\u0645\u0633\u0627\u0626\u0644 \u062d\u0633\u0627\u0628\u064a\u0629 \u0648\u0648\u0631\u0627\u062b\u064a\u0629",
+      optTypeTrap: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0641\u0627\u0647\u064a\u0645\u064a\u0629 \u0648\u0641\u062e\u0627\u062e",
+      unattemptedOnly: "\u063a\u064a\u0631 \u0627\u0644\u0645\u062d\u0644\u0648\u0644\u0629 \u0641\u0642\u0637",
+      reshuffleBtn: "\u0625\u0639\u0627\u062f\u0629 \u062e\u0644\u0637 \u0627\u0644\u0623\u0633\u0626\u0644\u0629",
+      practiceEmptyText: "\u0644\u0627 \u062a\u0648\u062c\u062f \u0623\u0633\u0626\u0644\u0629 \u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0644\u0641\u0644\u0627\u062a\u0631 \u0627\u0644\u062d\u0627\u0644\u064a\u0629.",
+      resetFiltersBtn: "\u0625\u0639\u0627\u062f\u0629 \u0636\u0628\u0637 \u0627\u0644\u0641\u0644\u0627\u062a\u0631",
+      jumpToLabel: "\u0627\u0646\u062a\u0642\u0627\u0644 \u0625\u0644\u0649 \u0631\u0642\u0645:",
+      jumpBtn: "\u0627\u0646\u062a\u0642\u0627\u0644",
+      prevBtn: "\u0627\u0644\u0633\u0627\u0628\u0642",
+      nextBtn: "\u0627\u0644\u062a\u0627\u0644\u064a",
+      mockHeading: "\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u0627\u0644\u0631\u0633\u0645\u064a\u0629 (\u0627\u0644\u0646\u0645\u0627\u0630\u062c 1\u060c 2\u060c 3)",
+      mockSubtitle: "\u064a\u062d\u062a\u0648\u064a \u0643\u0644 \u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 30 \u0633\u0624\u0627\u0644\u0627\u064b \u0628\u0627\u0644\u0636\u0628\u0637 \u0648\u0641\u0642 \u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a \u0627\u0644\u0645\u0639\u062a\u0645\u062f \u0641\u064a JUST: 9 \u0634\u0627\u0628\u062a\u0631 10 + 7 \u0634\u0627\u0628\u062a\u0631 12 + 7 \u0634\u0627\u0628\u062a\u0631 13 + 7 \u0634\u0627\u0628\u062a\u0631 14.",
+      mockTimerToggle: "\u062a\u0641\u0639\u064a\u0644 \u0627\u0644\u0645\u0624\u0642\u062a \u0627\u0644\u0631\u0633\u0645\u064a 40 \u062f\u0642\u064a\u0642\u0629 (\u062a\u0633\u0644\u064a\u0645 \u062a\u0644\u0642\u0627\u0626\u064a \u0639\u0646\u062f \u0627\u0646\u062a\u0647\u0627\u0621 \u0627\u0644\u0648\u0642\u062a 00:00)",
+      mockSubmitBtn: "\u0625\u0646\u0647\u0627\u0621 \u0648\u062a\u0633\u0644\u064a\u0645 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646",
+      paletteTitle: "\u0644\u0648\u062d\u0629 \u0627\u0644\u062a\u0646\u0642\u0644 \u0628\u064a\u0646 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 (1\u201330)",
+      legendCurrent: "\u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u062d\u0627\u0644\u064a",
+      legendAnswered: "\u062a\u0645\u062a \u0627\u0644\u0625\u062c\u0627\u0628\u0629",
+      legendFlagged: "\u0645\u064f\u0639\u0644\u0651\u0645 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629",
+      backToMocksBtn: "\u0627\u0644\u0639\u0648\u062f\u0629 \u0644\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a",
+      thScore: "\u0627\u0644\u0639\u0644\u0627\u0645\u0629",
+      thOutOf: "\u0645\u0646 \u0623\u0635\u0644",
+      thAccuracy: "\u0627\u0644\u062f\u0642\u0629 %",
+      reviewFilterLabel: "\u062a\u0635\u0641\u064a\u0629 \u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629:",
+      reviewFilterAll: "\u062c\u0645\u064a\u0639 \u0627\u0644\u0640 30 \u0633\u0624\u0627\u0644\u0627\u064b",
+      reviewFilterWrong: "\u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0641\u0642\u0637",
+      mistakesHeading: "\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f \u2014 \u062d\u0644\u0642\u0629 \u0627\u0644\u0625\u062a\u0642\u0627\u0646",
+      mistakesSubtitle: "\u0643\u0644 \u0633\u0624\u0627\u0644 \u062e\u0627\u0637\u0626 \u0623\u0648 \u063a\u064a\u0631 \u0645\u064f\u062c\u0627\u0628 \u0645\u0646 \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 \u0623\u0648 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u064a\u0638\u0647\u0631 \u0647\u0646\u0627 \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b \u062d\u062a\u0649 \u062a\u062a\u0642\u0646\u0647.",
+      filterChapterLabel: "\u062a\u0635\u0641\u064a\u0629 \u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
+      optMistakesAll: "\u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a",
+      optMistakes10: "\u0634\u0627\u0628\u062a\u0631 10",
+      optMistakes12: "\u0634\u0627\u0628\u062a\u0631 12",
+      optMistakes13: "\u0634\u0627\u0628\u062a\u0631 13",
+      optMistakes14: "\u0634\u0627\u0628\u062a\u0631 14",
+      mistakesStartBtn: "\u0628\u062f\u0621 / \u0625\u0639\u0627\u062f\u0629 \u062e\u0644\u0637 \u062a\u062f\u0631\u064a\u0628 \u0627\u0644\u0623\u062e\u0637\u0627\u0621",
+      mistakesZeroText: "\u062a\u0645 \u0625\u062a\u0642\u0627\u0646 \u062c\u0645\u064a\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u2014 \u0644\u0627 \u062a\u0648\u062c\u062f \u0623\u062e\u0637\u0627\u0621 \u0645\u062a\u0628\u0642\u064a\u0629 (0 \u0623\u062e\u0637\u0627\u0621)",
+      mistakesChapterEmpty: "\u0644\u0627 \u062a\u0648\u062c\u062f \u0623\u062e\u0637\u0627\u0621 \u063a\u064a\u0631 \u0645\u064f\u062a\u0642\u064e\u0646\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u0634\u0627\u0628\u062a\u0631.",
+      showAllChaptersBtn: "\u0639\u0631\u0636 \u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a",
+      settingsHeading: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      settingsSubtitle: "\u0627\u062d\u0641\u0638 \u0646\u0633\u062e\u0629 \u0627\u062d\u062a\u064a\u0627\u0637\u064a\u0629 \u0645\u0646 \u062a\u0642\u062f\u0651\u0645\u0643\u060c \u0623\u0648 \u0627\u0633\u062a\u0639\u062f \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0645\u0646 \u0645\u0644\u0641 JSON \u0645\u062d\u0641\u0648\u0638\u060c \u0623\u0648 \u0623\u0639\u062f \u0636\u0628\u0637 \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0627\u0644\u0645\u062d\u0644\u064a \u0628\u0627\u0644\u0643\u0627\u0645\u0644.",
+      exportTitle: "\u062a\u0635\u062f\u064a\u0631 \u0645\u0644\u0641 \u0627\u0644\u062a\u0642\u062f\u0651\u0645 (JSON)",
+      exportDesc: "\u062a\u0646\u0632\u064a\u0644 \u0646\u0633\u062e\u0629 \u0643\u0627\u0645\u0644\u0629 \u0645\u0646 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u064f\u062a\u0642\u064e\u0646\u0629\u060c \u0648\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621\u060c \u0648\u0623\u0641\u0636\u0644 \u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u0648\u0645\u0631\u0627\u062c\u0639\u0627\u062a\u0647\u0627.",
+      exportBtn: "\u062a\u0635\u062f\u064a\u0631 \u0645\u0644\u0641 \u0627\u0644\u062a\u0642\u062f\u0651\u0645 JSON",
+      importTitle: "\u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0645\u0644\u0641 \u0627\u0644\u062a\u0642\u062f\u0651\u0645 (JSON)",
+      importDescPrefix: "\u0627\u0633\u062a\u0639\u0627\u062f\u0629 \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0645\u0646 \u0645\u0644\u0641",
+      importDescSuffix: "\u0645\u062d\u0641\u0648\u0638 \u0645\u0633\u0628\u0642\u0627\u064b. \u064a\u062a\u0645 \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0643\u0627\u0641\u0629 \u0627\u0644\u0645\u0639\u0631\u0651\u0641\u0627\u062a \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b.",
+      resetTitle: "\u0625\u0639\u0627\u062f\u0629 \u0636\u0628\u0637 \u062c\u0645\u064a\u0639 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      resetDesc: "\u0645\u0633\u062d \u062c\u0645\u064a\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u064f\u062a\u0642\u064e\u0646\u0629\u060c \u0648\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u062f\u0629\u060c \u0648\u0646\u062a\u0627\u0626\u062c \u0648\u0645\u0631\u0627\u062c\u0639\u0627\u062a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629\u060c \u0648\u0627\u0644\u0645\u0624\u0642\u062a\u0627\u062a \u0646\u0647\u0627\u0626\u064a\u0627\u064b \u0645\u0646 \u0647\u0630\u0627 \u0627\u0644\u0645\u062a\u0635\u0641\u062d.",
+      resetBtn: "\u0625\u0639\u0627\u062f\u0629 \u0636\u0628\u0637 \u0627\u0644\u062a\u0642\u062f\u0651\u0645",
+      resetConfirmPrompt: "\u0647\u0644 \u0623\u0646\u062a \u0645\u062a\u0623\u0643\u062f\u061f \u0633\u064a\u0624\u062f\u064a \u0647\u0630\u0627 \u0625\u0644\u0649 \u0645\u0633\u062d \u062c\u0645\u064a\u0639 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0646\u0647\u0627\u0626\u064a\u0627\u064b \u0648\u0625\u0631\u062c\u0627\u0639 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0625\u0644\u0649 0.0%.",
+      resetConfirmBtn: "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0645\u0633\u062d \u0627\u0644\u0646\u0647\u0627\u0626\u064a",
+      cancelBtn: "\u0625\u0644\u063a\u0627\u0621",
+      footerLeft: "\u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0634\u0627\u0645\u0644 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a HSS103BT \u2014 \u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0639\u0644\u0648\u0645 \u0648\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0627 \u0627\u0644\u0623\u0631\u062f\u0646\u064a\u0629 (JUST)",
+      footerRight: "\u062d\u0641\u0638 \u0645\u062d\u0644\u064a \u0641\u064a \u0627\u0644\u0645\u062a\u0635\u0641\u062d (\u064a\u0639\u0645\u0644 \u0628\u062f\u0648\u0646 \u062e\u0627\u062f\u0645)",
+      lightboxCloseLabel: "\u0625\u063a\u0644\u0627\u0642 \u0645\u0639\u0627\u064a\u0646\u0629 \u0627\u0644\u0634\u0643\u0644",
+      lightboxDefaultCaption: "\u0645\u0639\u0627\u064a\u0646\u0629 \u0627\u0644\u0634\u0643\u0644"
+    }
+  };
+
+  function tr(key) {
+    var lang = runtime && runtime.lang === "ar" ? "ar" : "en";
+    var dict = I18N[lang] || I18N.en;
+    if (Object.prototype.hasOwnProperty.call(dict, key)) return dict[key];
+    return I18N.en[key] || "";
+  }
 
   /* --------------------------------------------------------------------------
    * Pure Utility & Engine Functions (Node-testable, DOM-independent)
@@ -497,16 +696,16 @@
 
   function importProgressJson(jsonText, bank) {
     if (typeof jsonText !== "string" || !jsonText.trim()) {
-      return { ok: false, error: "Import failed: The selected file is empty." };
+      return { ok: false, errorCode: "empty", error: "Import failed: The selected file is empty." };
     }
     var parsed;
     try {
       parsed = JSON.parse(jsonText);
     } catch (err) {
-      return { ok: false, error: "Import failed: Invalid JSON syntax (" + err.message + ")." };
+      return { ok: false, errorCode: "syntax", errorDetail: err.message, error: "Import failed: Invalid JSON syntax (" + err.message + ")." };
     }
     if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
-      return { ok: false, error: "Import failed: JSON root must be an object." };
+      return { ok: false, errorCode: "root", error: "Import failed: JSON root must be an object." };
     }
     var hasExpectedFields =
       Array.isArray(parsed.masteredIds) ||
@@ -516,6 +715,7 @@
     if (!hasExpectedFields) {
       return {
         ok: false,
+        errorCode: "fields",
         error: "Import failed: File does not contain valid HSS103BT progress fields (masteredIds, mistakesIds, or mockBestScores)."
       };
     }
@@ -582,19 +782,77 @@
     return (m < 10 ? "0" + m : String(m)) + ":" + (s < 10 ? "0" + s : String(s));
   }
 
-  function formatDurationWords(totalSeconds) {
+  function formatDurationWords(totalSeconds, lang) {
     var sec = Math.max(0, Math.floor(totalSeconds));
     var m = Math.floor(sec / 60);
     var s = sec % 60;
-    return m + "m " + (s < 10 ? "0" + s : s) + "s";
+    var sPad = s < 10 ? "0" + s : String(s);
+    if (lang === "ar") {
+      return m + " \u062f " + sPad + " \u062b";
+    }
+    return m + "m " + sPad + "s";
   }
 
-  function formatCategoryLabel(category) {
+  function formatCategoryLabel(category, lang) {
+    if (lang === "ar") {
+      if (category === "past_exam") return "\u0633\u0646\u0648\u0627\u062a \u0633\u0627\u0628\u0642\u0629";
+      if (category === "figure") return "\u0633\u0624\u0627\u0644 \u0635\u0648\u0631\u0629";
+      if (category === "calculation") return "\u0645\u0633\u0623\u0644\u0629 \u062d\u0633\u0627\u0628\u064a\u0629 / \u0648\u0631\u0627\u062b\u064a\u0629";
+      if (category === "conceptual_trap") return "\u0645\u0641\u0627\u0647\u064a\u0645 / \u0641\u062e";
+      return String(category || "");
+    }
     if (category === "past_exam") return "Past Exam";
     if (category === "figure") return "Real Figure";
     if (category === "calculation") return "Calculation / Genetics";
     if (category === "conceptual_trap") return "Conceptual / Trap";
     return String(category || "");
+  }
+
+  function formatArabicMistakesCount(n) {
+    if (n === 0) return "0 \u0623\u062e\u0637\u0627\u0621 \u063a\u064a\u0631 \u0645\u062a\u0642\u0646\u0629";
+    if (n === 1) return "\u062e\u0637\u0623 \u0648\u0627\u062d\u062f \u063a\u064a\u0631 \u0645\u062a\u0642\u0646";
+    if (n === 2) return "\u062e\u0637\u0622\u0646 \u063a\u064a\u0631 \u0645\u062a\u0642\u0646\u064a\u0646";
+    if (n <= 10) return n + " \u0623\u062e\u0637\u0627\u0621 \u063a\u064a\u0631 \u0645\u062a\u0642\u0646\u0629";
+    return n + " \u062e\u0637\u0623 \u063a\u064a\u0631 \u0645\u062a\u0642\u0646";
+  }
+
+  function formatRemainingSummary(stats, state, lang) {
+    if (lang !== "ar") return stats.remainingSummary;
+
+    var unmasteredTotal = Math.max(0, stats.totalQuestions - stats.masteredCount);
+    var mistakesCount = stats.mistakesCount;
+    var s1 = state.mockBestScores["1"] !== null ? state.mockBestScores["1"] : 0;
+    var s2 = state.mockBestScores["2"] !== null ? state.mockBestScores["2"] : 0;
+    var s3 = state.mockBestScores["3"] !== null ? state.mockBestScores["3"] : 0;
+    var avgRatio = (s1 / 30 + s2 / 30 + s3 / 30) / 3;
+
+    var incompleteMocksAr = [];
+    if (state.mockBestScores["1"] === null) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 1");
+    else if (state.mockBestScores["1"] < 29) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 1 (\u062a\u062d\u0633\u064a\u0646 " + state.mockBestScores["1"] + "/30)");
+    if (state.mockBestScores["2"] === null) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 2");
+    else if (state.mockBestScores["2"] < 29) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 2 (\u062a\u062d\u0633\u064a\u0646 " + state.mockBestScores["2"] + "/30)");
+    if (state.mockBestScores["3"] === null) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 3");
+    else if (state.mockBestScores["3"] < 29) incompleteMocksAr.push("\u0627\u0644\u0646\u0645\u0648\u0630\u062c 3 (\u062a\u062d\u0633\u064a\u0646 " + state.mockBestScores["3"] + "/30)");
+
+    var parts = [];
+    if (unmasteredTotal > 0) {
+      parts.push("\u0625\u062a\u0642\u0627\u0646 " + unmasteredTotal + " \u0633\u0624\u0627\u0644 \u0625\u0636\u0627\u0641\u064a");
+    }
+    if (mistakesCount > 0) {
+      parts.push("\u062a\u0635\u0641\u064a\u0629 " + formatArabicMistakesCount(mistakesCount));
+    }
+    if (!stats.allMocksCompleted || avgRatio < 0.97) {
+      if (incompleteMocksAr.length > 0) {
+        parts.push("\u062a\u062d\u0642\u064a\u0642 \u0645\u0639\u062f\u0644 \u226597% (\u226529/30) \u0641\u064a \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u0627\u0644\u062b\u0644\u0627\u062b\u0629 (" + incompleteMocksAr.join("\u060c ") + ")");
+      } else {
+        parts.push("\u0631\u0641\u0639 \u0645\u0639\u062f\u0644 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u0625\u0644\u0649 \u226597% (\u0631\u0641\u0639 \u0623\u062d\u062f \u0627\u0644\u0646\u0645\u0627\u0630\u062c \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644 \u0625\u0644\u0649 30/30)");
+      }
+    }
+
+    if (parts.length === 0) {
+      return "\u062a\u0645 \u062a\u062d\u0642\u064a\u0642 \u062c\u0627\u0647\u0632\u064a\u0629 100% (30/30): \u062a\u0645 \u0625\u062a\u0642\u0627\u0646 \u062c\u0645\u064a\u0639 \u0627\u0644\u0640 340 \u0633\u0624\u0627\u0644\u0627\u064b\u060c 0 \u0623\u062e\u0637\u0627\u0621 \u0645\u062a\u0628\u0642\u064a\u0629\u060c \u0648\u0625\u062a\u0645\u0627\u0645 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629.";
+    }
+    return "\u0627\u0644\u0645\u062a\u0628\u0642\u064a \u0644\u0644\u0648\u0635\u0648\u0644 \u0625\u0644\u0649 100% (30/30): " + parts.join("\u061b ") + ".";
   }
 
   function formatDateStamp() {
@@ -610,6 +868,7 @@
    * ----------------------------------------------------------------------- */
 
   var runtime = {
+    lang: "en",
     bank: [],
     meta: null,
     byId: Object.create(null),
@@ -638,8 +897,124 @@
       queue: [],
       index: 0,
       answers: Object.create(null)
+    },
+
+    status: {
+      importFeedback: null,
+      resetDone: false
     }
   };
+
+  function readSavedLang() {
+    try {
+      if (typeof localStorage === "undefined") return "en";
+      var saved = localStorage.getItem(LANG_STORAGE_KEY);
+      return saved === "ar" ? "ar" : "en";
+    } catch (err) {
+      return "en";
+    }
+  }
+
+  function writeSavedLang(lang) {
+    try {
+      if (typeof localStorage === "undefined") return;
+      localStorage.setItem(LANG_STORAGE_KEY, lang);
+    } catch (err) {
+      // Ignore storage write errors in restricted browsing modes
+    }
+  }
+
+  function applyStaticTranslations() {
+    var lang = runtime.lang === "ar" ? "ar" : "en";
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = tr("pageTitle");
+
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      var node = nodes[i];
+      var key = node.getAttribute("data-i18n");
+      if (key) {
+        node.textContent = tr(key);
+      }
+    }
+
+    var switcher = document.querySelector(".lang-switcher");
+    if (switcher) {
+      switcher.setAttribute("aria-label", tr("langSwitcherLabel"));
+    }
+    var palettePanel = document.querySelector(".mock-palette-panel");
+    if (palettePanel) {
+      palettePanel.setAttribute("aria-label", tr("paletteTitle"));
+    }
+    var lightboxClose = el("lightbox-close-btn");
+    if (lightboxClose) {
+      lightboxClose.setAttribute("aria-label", tr("lightboxCloseLabel"));
+    }
+
+    var enBtn = el("lang-btn-en");
+    var arBtn = el("lang-btn-ar");
+    if (enBtn && arBtn) {
+      if (lang === "ar") {
+        enBtn.classList.remove("active");
+        enBtn.setAttribute("aria-pressed", "false");
+        arBtn.classList.add("active");
+        arBtn.setAttribute("aria-pressed", "true");
+      } else {
+        arBtn.classList.remove("active");
+        arBtn.setAttribute("aria-pressed", "false");
+        enBtn.classList.add("active");
+        enBtn.setAttribute("aria-pressed", "true");
+      }
+    }
+  }
+
+  function formatImportError(res, lang) {
+    if (lang !== "ar") return res.error;
+    if (res.errorCode === "empty") return "\u0641\u0634\u0644 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f: \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0645\u062d\u062f\u062f \u0641\u0627\u0631\u063a.";
+    if (res.errorCode === "syntax") return "\u0641\u0634\u0644 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f: \u0635\u064a\u063a\u0629 JSON \u063a\u064a\u0631 \u0635\u0627\u0644\u062d\u0629 (" + (res.errorDetail || "") + ").";
+    if (res.errorCode === "root") return "\u0641\u0634\u0644 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f: \u064a\u062c\u0628 \u0623\u0646 \u064a\u0643\u0648\u0646 \u062c\u0630\u0631 \u0645\u0644\u0641 JSON \u0643\u0627\u0626\u0646\u0627\u064b (object).";
+    if (res.errorCode === "fields") return "\u0641\u0634\u0644 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f: \u0627\u0644\u0645\u0644\u0641 \u0644\u0627 \u064a\u062d\u062a\u0648\u064a \u0639\u0644\u0649 \u062d\u0642\u0648\u0644 \u062a\u0642\u062f\u0651\u0645 HSS103BT \u0635\u0627\u0644\u062d\u0629.";
+    if (res.errorCode === "read") return "\u0641\u0634\u0644 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f: \u062a\u0639\u0630\u0651\u0631\u062a \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0645\u062d\u062f\u062f.";
+    return res.error;
+  }
+
+  function refreshSettingsStatusMessages() {
+    var ar = runtime.lang === "ar";
+    if (runtime.status.importFeedback) {
+      var fb = runtime.status.importFeedback;
+      if (fb.ok) {
+        var msg = ar
+          ? ("\u062a\u0645 \u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0628\u0646\u062c\u0627\u062d (" + fb.mastered + " \u0645\u064f\u062a\u0642\u064e\u0646\u060c " + fb.mistakes + " \u0623\u062e\u0637\u0627\u0621).")
+          : ("Progress imported successfully (" + fb.mastered + " mastered, " + fb.mistakes + " mistakes).");
+        setInlineStatus("settings-import-status", msg, "inline-notice-ok");
+      } else {
+        setInlineStatus("settings-import-status", formatImportError(fb, runtime.lang), "inline-notice-err");
+      }
+    }
+    if (runtime.status.resetDone) {
+      var rMsg = ar
+        ? "\u062a\u0645 \u0645\u0633\u062d \u062c\u0645\u064a\u0639 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0642\u062f\u0651\u0645 \u0646\u0647\u0627\u0626\u064a\u0627\u064b (\u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 0.0%)."
+        : "All saved progress has been permanently reset (0.0% Readiness).";
+      setInlineStatus("settings-reset-status", rMsg, "inline-notice-ok");
+    }
+  }
+
+  function setLanguage(lang) {
+    var normalized = lang === "ar" ? "ar" : "en";
+    runtime.lang = normalized;
+    writeSavedLang(normalized);
+    applyStaticTranslations();
+    renderReadinessStrip();
+    if (runtime.activeMode === "practice") {
+      renderPracticeView();
+    } else if (runtime.activeMode === "mock") {
+      renderMockView();
+    } else if (runtime.activeMode === "mistakes") {
+      renderMistakesView();
+    }
+    refreshSettingsStatusMessages();
+  }
 
   function el(id) {
     return document.getElementById(id);
@@ -673,27 +1048,28 @@
 
   function buildMetaTags(container, q) {
     clearNode(container);
+    var ar = runtime.lang === "ar";
 
     var tagCh = document.createElement("span");
     tagCh.className = "meta-tag meta-tag-navy";
-    tagCh.textContent = "Ch " + q.chapter + " (" + q.concept + ")";
+    tagCh.textContent = (ar ? "\u0634\u0627\u0628\u062a\u0631 " : "Ch ") + q.chapter + " (" + q.concept + ")";
     container.appendChild(tagCh);
 
     var tagCat = document.createElement("span");
     tagCat.className = "meta-tag";
-    tagCat.textContent = formatCategoryLabel(q.category);
+    tagCat.textContent = formatCategoryLabel(q.category, runtime.lang);
     container.appendChild(tagCat);
 
     if (q.isPastExam) {
       var tagPast = document.createElement("span");
       tagPast.className = "meta-tag meta-tag-past";
-      tagPast.textContent = "Past JUST Exam";
+      tagPast.textContent = ar ? "\u0627\u0645\u062a\u062d\u0627\u0646 JUST \u0633\u0627\u0628\u0642" : "Past JUST Exam";
       container.appendChild(tagPast);
     }
 
     var tagId = document.createElement("span");
     tagId.className = "meta-tag";
-    tagId.textContent = "ID: " + q.id;
+    tagId.textContent = (ar ? "\u0627\u0644\u0631\u0645\u0632: " : "ID: ") + q.id;
     container.appendChild(tagId);
   }
 
@@ -704,8 +1080,11 @@
       return;
     }
 
+    var ar = runtime.lang === "ar";
     container.classList.remove("hidden");
-    var captionText = q.figureRef ? ("Figure Ref: " + q.figureRef) : "Course Figure";
+    var captionText = q.figureRef
+      ? ((ar ? "\u0645\u0631\u062c\u0639 \u0627\u0644\u0634\u0643\u0644: " : "Figure Ref: ") + q.figureRef)
+      : (ar ? "\u0634\u0643\u0644 \u0645\u0646 \u0627\u0644\u0645\u0627\u062f\u0629" : "Course Figure");
 
     var img = document.createElement("img");
     img.className = "figure-img";
@@ -724,7 +1103,7 @@
     capRow.appendChild(capSpan);
 
     var zoomHint = document.createElement("span");
-    zoomHint.textContent = "Click image to enlarge";
+    zoomHint.textContent = ar ? "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629 \u0644\u0644\u062a\u0643\u0628\u064a\u0631" : "Click image to enlarge";
     capRow.appendChild(zoomHint);
 
     container.appendChild(capRow);
@@ -780,9 +1159,10 @@
     var img = el("lightbox-img");
     var cap = el("lightbox-caption");
     if (!modal || !img || !cap) return;
+    var fallback = tr("lightboxDefaultCaption");
     img.src = src;
-    img.alt = caption || "Full resolution figure";
-    cap.textContent = caption || "Figure Preview";
+    img.alt = caption || fallback;
+    cap.textContent = caption || fallback;
     modal.classList.remove("hidden");
   }
 
@@ -800,22 +1180,31 @@
 
   function renderReadinessStrip() {
     var stats = computeReadiness(runtime.state, runtime.bank, runtime.meta);
+    var ar = runtime.lang === "ar";
 
     el("readiness-percent").textContent = stats.total.toFixed(1) + "%";
-    el("readiness-projected").textContent = "(Projected: " + stats.projectedScore.toFixed(1) + " / 30)";
+    el("readiness-projected").textContent = ar
+      ? ("(\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u062a\u0648\u0642\u0639\u0629: " + stats.projectedScore.toFixed(1) + " / 30)")
+      : ("(Projected: " + stats.projectedScore.toFixed(1) + " / 30)");
     el("readiness-meter-fill").style.width = stats.total.toFixed(1) + "%";
 
     el("top-mistakes-count").textContent = String(stats.mistakesCount);
     el("nav-mistakes-count").textContent = String(stats.mistakesCount);
 
     el("weight-coverage-val").textContent = stats.coverageWeight.toFixed(1) + " / 70.0";
-    el("weight-coverage-sub").textContent = stats.masteredCount + " of " + stats.totalQuestions + " mastered";
+    el("weight-coverage-sub").textContent = ar
+      ? ("\u062a\u0645 \u0625\u062a\u0642\u0627\u0646 " + stats.masteredCount + " \u0645\u0646 " + stats.totalQuestions)
+      : (stats.masteredCount + " of " + stats.totalQuestions + " mastered");
 
     el("weight-clearance-val").textContent = stats.clearanceWeight.toFixed(1) + " / 20.0";
-    el("weight-clearance-sub").textContent = stats.mistakesCount + " unresolved mistake" + (stats.mistakesCount === 1 ? "" : "s");
+    el("weight-clearance-sub").textContent = ar
+      ? formatArabicMistakesCount(stats.mistakesCount)
+      : (stats.mistakesCount + " unresolved mistake" + (stats.mistakesCount === 1 ? "" : "s"));
 
     el("weight-mock-val").textContent = stats.mockWeight.toFixed(1) + " / 10.0";
-    el("weight-mock-sub").textContent = "Mocks best avg: " + stats.avgMockScore.toFixed(1) + " / 30";
+    el("weight-mock-sub").textContent = ar
+      ? ("\u0645\u062a\u0648\u0633\u0637 \u0623\u0641\u0636\u0644 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629: " + stats.avgMockScore.toFixed(1) + " / 30")
+      : ("Mocks best avg: " + stats.avgMockScore.toFixed(1) + " / 30");
 
     var tbody = el("readiness-chapter-tbody");
     clearNode(tbody);
@@ -830,7 +1219,7 @@
 
       var tr = document.createElement("tr");
       var cells = [
-        "Chapter " + ch.chapter,
+        (ar ? "\u0634\u0627\u0628\u062a\u0631 " : "Chapter ") + ch.chapter,
         String(ch.total),
         String(ch.mastered),
         String(ch.mistakes),
@@ -849,7 +1238,7 @@
     totalRow.className = "table-total-row";
     var totalPct = stats.totalQuestions > 0 ? (stats.masteredCount / stats.totalQuestions) * 100 : 0;
     var totalCells = [
-      "Total",
+      ar ? "\u0627\u0644\u0645\u062c\u0645\u0648\u0639" : "Total",
       String(stats.totalQuestions),
       String(stats.masteredCount),
       String(totalMistakes),
@@ -863,7 +1252,7 @@
     }
     tbody.appendChild(totalRow);
 
-    el("readiness-remaining-line").textContent = stats.remainingSummary;
+    el("readiness-remaining-line").textContent = formatRemainingSummary(stats, runtime.state, runtime.lang);
   }
 
   /* --------------------------------------------------------------------------
@@ -955,7 +1344,10 @@
     if (runtime.practice.index >= queue.length) runtime.practice.index = queue.length - 1;
 
     var q = queue[runtime.practice.index];
-    el("practice-counter-text").textContent = "Question " + (runtime.practice.index + 1) + " of " + queue.length;
+    var ar = runtime.lang === "ar";
+    el("practice-counter-text").textContent = ar
+      ? ("\u0627\u0644\u0633\u0624\u0627\u0644 " + (runtime.practice.index + 1) + " \u0645\u0646 " + queue.length)
+      : ("Question " + (runtime.practice.index + 1) + " of " + queue.length);
     el("practice-jump-input").max = String(queue.length);
     el("practice-jump-input").value = String(runtime.practice.index + 1);
 
@@ -1081,8 +1473,9 @@
   function updateMockTimerDisplay() {
     var readout = el("mock-timer-display");
     if (!readout || !runtime.mock.session) return;
+    var ar = runtime.lang === "ar";
     if (!runtime.mock.session.timed) {
-      readout.textContent = "Untimed";
+      readout.textContent = ar ? "\u0628\u062f\u0648\u0646 \u0645\u0624\u0642\u062a" : "Untimed";
       readout.classList.remove("timer-low");
       return;
     }
@@ -1132,6 +1525,7 @@
   function renderMockSelector() {
     var container = el("mock-exam-cards");
     clearNode(container);
+    var ar = runtime.lang === "ar";
 
     var examIds = [1, 2, 3];
     for (var i = 0; i < examIds.length; i++) {
@@ -1146,12 +1540,14 @@
         var info = document.createElement("div");
         var title = document.createElement("h3");
         title.className = "mock-row-title";
-        title.textContent = "Official Mock Exam " + examId;
+        title.textContent = (ar ? "\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " : "Official Mock Exam ") + examId;
         info.appendChild(title);
 
         var metaLine = document.createElement("div");
         metaLine.className = "mock-row-meta";
-        metaLine.textContent = "30 Questions (9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14) | Official Blueprint";
+        metaLine.textContent = ar
+          ? "30 \u0633\u0624\u0627\u0644\u0627\u064b (9 \u0634\u0627\u0628\u062a\u0631 10 + 7 \u0634\u0627\u0628\u062a\u0631 12 + 7 \u0634\u0627\u0628\u062a\u0631 13 + 7 \u0634\u0627\u0628\u062a\u0631 14) | \u0627\u0644\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0631\u0633\u0645\u064a"
+          : "30 Questions (9 Ch 10 + 7 Ch 12 + 7 Ch 13 + 7 Ch 14) | Official Blueprint";
         info.appendChild(metaLine);
         card.appendChild(info);
 
@@ -1160,14 +1556,20 @@
 
         var badge = document.createElement("span");
         badge.className = "mock-score-badge";
-        badge.textContent = best !== null ? ("Best Score: " + best + " / 30") : "Best Score: Not Taken";
+        if (ar) {
+          badge.textContent = best !== null ? ("\u0623\u0639\u0644\u0649 \u0639\u0644\u0627\u0645\u0629: " + best + " / 30") : "\u0623\u0639\u0644\u0649 \u0639\u0644\u0627\u0645\u0629: \u0644\u0645 \u064a\u064f\u0642\u062f\u0651\u0645 \u0628\u0639\u062f";
+        } else {
+          badge.textContent = best !== null ? ("Best Score: " + best + " / 30") : "Best Score: Not Taken";
+        }
         actions.appendChild(badge);
 
         if (attempt) {
           var reviewBtn = document.createElement("button");
           reviewBtn.type = "button";
           reviewBtn.className = "btn btn-secondary";
-          reviewBtn.textContent = "View Last Review (" + attempt.score + "/30)";
+          reviewBtn.textContent = ar
+            ? ("\u0639\u0631\u0636 \u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u064a\u0631\u0629 (" + attempt.score + "/30)")
+            : ("View Last Review (" + attempt.score + "/30)");
           reviewBtn.addEventListener("click", function () {
             runtime.mock.reviewExamId = examId;
             runtime.mock.reviewFilter = "all";
@@ -1179,7 +1581,11 @@
         var startBtn = document.createElement("button");
         startBtn.type = "button";
         startBtn.className = "btn btn-primary";
-        startBtn.textContent = best !== null ? "Retake Exam " + examId : "Start Exam " + examId;
+        if (ar) {
+          startBtn.textContent = best !== null ? ("\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 " + examId) : ("\u0628\u062f\u0621 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 " + examId);
+        } else {
+          startBtn.textContent = best !== null ? "Retake Exam " + examId : "Start Exam " + examId;
+        }
         startBtn.addEventListener("click", function () {
           startMockExam(examId);
         });
@@ -1194,14 +1600,19 @@
   function renderMockActive() {
     var session = runtime.mock.session;
     if (!session) return;
+    var ar = runtime.lang === "ar";
 
     var q = session.questions[session.currentIndex];
-    el("mock-active-title").textContent = "Official Mock Exam " + session.examId;
-    el("mock-active-progress").textContent = "Question " + (session.currentIndex + 1) + " of " + session.questions.length;
+    el("mock-active-title").textContent = (ar ? "\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " : "Official Mock Exam ") + session.examId;
+    el("mock-active-progress").textContent = ar
+      ? ("\u0627\u0644\u0633\u0624\u0627\u0644 " + (session.currentIndex + 1) + " \u0645\u0646 " + session.questions.length)
+      : ("Question " + (session.currentIndex + 1) + " of " + session.questions.length);
     updateMockTimerDisplay();
 
     var isFlagged = Boolean(session.flaggedIds[q.id]);
-    el("mock-flag-btn").textContent = isFlagged ? "Unflag Question" : "Flag for Review";
+    el("mock-flag-btn").textContent = ar
+      ? (isFlagged ? "\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u062a\u0645\u064a\u064a\u0632" : "\u062a\u0645\u064a\u064a\u0632 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629")
+      : (isFlagged ? "Unflag Question" : "Flag for Review");
 
     el("mock-prev-btn").disabled = session.currentIndex === 0;
     el("mock-next-btn").disabled = session.currentIndex >= session.questions.length - 1;
@@ -1283,10 +1694,14 @@
       return;
     }
 
+    var ar = runtime.lang === "ar";
     var pct = attempt.total > 0 ? ((attempt.score / attempt.total) * 100).toFixed(1) : "0.0";
-    el("mock-review-title").textContent = "Official Mock Exam " + attempt.examId + " — Post-Exam Review";
-    el("mock-review-summary-line").textContent =
-      "Score: " + attempt.score + " / " + attempt.total + " (" + pct + "%) | Time Taken: " + formatDurationWords(attempt.elapsedSeconds);
+    el("mock-review-title").textContent = ar
+      ? ("\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " + attempt.examId + " \u2014 \u0645\u0631\u0627\u062c\u0639\u0629 \u0645\u0627 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645")
+      : ("Official Mock Exam " + attempt.examId + " \u2014 Post-Exam Review");
+    el("mock-review-summary-line").textContent = ar
+      ? ("\u0627\u0644\u0639\u0644\u0627\u0645\u0629: " + attempt.score + " / " + attempt.total + " (" + pct + "%) | \u0627\u0644\u0648\u0642\u062a \u0627\u0644\u0645\u0633\u062a\u063a\u0631\u0642: " + formatDurationWords(attempt.elapsedSeconds, "ar"))
+      : ("Score: " + attempt.score + " / " + attempt.total + " (" + pct + "%) | Time Taken: " + formatDurationWords(attempt.elapsedSeconds, "en"));
 
     var tbody = el("mock-review-chapter-tbody");
     clearNode(tbody);
@@ -1296,7 +1711,7 @@
       var acc = b.total > 0 ? ((b.score / b.total) * 100).toFixed(1) + "%" : "0.0%";
 
       var tr = document.createElement("tr");
-      var cells = ["Chapter " + ch, String(b.score), String(b.total), acc];
+      var cells = [(ar ? "\u0634\u0627\u0628\u062a\u0631 " : "Chapter ") + ch, String(b.score), String(b.total), acc];
       for (var k = 0; k < cells.length; k++) {
         var td = document.createElement("td");
         td.textContent = cells[k];
@@ -1328,7 +1743,9 @@
     if (filteredEntries.length === 0) {
       var perfectBox = document.createElement("div");
       perfectBox.className = "empty-state-box empty-state-success";
-      perfectBox.textContent = "Zero wrong or unanswered questions in this Mock Exam (30/30).";
+      perfectBox.textContent = ar
+        ? "\u0644\u0627 \u062a\u0648\u062c\u062f \u0623\u064a \u0625\u062c\u0627\u0628\u0627\u062a \u062e\u0627\u0637\u0626\u0629 \u0623\u0648 \u0645\u062a\u0631\u0648\u0643\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a (30/30)."
+        : "Zero wrong or unanswered questions in this Mock Exam (30/30).";
       list.appendChild(perfectBox);
       return;
     }
@@ -1349,7 +1766,7 @@
 
       var numTag = document.createElement("span");
       numTag.className = "meta-tag";
-      numTag.textContent = "Item #" + item.originalNum;
+      numTag.textContent = (ar ? "\u0633\u0624\u0627\u0644 #" : "Item #") + item.originalNum;
       metaRow.insertBefore(numTag, metaRow.firstChild);
       card.appendChild(metaRow);
 
@@ -1441,7 +1858,8 @@
 
   function renderMistakesView() {
     var totalMistakes = runtime.state.mistakesIds.length;
-    el("mistakes-total-label").textContent = "Total Unresolved Mistakes: " + totalMistakes;
+    var ar = runtime.lang === "ar";
+    el("mistakes-total-label").textContent = (ar ? "\u0625\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629: " : "Total Unresolved Mistakes: ") + totalMistakes;
 
     var zeroBox = el("mistakes-zero-state");
     var chapterEmptyBox = el("mistakes-chapter-empty-state");
@@ -1488,7 +1906,9 @@
     if (runtime.mistakes.index >= queue.length) runtime.mistakes.index = queue.length - 1;
 
     var q = queue[runtime.mistakes.index];
-    el("mistakes-counter-text").textContent = "Drill Item " + (runtime.mistakes.index + 1) + " of " + queue.length;
+    el("mistakes-counter-text").textContent = ar
+      ? ("\u0633\u0624\u0627\u0644 \u0627\u0644\u062a\u062f\u0631\u064a\u0628 " + (runtime.mistakes.index + 1) + " \u0645\u0646 " + queue.length)
+      : ("Drill Item " + (runtime.mistakes.index + 1) + " of " + queue.length);
     el("mistakes-prev-btn").disabled = runtime.mistakes.index === 0;
     el("mistakes-next-btn").disabled = runtime.mistakes.index >= queue.length - 1;
 
@@ -1613,7 +2033,13 @@
     reader.onload = function () {
       var res = importProgressJson(String(reader.result || ""), runtime.bank);
       if (!res.ok) {
-        setInlineStatus("settings-import-status", res.error, "inline-notice-err");
+        runtime.status.importFeedback = {
+          ok: false,
+          errorCode: res.errorCode,
+          errorDetail: res.errorDetail,
+          error: res.error
+        };
+        setInlineStatus("settings-import-status", formatImportError(res, runtime.lang), "inline-notice-err");
         input.value = "";
         return;
       }
@@ -1632,15 +2058,22 @@
       rebuildPracticeSession(true);
       renderMockView();
 
-      setInlineStatus(
-        "settings-import-status",
-        "Progress imported successfully (" + runtime.state.masteredIds.length + " mastered, " + runtime.state.mistakesIds.length + " mistakes).",
-        "inline-notice-ok"
-      );
+      runtime.status.importFeedback = {
+        ok: true,
+        mastered: runtime.state.masteredIds.length,
+        mistakes: runtime.state.mistakesIds.length
+      };
+      refreshSettingsStatusMessages();
       input.value = "";
     };
     reader.onerror = function () {
-      setInlineStatus("settings-import-status", "Import failed: Unable to read the selected file.", "inline-notice-err");
+      var readErr = {
+        ok: false,
+        errorCode: "read",
+        error: "Import failed: Unable to read the selected file."
+      };
+      runtime.status.importFeedback = readErr;
+      setInlineStatus("settings-import-status", formatImportError(readErr, runtime.lang), "inline-notice-err");
       input.value = "";
     };
     reader.readAsText(file);
@@ -1679,7 +2112,10 @@
     renderReadinessStrip();
     renderMockView();
     renderMistakesView();
-    setInlineStatus("settings-reset-status", "All saved progress has been permanently reset (0.0% Readiness).", "inline-notice-ok");
+    runtime.status.importFeedback = null;
+    setInlineStatus("settings-import-status", "");
+    runtime.status.resetDone = true;
+    refreshSettingsStatusMessages();
   }
 
   /* --------------------------------------------------------------------------
@@ -1687,6 +2123,14 @@
    * ----------------------------------------------------------------------- */
 
   function bindDomEvents() {
+    // Interface language toggle
+    el("lang-btn-en").addEventListener("click", function () {
+      setLanguage("en");
+    });
+    el("lang-btn-ar").addEventListener("click", function () {
+      setLanguage("ar");
+    });
+
     // Breakdown toggle
     el("toggle-breakdown-btn").addEventListener("click", function () {
       var panel = el("readiness-breakdown-panel");
@@ -1843,7 +2287,9 @@
     el("settings-export-btn").addEventListener("click", handleExportProgress);
     el("settings-import-input").addEventListener("change", handleImportFileChange);
     el("settings-reset-step1-btn").addEventListener("click", function () {
+      runtime.status.resetDone = false;
       setInlineStatus("settings-reset-status", "");
+      setInlineStatus("settings-import-status", "");
       el("settings-reset-step2").classList.remove("hidden");
     });
     el("settings-reset-cancel-btn").addEventListener("click", function () {
@@ -1865,6 +2311,7 @@
     runtime.bank = Array.isArray(root.QUESTIONS_BANK) ? root.QUESTIONS_BANK : [];
     runtime.meta = root.BANK_META || null;
     runtime.byId = buildQuestionIndex(runtime.bank);
+    runtime.lang = readSavedLang();
 
     if (el("meta-total-count")) {
       el("meta-total-count").textContent = String(runtime.bank.length || 340);
@@ -1877,6 +2324,7 @@
     }
 
     bindDomEvents();
+    applyStaticTranslations();
     renderReadinessStrip();
     rebuildPracticeSession(true);
     renderMockView();
@@ -1884,7 +2332,9 @@
 
   var BioMasterApp = {
     STORAGE_KEY: STORAGE_KEY,
+    LANG_STORAGE_KEY: LANG_STORAGE_KEY,
     CHAPTER_ORDER: CHAPTER_ORDER,
+    I18N: I18N,
     createDefaultState: createDefaultState,
     sanitizeState: sanitizeState,
     fisherYatesShuffle: fisherYatesShuffle,
@@ -1899,6 +2349,7 @@
     createMistakesDrillQueue: createMistakesDrillQueue,
     exportProgressPayload: exportProgressPayload,
     importProgressJson: importProgressJson,
+    setLanguage: setLanguage,
     boot: boot
   };
 
