@@ -1350,6 +1350,52 @@ html[dir="rtl"] .timer-readout {
   font-size: 13.5px;
 }
 
+.study-layer-label {
+  font-family: var(--font-arabic);
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--navy-primary);
+  direction: rtl;
+  text-align: right;
+  margin: 0 0 6px 0;
+}
+
+.study-ploidy-box {
+  background-color: var(--correct-bg);
+  border: 1px solid #C6DEC9;
+  border-right: 3px solid var(--correct-fg);
+  border-radius: 2px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-arabic);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.study-ploidy-box .study-box-kicker {
+  color: var(--correct-fg);
+}
+
+.study-examdna-box {
+  background-color: var(--wrong-bg);
+  border: 1px solid #E2B4B4;
+  border-right: 3px solid var(--wrong-fg);
+  border-radius: 2px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-arabic);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.study-examdna-box .study-box-kicker {
+  color: var(--wrong-fg);
+}
+
 .study-bullets {
   margin: 0 0 14px 0;
   padding: 0 20px 0 0;

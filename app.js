@@ -31,14 +31,14 @@
       navPractice: "Mode 1: Practice Bank",
       navMock: "Mode 2: Official Mock Exams (1\u20133)",
       navMistakesLabel: "Mode 3: Unified Mistakes Bank",
-      navStudy: "Study Guide (Ch 10 & 12)",
+      navStudy: "Study Guide (Ch 10, 12 & 13)",
       navSettings: "Settings & Data Safety",
       studyHeading: "Interactive Course Study Guide",
       studySubtitle: "Complete slide-by-slide explanations in clear Arabic with Campbell English terminology, real figures, exam traps, and live topic quizzes synced with your Mistakes Bank.",
       studySelectChapter: "Select Chapter:",
       studyCh10Btn: "Chapter 10: Cellular Respiration (10.1\u201310.5)",
       studyCh12Btn: "Chapter 12: Mitosis & Cell Cycle (12.1\u201312.3)",
-      studyCh13Btn: "Chapter 13 (Soon)",
+      studyCh13Btn: "Chapter 13: Meiosis & Sexual Cycles (13.1\u201313.4)",
       studyCh14Btn: "Chapter 14 (Soon)",
       guardMessage: "Active Mock Exam in progress \u2014 leave and discard current attempt?",
       guardConfirm: "Discard & Switch",
@@ -133,14 +133,14 @@
       navPractice: "\u0627\u0644\u0648\u0636\u0639 1: \u0628\u0646\u0643 \u0627\u0644\u062a\u062f\u0631\u064a\u0628",
       navMock: "\u0627\u0644\u0648\u0636\u0639 2: \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 (1\u20133)",
       navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
-      navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u0634\u0627\u0628\u062a\u0631 10 \u0648 12)",
+      navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u0634\u0627\u0628\u062a\u0631 10\u060c 12 \u0648 13)",
       navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
       studyHeading: "\u062f\u0644\u064a\u0644 \u0627\u0644\u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a \u0644\u0644\u0645\u0627\u062f\u0629",
       studySubtitle: "\u0634\u0631\u062d \u0634\u0627\u0645\u0644 \u0633\u0644\u0627\u064a\u062f \u0628\u0633\u0644\u0627\u064a\u062f \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0648\u0627\u0636\u062d\u0629 \u0645\u0639 \u0645\u0635\u0637\u0644\u062d\u0627\u062a \u0643\u0627\u0645\u0628\u0644 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u060c \u0627\u0644\u0635\u0648\u0631 \u0627\u0644\u0623\u0635\u0644\u064a\u0629\u060c \u0641\u062e\u0627\u062e \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u060c \u0648\u0623\u0633\u0626\u0644\u0629 \u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0645\u0628\u0627\u0634\u0631\u0629 \u0628\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.",
       studySelectChapter: "\u0627\u062e\u062a\u0631 \u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
       studyCh10Btn: "\u0634\u0627\u0628\u062a\u0631 10: \u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a (10.1\u201310.5)",
       studyCh12Btn: "\u0634\u0627\u0628\u062a\u0631 12: \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a \u0648\u062f\u0648\u0631\u0629 \u0627\u0644\u062e\u0644\u064a\u0629 (12.1\u201312.3)",
-      studyCh13Btn: "\u0634\u0627\u0628\u062a\u0631 13 (\u0642\u0631\u064a\u0628\u0627\u064b)",
+      studyCh13Btn: "\u0634\u0627\u0628\u062a\u0631 13: \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u0646\u0635\u0651\u0641 \u0648\u0627\u0644\u062f\u0648\u0631\u0627\u062a \u0627\u0644\u062c\u0646\u0633\u064a\u0629 (13.1\u201313.4)",
       studyCh14Btn: "\u0634\u0627\u0628\u062a\u0631 14 (\u0642\u0631\u064a\u0628\u0627\u064b)",
       guardMessage: "\u064a\u0648\u062c\u062f \u0627\u0645\u062a\u062d\u0627\u0646 \u062a\u062c\u0631\u064a\u0628\u064a \u0642\u064a\u062f \u0627\u0644\u062a\u0642\u062f\u064a\u0645 \u062d\u0627\u0644\u064a\u0627\u064b \u2014 \u0647\u0644 \u062a\u0631\u064a\u062f \u0627\u0644\u0645\u063a\u0627\u062f\u0631\u0629 \u0648\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629\u061f",
       guardConfirm: "\u0625\u0644\u063a\u0627\u0621 \u0648\u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644",
@@ -2514,7 +2514,7 @@
           intBox.className = "study-intuition-box";
           var kicker = document.createElement("span");
           kicker.className = "study-box-kicker";
-          kicker.textContent = "\u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u0628\u0633\u0627\u0637\u0629 (\u0644\u0645\u0627\u0630\u0627 \u064a\u062d\u062f\u062b \u0647\u0630\u0627\u061f):";
+          kicker.textContent = sub.intuitionKicker || "\u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u0628\u0633\u0627\u0637\u0629 (\u0644\u0645\u0627\u0630\u0627 \u064a\u062d\u062f\u062b \u0647\u0630\u0627\u061f):";
           intBox.appendChild(kicker);
           var intBody = document.createElement("div");
           intBody.innerHTML = sub.intuitionHtml;
@@ -2523,6 +2523,12 @@
         }
 
         if (Array.isArray(sub.bulletsHtml) && sub.bulletsHtml.length > 0) {
+          if (sub.bulletsKicker) {
+            var bKicker = document.createElement("div");
+            bKicker.className = "study-layer-label";
+            bKicker.textContent = sub.bulletsKicker;
+            subEl.appendChild(bKicker);
+          }
           var bulUl = document.createElement("ul");
           bulUl.className = "study-bullets";
           for (var bi = 0; bi < sub.bulletsHtml.length; bi++) {
@@ -2531,6 +2537,32 @@
             bulUl.appendChild(bli);
           }
           subEl.appendChild(bulUl);
+        }
+
+        if (sub.ploidyHtml) {
+          var ploidyBox = document.createElement("div");
+          ploidyBox.className = "study-ploidy-box";
+          var pKicker = document.createElement("span");
+          pKicker.className = "study-box-kicker";
+          pKicker.textContent = "\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a (Quantitative & Ploidy Logic):";
+          ploidyBox.appendChild(pKicker);
+          var pBody = document.createElement("div");
+          pBody.innerHTML = sub.ploidyHtml;
+          ploidyBox.appendChild(pBody);
+          subEl.appendChild(ploidyBox);
+        }
+
+        if (sub.examDnaHtml) {
+          var dnaBox = document.createElement("div");
+          dnaBox.className = "study-examdna-box";
+          var dKicker = document.createElement("span");
+          dKicker.className = "study-box-kicker";
+          dKicker.textContent = "\u0641\u062e\u0627\u062e \u0627\u0644\u062a\u0643\u0646\u0648 \u0648\u062d\u0633\u0645 \u0627\u0644\u0633\u0624\u0627\u0644 \u0628\u0627\u0644\u0646\u0638\u0631 (JUST Exam DNA & <15s Hack):";
+          dnaBox.appendChild(dKicker);
+          var dBody = document.createElement("div");
+          dBody.innerHTML = sub.examDnaHtml;
+          dnaBox.appendChild(dBody);
+          subEl.appendChild(dnaBox);
         }
 
         if (Array.isArray(sub.figures) && sub.figures.length > 0) {
