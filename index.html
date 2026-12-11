@@ -75,6 +75,8 @@
             </div>
           </div>
 
+          <div id="mock-review-verdict-banner" class="verdict-banner hidden"></div>
+
           <div class="table-scroll">
             <table class="academic-table" id="readiness-chapter-table">
               <thead>
@@ -110,6 +112,9 @@
         </button>
         <button type="button" class="mode-tab" data-mode="study" id="nav-tab-study" data-i18n="navStudy">
           Study Guide (All Chapters)
+        </button>
+        <button type="button" class="mode-tab" data-mode="review" id="nav-tab-review" data-i18n="navReview">
+          Rapid Review &amp; Sniper
         </button>
         <button type="button" class="mode-tab" data-mode="settings" id="nav-tab-settings" data-i18n="navSettings">
           Settings &amp; Data Safety
@@ -221,6 +226,8 @@
             </label>
           </div>
 
+          <div id="mock-sniper-container" class="mock-list"></div>
+
           <div id="mock-exam-cards" class="mock-list"></div>
         </div>
 
@@ -277,6 +284,8 @@
               <button type="button" id="mock-back-to-list-btn" class="btn btn-secondary" data-i18n="backToMocksBtn">&larr; Back to Mock Exams</button>
             </div>
           </div>
+
+          <div id="mock-review-verdict-banner" class="verdict-banner hidden"></div>
 
           <div class="table-scroll">
             <table class="academic-table" id="mock-review-chapter-table">
@@ -385,6 +394,32 @@
         <div id="study-content-root" class="study-content-root"></div>
       </section>
 
+      <!-- RAPID HIGH-SPEED FINAL REVIEW PAGE -->
+      <section id="view-review" class="mode-view hidden" aria-labelledby="nav-tab-review">
+        <div class="panel-header-bar review-top-banner">
+          <div class="review-top-copy">
+            <h2 class="section-heading" data-i18n="reviewHeading">Rapid Final Review &mdash; 20 Minutes Before Exam</h2>
+            <p class="section-subtitle" data-i18n="reviewSubtitle">Ultra-dense high-yield summary for Ch 10 (10.1&ndash;10.5), Ch 12, Ch 13, Ch 14 (14.1&ndash;14.3 ONLY) + Deadly 15 JUST Traps.</p>
+          </div>
+          <div class="review-top-cta">
+            <button type="button" id="review-jump-traps-btn" class="btn btn-secondary" data-i18n="reviewJumpTrapsBtn">Deadly 15 JUST Traps</button>
+            <button type="button" id="review-launch-sniper-btn" class="btn btn-primary" data-i18n="reviewLaunchSniperBtn">Launch 30-Q JUST Sniper Exam &rarr;</button>
+          </div>
+        </div>
+
+        <div class="filter-toolbar review-tabs-bar" id="review-tabs-bar">
+          <div class="filter-group">
+            <button type="button" class="btn btn-primary review-tab-btn" data-review-tab="ch10" id="review-tab-btn-ch10" data-i18n="reviewTabCh10">Ch 10 Lightning</button>
+            <button type="button" class="btn btn-secondary review-tab-btn" data-review-tab="ch12" id="review-tab-btn-ch12" data-i18n="reviewTabCh12">Ch 12 Lightning</button>
+            <button type="button" class="btn btn-secondary review-tab-btn" data-review-tab="ch13" id="review-tab-btn-ch13" data-i18n="reviewTabCh13">Ch 13 Lightning</button>
+            <button type="button" class="btn btn-secondary review-tab-btn" data-review-tab="ch14" id="review-tab-btn-ch14" data-i18n="reviewTabCh14">Ch 14 Lightning</button>
+            <button type="button" class="btn btn-secondary review-tab-btn" data-review-tab="traps" id="review-tab-btn-traps" data-i18n="reviewTabTraps">Deadly 15 Traps</button>
+          </div>
+        </div>
+
+        <div id="review-content-root" class="review-content-root"></div>
+      </section>
+
       <!-- MODE 5: SETTINGS & DATA SAFETY -->
       <section id="view-settings" class="mode-view hidden" aria-labelledby="nav-tab-settings">
         <div class="panel-header-bar">
@@ -460,6 +495,8 @@
   <script src="study_ch12.js"></script>
   <script src="study_ch13.js"></script>
   <script src="study_ch14.js"></script>
+  <script src="rapid_review.js"></script>
+  <script src="sniper_exam.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

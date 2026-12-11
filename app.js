@@ -32,7 +32,17 @@
       navMock: "Mode 2: Official Mock Exams (1\u20133)",
       navMistakesLabel: "Mode 3: Unified Mistakes Bank",
       navStudy: "Study Guide (All Chapters)",
+      navReview: "Rapid Review & Sniper",
       navSettings: "Settings & Data Safety",
+      reviewHeading: "Rapid Final Review \u2014 20 Minutes Before Exam",
+      reviewSubtitle: "Ultra-dense high-yield summary for Ch 10 (10.1\u201310.5), Ch 12, Ch 13, Ch 14 (14.1\u201314.3 ONLY) + Deadly 15 JUST Traps.",
+      reviewJumpTrapsBtn: "Deadly 15 JUST Traps",
+      reviewLaunchSniperBtn: "Launch 30-Q JUST Sniper Exam \u2192",
+      reviewTabCh10: "Ch 10 Lightning",
+      reviewTabCh12: "Ch 12 Lightning",
+      reviewTabCh13: "Ch 13 Lightning",
+      reviewTabCh14: "Ch 14 Lightning",
+      reviewTabTraps: "Deadly 15 Traps",
       studyHeading: "Interactive Course Study Guide",
       studySubtitle: "Complete slide-by-slide explanations in clear Arabic with Campbell English terminology, real figures, exam traps, and live topic quizzes synced with your Mistakes Bank.",
       studySelectChapter: "Select Chapter:",
@@ -134,7 +144,17 @@
       navMock: "\u0627\u0644\u0648\u0636\u0639 2: \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629 (1\u20133)",
       navMistakesLabel: "\u0627\u0644\u0648\u0636\u0639 3: \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0648\u062d\u0651\u062f",
       navStudy: "\u0634\u0631\u062d \u0627\u0644\u0645\u0627\u062f\u0629 (\u062c\u0645\u064a\u0639 \u0627\u0644\u0634\u0627\u0628\u062a\u0631\u0627\u062a)",
+      navReview: "\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629 \u0648\u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a",
       navSettings: "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0648\u062d\u0641\u0638 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a",
+      reviewHeading: "\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629 \u0627\u0644\u062e\u0627\u0637\u0641\u0629 \u2014 20 \u062f\u0642\u064a\u0642\u0629 \u0642\u0628\u0644 \u0627\u0644\u0642\u0627\u0639\u0629",
+      reviewSubtitle: "\u0645\u0644\u062e\u0635 \u0645\u0643\u062b\u0641 \u0641\u0627\u0626\u0642 \u0627\u0644\u0633\u0631\u0639\u0629 \u0644\u0634\u0628\u0627\u062a\u0631 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062b\u0627\u0646\u064a: 10 (10.1\u201310.5)\u060c 12\u060c 13\u060c 14 (14.1\u201314.3 \u0641\u0642\u0637) + \u0623\u062e\u0637\u0631 15 \u0641\u062e\u0627\u064b \u0641\u064a \u0627\u0644\u062a\u0643\u0646\u0648.",
+      reviewJumpTrapsBtn: "\u0631\u0627\u062f\u0627\u0631 \u0623\u062e\u0637\u0631 15 \u0641\u062e\u0627\u064b",
+      reviewLaunchSniperBtn: "\u0627\u0628\u062f\u0623 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a (30 \u0633\u0624\u0627\u0644\u0627\u064b) \u2190",
+      reviewTabCh10: "\u0634\u0627\u0628\u062a\u0631 10: \u0627\u0644\u062a\u0646\u0641\u0633",
+      reviewTabCh12: "\u0634\u0627\u0628\u062a\u0631 12: \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a",
+      reviewTabCh13: "\u0634\u0627\u0628\u062a\u0631 13: \u0627\u0644\u0645\u064a\u0648\u0632\u064a",
+      reviewTabCh14: "\u0634\u0627\u0628\u062a\u0631 14: \u0627\u0644\u0645\u0646\u062f\u0644\u064a\u0629",
+      reviewTabTraps: "\u0623\u062e\u0637\u0631 15 \u0641\u062e\u0627\u064b",
       studyHeading: "\u062f\u0644\u064a\u0644 \u0627\u0644\u062f\u0631\u0627\u0633\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a \u0644\u0644\u0645\u0627\u062f\u0629",
       studySubtitle: "\u0634\u0631\u062d \u0634\u0627\u0645\u0644 \u0633\u0644\u0627\u064a\u062f \u0628\u0633\u0644\u0627\u064a\u062f \u0628\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0648\u0627\u0636\u062d\u0629 \u0645\u0639 \u0645\u0635\u0637\u0644\u062d\u0627\u062a \u0643\u0627\u0645\u0628\u0644 \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629\u060c \u0627\u0644\u0635\u0648\u0631 \u0627\u0644\u0623\u0635\u0644\u064a\u0629\u060c \u0641\u062e\u0627\u062e \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u060c \u0648\u0623\u0633\u0626\u0644\u0629 \u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0645\u0631\u062a\u0628\u0637\u0629 \u0645\u0628\u0627\u0634\u0631\u0629 \u0628\u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.",
       studySelectChapter: "\u0627\u062e\u062a\u0631 \u0627\u0644\u0634\u0627\u0628\u062a\u0631:",
@@ -226,23 +246,77 @@
    * Pure Utility & Engine Functions (Node-testable, DOM-independent)
    * ----------------------------------------------------------------------- */
 
+  var SNIPER_BLUEPRINT_DIST = { 10: 10, 12: 7, 13: 7, 14: 6 };
+
+  function normalizeSniperQuestion(q) {
+    if (!q || typeof q !== "object") return null;
+    var cat = q.category || "conceptual_trap";
+    if (q.type === "calc") cat = "calculation";
+    else if (q.type === "figure") cat = "figure";
+    else if (q.type === "past_exam") cat = "past_exam";
+    else if (q.type === "conceptual") cat = "conceptual_trap";
+
+    return {
+      id: q.id,
+      chapter: q.chapter,
+      concept: q.concept || q.topic || "High-Yield",
+      category: cat,
+      isPastExam: Boolean(q.isPastExam || q.type === "past_exam"),
+      isSniper: true,
+      figureRef: q.figureRef || null,
+      imagePath: q.imagePath || null,
+      svgDiagram: q.svgDiagram || null,
+      question: q.question,
+      options: Array.isArray(q.options) ? q.options.slice() : [],
+      correctAnswerText: q.correctAnswerText || q.answer,
+      explanation: q.explanation || "",
+      wrongReason: q.wrongReason || "",
+      shortcut: q.shortcut || ""
+    };
+  }
+
+  function getGlobalSniperQuestions() {
+    var list = [];
+    if (root && root.SNIPER_EXAM_DATA && Array.isArray(root.SNIPER_EXAM_DATA.questions)) {
+      list = root.SNIPER_EXAM_DATA.questions;
+    } else if (root && Array.isArray(root.SNIPER_EXAM_QUESTIONS)) {
+      list = root.SNIPER_EXAM_QUESTIONS;
+    }
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var n = normalizeSniperQuestion(list[i]);
+      if (n && typeof n.id === "string") out.push(n);
+    }
+    return out;
+  }
+
   function createDefaultState() {
     return {
       version: 1,
       masteredIds: [],
       mistakesIds: [],
       mockBestScores: { "1": null, "2": null, "3": null },
-      mockAttempts: { "1": null, "2": null, "3": null }
+      mockAttempts: { "1": null, "2": null, "3": null },
+      sniperBestScore: null,
+      sniperAttempt: null
     };
   }
 
   function buildQuestionIndex(bank) {
     var byId = Object.create(null);
-    if (!Array.isArray(bank)) return byId;
-    for (var i = 0; i < bank.length; i++) {
-      var q = bank[i];
-      if (q && typeof q.id === "string") {
-        byId[q.id] = q;
+    if (Array.isArray(bank)) {
+      for (var i = 0; i < bank.length; i++) {
+        var q = bank[i];
+        if (q && typeof q.id === "string") {
+          byId[q.id] = q;
+        }
+      }
+    }
+    var sniperList = getGlobalSniperQuestions();
+    for (var s = 0; s < sniperList.length; s++) {
+      var sq = sniperList[s];
+      if (!byId[sq.id]) {
+        byId[sq.id] = sq;
       }
     }
     return byId;
@@ -367,6 +441,17 @@
       clean.mockAttempts[key] = sanitizeMockAttempt(rawAttempt, Number(key), byId);
     }
 
+    var sniperScore = raw.sniperBestScore;
+    if (typeof sniperScore === "number" && isFinite(sniperScore)) {
+      var sClamped = Math.round(sniperScore);
+      if (sClamped < 0) sClamped = 0;
+      if (sClamped > 30) sClamped = 30;
+      clean.sniperBestScore = sClamped;
+    } else {
+      clean.sniperBestScore = null;
+    }
+    clean.sniperAttempt = sanitizeMockAttempt(raw.sniperAttempt, "sniper", byId);
+
     return clean;
   }
 
@@ -398,10 +483,13 @@
   }
 
   function recordQuestionOutcome(state, questionId, isCorrect) {
+    var isSniperQ = typeof questionId === "string" && questionId.indexOf("sniper_") === 0;
     var nextMastered = state.masteredIds.filter(function (id) { return id !== questionId; });
     var nextMistakes = state.mistakesIds.filter(function (id) { return id !== questionId; });
     if (isCorrect) {
-      nextMastered.push(questionId);
+      if (!isSniperQ) {
+        nextMastered.push(questionId);
+      }
     } else {
       nextMistakes.push(questionId);
     }
@@ -418,7 +506,9 @@
         "1": state.mockAttempts["1"],
         "2": state.mockAttempts["2"],
         "3": state.mockAttempts["3"]
-      }
+      },
+      sniperBestScore: typeof state.sniperBestScore === "number" ? state.sniperBestScore : null,
+      sniperAttempt: state.sniperAttempt || null
     };
   }
 
@@ -437,16 +527,28 @@
       : (safeBank.length > 0 ? safeBank.length : 340);
 
     var byId = buildQuestionIndex(safeBank);
+    var mainBankSet = Object.create(null);
+    for (var bIdx = 0; bIdx < safeBank.length; bIdx++) {
+      if (safeBank[bIdx] && typeof safeBank[bIdx].id === "string") {
+        mainBankSet[safeBank[bIdx].id] = true;
+      }
+    }
     var masteredSet = Object.create(null);
     var mistakeSet = Object.create(null);
+    var masteredCount = 0;
     for (var i = 0; i < state.masteredIds.length; i++) {
-      masteredSet[state.masteredIds[i]] = true;
+      var mId = state.masteredIds[i];
+      if (!masteredSet[mId]) {
+        masteredSet[mId] = true;
+        if (safeBank.length === 0 || mainBankSet[mId]) {
+          masteredCount += 1;
+        }
+      }
     }
     for (var j = 0; j < state.mistakesIds.length; j++) {
       mistakeSet[state.mistakesIds[j]] = true;
     }
 
-    var masteredCount = state.masteredIds.length;
     var mistakesCount = state.mistakesIds.length;
     var attemptedCount = masteredCount + mistakesCount;
 
@@ -583,6 +685,9 @@
   }
 
   function getMockExamQuestions(examId, bank, meta) {
+    if (String(examId) === "sniper") {
+      return getGlobalSniperQuestions();
+    }
     var numericId = Number(examId);
     var safeBank = Array.isArray(bank) ? bank : [];
     var byId = buildQuestionIndex(safeBank);
@@ -604,15 +709,17 @@
   }
 
   function gradeMockExam(state, examId, sessionEntries, elapsedSeconds, bank, meta) {
-    var numericId = Number(examId);
-    var key = String(numericId);
+    var isSniper = String(examId) === "sniper";
+    var numericId = isSniper ? "sniper" : Number(examId);
+    var key = isSniper ? "sniper" : String(numericId);
+    var distRef = isSniper ? SNIPER_BLUEPRINT_DIST : MOCK_BLUEPRINT_DIST;
     var byId = buildQuestionIndex(bank);
 
     var chapterBreakdown = {
-      "10": { score: 0, total: MOCK_BLUEPRINT_DIST[10] },
-      "12": { score: 0, total: MOCK_BLUEPRINT_DIST[12] },
-      "13": { score: 0, total: MOCK_BLUEPRINT_DIST[13] },
-      "14": { score: 0, total: MOCK_BLUEPRINT_DIST[14] }
+      "10": { score: 0, total: distRef[10] },
+      "12": { score: 0, total: distRef[12] },
+      "13": { score: 0, total: distRef[13] },
+      "14": { score: 0, total: distRef[14] }
     };
 
     // Reset totals from actual entries in case custom/partial test arrays are passed
@@ -655,10 +762,6 @@
       }
     }
 
-    var prevBest = nextState.mockBestScores[key];
-    var newBest = prevBest === null ? score : Math.max(prevBest, score);
-    nextState.mockBestScores[key] = newBest;
-
     var attempt = {
       examId: numericId,
       score: score,
@@ -668,7 +771,17 @@
       chapterBreakdown: chapterBreakdown,
       entries: gradedEntries
     };
-    nextState.mockAttempts[key] = attempt;
+
+    if (isSniper) {
+      var prevSniperBest = typeof nextState.sniperBestScore === "number" ? nextState.sniperBestScore : null;
+      nextState.sniperBestScore = prevSniperBest === null ? score : Math.max(prevSniperBest, score);
+      nextState.sniperAttempt = attempt;
+    } else {
+      var prevBest = nextState.mockBestScores[key];
+      var newBest = prevBest === null ? score : Math.max(prevBest, score);
+      nextState.mockBestScores[key] = newBest;
+      nextState.mockAttempts[key] = attempt;
+    }
 
     return {
       state: nextState,
@@ -706,7 +819,9 @@
         "1": state.mockAttempts["1"],
         "2": state.mockAttempts["2"],
         "3": state.mockAttempts["3"]
-      }
+      },
+      sniperBestScore: typeof state.sniperBestScore === "number" ? state.sniperBestScore : null,
+      sniperAttempt: state.sniperAttempt || null
     };
   }
 
@@ -920,6 +1035,10 @@
       answers: Object.create(null)
     },
 
+    review: {
+      activeTab: "ch10"
+    },
+
     status: {
       importFeedback: null,
       resetDone: false
@@ -1035,6 +1154,8 @@
       renderMistakesView();
     } else if (runtime.activeMode === "study") {
       renderStudyView();
+    } else if (runtime.activeMode === "review") {
+      renderReviewView();
     }
     refreshSettingsStatusMessages();
   }
@@ -1098,7 +1219,7 @@
 
   function renderFigureBox(container, q) {
     clearNode(container);
-    if (!q.imagePath) {
+    if (!q.imagePath && !q.svgDiagram) {
       container.classList.add("hidden");
       return;
     }
@@ -1108,6 +1229,21 @@
     var captionText = q.figureRef
       ? ((ar ? "\u0645\u0631\u062c\u0639 \u0627\u0644\u0634\u0643\u0644: " : "Figure Ref: ") + q.figureRef)
       : (ar ? "\u0634\u0643\u0644 \u0645\u0646 \u0627\u0644\u0645\u0627\u062f\u0629" : "Course Figure");
+
+    if (q.svgDiagram) {
+      var wrap = document.createElement("div");
+      wrap.className = "sniper-svg-wrap";
+      wrap.innerHTML = q.svgDiagram;
+      container.appendChild(wrap);
+
+      var svgCapRow = document.createElement("div");
+      svgCapRow.className = "figure-caption-row";
+      var svgCapSpan = document.createElement("span");
+      svgCapSpan.textContent = captionText;
+      svgCapRow.appendChild(svgCapSpan);
+      container.appendChild(svgCapRow);
+      return;
+    }
 
     var img = document.createElement("img");
     img.className = "figure-img";
@@ -1139,23 +1275,38 @@
 
     var statusHeading = document.createElement("p");
     statusHeading.className = "feedback-status-heading";
-    statusHeading.textContent = isCorrect ? "إجابة صحيحة (Correct)" : "إجابة خاطئة (Incorrect)";
+    statusHeading.textContent = isCorrect ? "\u0625\u062c\u0627\u0628\u0629 \u0635\u062d\u064a\u062d\u0629 (Correct)" : "\u0625\u062c\u0627\u0628\u0629 \u062e\u0627\u0637\u0626\u0629 (Incorrect)";
     panel.appendChild(statusHeading);
 
     var rationale = document.createElement("p");
     rationale.className = "feedback-rationale-row";
     if (isCorrect) {
-      rationale.textContent = "اختيارك «" + chosenText + "» هو الخيار الصحيح.";
+      rationale.textContent = "\u0627\u062e\u062a\u064a\u0627\u0631\u0643 \u00ab" + chosenText + "\u00bb \u0647\u0648 \u0627\u0644\u062e\u064a\u0627\u0631 \u0627\u0644\u0635\u062d\u064a\u062d.";
     } else if (chosenText === null) {
-      rationale.textContent = "لم تقم باختيار إجابة (Unanswered). الإجابة الصحيحة هي: «" + q.correctAnswerText + "».";
+      rationale.textContent = "\u0644\u0645 \u062a\u0642\u0645 \u0628\u0627\u062e\u062a\u064a\u0627\u0631 \u0625\u062c\u0627\u0628\u0629 (Unanswered). \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0647\u064a: \u00ab" + q.correctAnswerText + "\u00bb.";
     } else {
-      rationale.textContent = "خيارك «" + chosenText + "» غير صحيح، بينما الخيار الصحيح هو: «" + q.correctAnswerText + "».";
+      rationale.textContent = "\u062e\u064a\u0627\u0631\u0643 \u00ab" + chosenText + "\u00bb \u063a\u064a\u0631 \u0635\u062d\u064a\u062d\u060c \u0628\u064a\u0646\u0645\u0627 \u0627\u0644\u062e\u064a\u0627\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0647\u0648: \u00ab" + q.correctAnswerText + "\u00bb.";
     }
     panel.appendChild(rationale);
 
+    if (!isCorrect && q.wrongReason) {
+      var trapNote = document.createElement("p");
+      trapNote.className = "feedback-rationale-row";
+      if (q.isSniper) {
+        trapNote.innerHTML = "<strong>\u0633\u0628\u0628 \u0627\u0644\u062e\u0637\u0623 / \u0627\u0644\u0641\u062e:</strong> " + q.wrongReason;
+      } else {
+        trapNote.textContent = q.wrongReason;
+      }
+      panel.appendChild(trapNote);
+    }
+
     var expBody = document.createElement("p");
     expBody.className = "feedback-explanation-body";
-    expBody.textContent = q.explanation || "";
+    if (q.isSniper) {
+      expBody.innerHTML = q.explanation || "";
+    } else {
+      expBody.textContent = q.explanation || "";
+    }
     panel.appendChild(expBody);
 
     var shortcutBox = document.createElement("div");
@@ -1167,7 +1318,11 @@
     shortcutBox.appendChild(shortcutTitle);
 
     var shortcutText = document.createElement("span");
-    shortcutText.textContent = q.shortcut || "";
+    if (q.isSniper) {
+      shortcutText.innerHTML = q.shortcut || "";
+    } else {
+      shortcutText.textContent = q.shortcut || "";
+    }
     shortcutBox.appendChild(shortcutText);
 
     panel.appendChild(shortcutBox);
@@ -1294,7 +1449,7 @@
     runtime.pendingModeSwitch = null;
     el("mode-switch-guard").classList.add("hidden");
 
-    var modes = ["practice", "mock", "mistakes", "study", "settings"];
+    var modes = ["practice", "mock", "mistakes", "study", "review", "settings"];
     for (var i = 0; i < modes.length; i++) {
       var m = modes[i];
       var view = el("view-" + m);
@@ -1320,6 +1475,8 @@
       renderMistakesView();
     } else if (targetMode === "study") {
       renderStudyView();
+    } else if (targetMode === "review") {
+      renderReviewView();
     }
   }
 
@@ -1468,7 +1625,7 @@
     var timed = el("mock-timer-toggle").checked;
     runtime.mock.reviewExamId = null;
     runtime.mock.session = {
-      examId: Number(examId),
+      examId: String(examId) === "sniper" ? "sniper" : Number(examId),
       questions: shuffledQuestions,
       shuffledOptionsById: shuffledOptionsById,
       chosenById: Object.create(null),
@@ -1549,9 +1706,86 @@
   }
 
   function renderMockSelector() {
+    var sniperHost = el("mock-sniper-container");
     var container = el("mock-exam-cards");
+    if (sniperHost) clearNode(sniperHost);
     clearNode(container);
     var ar = runtime.lang === "ar";
+
+    // Dedicated High-Probability 30-Question Sniper Exam Card
+    var sniperBest = typeof runtime.state.sniperBestScore === "number" ? runtime.state.sniperBestScore : null;
+    var sniperAttempt = runtime.state.sniperAttempt || null;
+    var sniperCard = document.createElement("div");
+    sniperCard.className = "mock-row-card sniper-row-card";
+
+    var sInfo = document.createElement("div");
+    var sBadgeKicker = document.createElement("span");
+    sBadgeKicker.className = "sniper-badge-kicker";
+    sBadgeKicker.textContent = ar ? "امتحان التوقعات عالي الدقة" : "HIGH-PROBABILITY SNIPER EXAM";
+    sInfo.appendChild(sBadgeKicker);
+
+    var sTitle = document.createElement("h3");
+    sTitle.className = "sniper-row-title";
+    sTitle.textContent = ar
+      ? "\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a \u0627\u0644\u062d\u0627\u0633\u0645 \u2014 JUST Second Sniper Exam"
+      : "JUST Second Exam \u2014 30-Question High-Probability Sniper Exam";
+    sInfo.appendChild(sTitle);
+
+    var sMetaLine = document.createElement("div");
+    sMetaLine.className = "mock-row-meta";
+    sMetaLine.textContent = ar
+      ? "30 \u0633\u0624\u0627\u0644\u0627\u064b (10 \u0634\u0627\u0628\u062a\u0631 10 + 7 \u0634\u0627\u0628\u062a\u0631 12 + 7 \u0634\u0627\u0628\u062a\u0631 13 + 6 \u0634\u0627\u0628\u062a\u0631 14) | 10 \u0631\u0633\u0648\u0645\u0627\u062a \u0645\u0624\u0634\u0631\u0629"
+      : "30 Questions (10 Ch 10 + 7 Ch 12 + 7 Ch 13 + 6 Ch 14) | 10 Labeled SVG Figures";
+    sInfo.appendChild(sMetaLine);
+    sniperCard.appendChild(sInfo);
+
+    var sActions = document.createElement("div");
+    sActions.className = "mock-row-actions";
+
+    var sBestBadge = document.createElement("span");
+    sBestBadge.className = "mock-score-badge";
+    if (ar) {
+      sBestBadge.textContent = sniperBest !== null ? ("\u0623\u0639\u0644\u0649 \u0639\u0644\u0627\u0645\u0629: " + sniperBest + " / 30") : "\u0623\u0639\u0644\u0649 \u0639\u0644\u0627\u0645\u0629: \u0644\u0645 \u064a\u064f\u0642\u062f\u0651\u0645 \u0628\u0639\u062f";
+    } else {
+      sBestBadge.textContent = sniperBest !== null ? ("Best Score: " + sniperBest + " / 30") : "Best Score: Not Taken";
+    }
+    sActions.appendChild(sBestBadge);
+
+    if (sniperAttempt) {
+      var sReviewBtn = document.createElement("button");
+      sReviewBtn.type = "button";
+      sReviewBtn.className = "btn btn-secondary";
+      sReviewBtn.textContent = ar
+        ? ("\u0639\u0631\u0636 \u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 (" + sniperAttempt.score + "/30)")
+        : ("View Last Review (" + sniperAttempt.score + "/30)");
+      sReviewBtn.addEventListener("click", function () {
+        runtime.mock.reviewExamId = "sniper";
+        runtime.mock.reviewFilter = "all";
+        renderMockView();
+      });
+      sActions.appendChild(sReviewBtn);
+    }
+
+    var sStartBtn = document.createElement("button");
+    sStartBtn.type = "button";
+    sStartBtn.id = "mock-sniper-start-btn";
+    sStartBtn.className = "btn btn-primary";
+    if (ar) {
+      sStartBtn.textContent = sniperBest !== null ? "\u0625\u0639\u0627\u062f\u0629 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a" : "\u0628\u062f\u0621 \u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a (30 \u0633\u0624\u0627\u0644\u0627\u064b)";
+    } else {
+      sStartBtn.textContent = sniperBest !== null ? "Retake Sniper Exam" : "Start Sniper Exam (30 Qs)";
+    }
+    sStartBtn.addEventListener("click", function () {
+      startMockExam("sniper");
+    });
+    sActions.appendChild(sStartBtn);
+
+    sniperCard.appendChild(sActions);
+    if (sniperHost) {
+      sniperHost.appendChild(sniperCard);
+    } else {
+      container.appendChild(sniperCard);
+    }
 
     var examIds = [1, 2, 3];
     for (var i = 0; i < examIds.length; i++) {
@@ -1629,7 +1863,13 @@
     var ar = runtime.lang === "ar";
 
     var q = session.questions[session.currentIndex];
-    el("mock-active-title").textContent = (ar ? "\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " : "Official Mock Exam ") + session.examId;
+    if (String(session.examId) === "sniper") {
+      el("mock-active-title").textContent = ar
+        ? "\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a \u0627\u0644\u062d\u0627\u0633\u0645 \u2014 JUST Sniper Exam"
+        : "JUST Second Sniper Exam (30 Questions)";
+    } else {
+      el("mock-active-title").textContent = (ar ? "\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " : "Official Mock Exam ") + session.examId;
+    }
     el("mock-active-progress").textContent = ar
       ? ("\u0627\u0644\u0633\u0624\u0627\u0644 " + (session.currentIndex + 1) + " \u0645\u0646 " + session.questions.length)
       : ("Question " + (session.currentIndex + 1) + " of " + session.questions.length);
@@ -1713,7 +1953,8 @@
 
   function renderMockReview() {
     var key = String(runtime.mock.reviewExamId);
-    var attempt = runtime.state.mockAttempts[key];
+    var isSniper = key === "sniper";
+    var attempt = isSniper ? runtime.state.sniperAttempt : runtime.state.mockAttempts[key];
     if (!attempt) {
       runtime.mock.reviewExamId = null;
       renderMockView();
@@ -1722,18 +1963,51 @@
 
     var ar = runtime.lang === "ar";
     var pct = attempt.total > 0 ? ((attempt.score / attempt.total) * 100).toFixed(1) : "0.0";
-    el("mock-review-title").textContent = ar
-      ? ("\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " + attempt.examId + " \u2014 \u0645\u0631\u0627\u062c\u0639\u0629 \u0645\u0627 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645")
-      : ("Official Mock Exam " + attempt.examId + " \u2014 Post-Exam Review");
+    if (isSniper) {
+      el("mock-review-title").textContent = ar
+        ? "\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a \u0627\u0644\u062d\u0627\u0633\u0645 \u2014 \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0648\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629"
+        : "JUST Second Sniper Exam \u2014 Post-Exam Verdict & Review";
+    } else {
+      el("mock-review-title").textContent = ar
+        ? ("\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a \u0627\u0644\u0631\u0633\u0645\u064a " + attempt.examId + " \u2014 \u0645\u0631\u0627\u062c\u0639\u0629 \u0645\u0627 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645")
+        : ("Official Mock Exam " + attempt.examId + " \u2014 Post-Exam Review");
+    }
     el("mock-review-summary-line").textContent = ar
       ? ("\u0627\u0644\u0639\u0644\u0627\u0645\u0629: " + attempt.score + " / " + attempt.total + " (" + pct + "%) | \u0627\u0644\u0648\u0642\u062a \u0627\u0644\u0645\u0633\u062a\u063a\u0631\u0642: " + formatDurationWords(attempt.elapsedSeconds, "ar"))
       : ("Score: " + attempt.score + " / " + attempt.total + " (" + pct + "%) | Time Taken: " + formatDurationWords(attempt.elapsedSeconds, "en"));
 
+    var verdictBanner = el("mock-review-verdict-banner");
+    if (verdictBanner) {
+      if (isSniper) {
+        verdictBanner.className = "verdict-banner";
+        if (attempt.score >= 27) {
+          verdictBanner.classList.add("verdict-banner-ready");
+          verdictBanner.textContent = ar
+            ? ("\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629: \u0645\u0645\u062a\u0627\u0632 (" + attempt.score + "/30) \u2014 \u0623\u0646\u062a \u062c\u0627\u0647\u0632 \u0644\u062d\u0635\u062f 30/30. \u0631\u0627\u062c\u0639 \u0623\u064a \u0623\u062e\u0637\u0627\u0621 \u0645\u062a\u0628\u0642\u064a\u0629 \u0641\u064a \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.")
+            : ("Exam Verdict: READY FOR 30/30 (" + attempt.score + "/30). Any missed questions were synced to your Mistakes Bank.");
+        } else if (attempt.score >= 21) {
+          verdictBanner.classList.add("verdict-banner-close");
+          verdictBanner.textContent = ar
+            ? ("\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629: \u0642\u0631\u064a\u0628 \u0645\u0646 \u0627\u0644\u0643\u0645\u0627\u0644 (" + attempt.score + "/30) \u2014 \u062a\u0645 \u062a\u0631\u062d\u064a\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062e\u0627\u0637\u0626\u0629 \u0625\u0644\u0649 \u0628\u0646\u0643 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0644\u0625\u062a\u0642\u0627\u0646\u0647\u0627 \u0641\u0648\u0631\u0627\u064b.")
+            : ("Exam Verdict: CLOSE TO TARGET (" + attempt.score + "/30). Review wrong answers below and drill them in Mode 3 Mistakes Bank.");
+        } else {
+          verdictBanner.classList.add("verdict-banner-needs");
+          verdictBanner.textContent = ar
+            ? ("\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629: \u064a\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629 \u0641\u062e\u0627\u062e \u0627\u0644\u062a\u0643\u0646\u0648 (" + attempt.score + "/30) \u2014 \u0631\u0627\u062c\u0639 \u0642\u0627\u0626\u0645\u0629 Deadly 15 Traps \u0648\u0623\u062a\u0642\u0646 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0627\u0644\u0645\u0631\u062d\u0644\u0629.")
+            : ("Exam Verdict: REVIEW DEADLY 15 TRAPS (" + attempt.score + "/30). All missed questions have been synced to your Mistakes Bank.");
+        }
+      } else {
+        verdictBanner.className = "verdict-banner hidden";
+        verdictBanner.textContent = "";
+      }
+    }
+
+    var distRef = isSniper ? SNIPER_BLUEPRINT_DIST : MOCK_BLUEPRINT_DIST;
     var tbody = el("mock-review-chapter-tbody");
     clearNode(tbody);
     for (var c = 0; c < CHAPTER_ORDER.length; c++) {
       var ch = CHAPTER_ORDER[c];
-      var b = attempt.chapterBreakdown[String(ch)] || { score: 0, total: MOCK_BLUEPRINT_DIST[ch] };
+      var b = attempt.chapterBreakdown[String(ch)] || { score: 0, total: distRef[ch] };
       var acc = b.total > 0 ? ((b.score / b.total) * 100).toFixed(1) + "%" : "0.0%";
 
       var tr = document.createElement("tr");
@@ -1858,7 +2132,12 @@
       reviewView.classList.add("hidden");
       activeView.classList.remove("hidden");
       renderMockActive();
-    } else if (runtime.mock.reviewExamId !== null && runtime.state.mockAttempts[String(runtime.mock.reviewExamId)]) {
+    } else if (
+      runtime.mock.reviewExamId !== null &&
+      (String(runtime.mock.reviewExamId) === "sniper"
+        ? runtime.state.sniperAttempt
+        : runtime.state.mockAttempts[String(runtime.mock.reviewExamId)])
+    ) {
       selectorView.classList.add("hidden");
       activeView.classList.add("hidden");
       reviewView.classList.remove("hidden");
@@ -2590,6 +2869,169 @@
   }
 
   /* --------------------------------------------------------------------------
+   * Rapid High-Speed Final Review View
+   * ----------------------------------------------------------------------- */
+
+  function renderReviewView() {
+    var rootEl = el("review-content-root");
+    if (!rootEl) return;
+    clearNode(rootEl);
+
+    var data = root && root.RAPID_REVIEW_DATA ? root.RAPID_REVIEW_DATA : null;
+    if (!data || !Array.isArray(data.tabs) || data.tabs.length === 0) {
+      var missingBox = document.createElement("div");
+      missingBox.className = "empty-state-box";
+      missingBox.textContent = "Rapid Review data module not loaded.";
+      rootEl.appendChild(missingBox);
+      return;
+    }
+
+    var activeId = runtime.review.activeTab || "ch10";
+    var tabBtns = document.querySelectorAll(".review-tab-btn");
+    for (var t = 0; t < tabBtns.length; t++) {
+      var btn = tabBtns[t];
+      var tId = btn.getAttribute("data-review-tab");
+      btn.classList.remove("btn-primary", "btn-secondary");
+      btn.classList.add(tId === activeId ? "btn-primary" : "btn-secondary");
+    }
+
+    var activeTab = data.tabs[0];
+    for (var i = 0; i < data.tabs.length; i++) {
+      if (data.tabs[i].id === activeId) {
+        activeTab = data.tabs[i];
+        break;
+      }
+    }
+
+    var panel = document.createElement("article");
+    panel.className = "review-tab-panel";
+
+    var headline = document.createElement("h3");
+    headline.className = "review-tab-headline";
+    headline.innerHTML = activeTab.headlineAr || "";
+    panel.appendChild(headline);
+
+    if (activeTab.summaryNoteAr) {
+      var note = document.createElement("p");
+      note.className = "review-tab-note";
+      note.innerHTML = activeTab.summaryNoteAr;
+      panel.appendChild(note);
+    }
+
+    var blocks = Array.isArray(activeTab.blocks) ? activeTab.blocks : [];
+    for (var b = 0; b < blocks.length; b++) {
+      var blk = blocks[b];
+      var blkWrap = document.createElement("div");
+      blkWrap.className = "review-block";
+
+      if (blk.titleAr) {
+        var blkTitle = document.createElement("h4");
+        blkTitle.className = "review-block-title";
+        blkTitle.innerHTML = blk.titleAr;
+        blkWrap.appendChild(blkTitle);
+      }
+
+      if (blk.type === "table") {
+        var scroller = document.createElement("div");
+        scroller.className = "table-scroll";
+        var tbl = document.createElement("table");
+        tbl.className = "academic-table";
+        var thead = document.createElement("thead");
+        var headTr = document.createElement("tr");
+        for (var h = 0; h < blk.headers.length; h++) {
+          var th = document.createElement("th");
+          th.innerHTML = blk.headers[h];
+          headTr.appendChild(th);
+        }
+        thead.appendChild(headTr);
+        tbl.appendChild(thead);
+
+        var tbody = document.createElement("tbody");
+        for (var r = 0; r < blk.rows.length; r++) {
+          var tr = document.createElement("tr");
+          for (var c = 0; c < blk.rows[r].length; c++) {
+            var td = document.createElement("td");
+            td.innerHTML = blk.rows[r][c];
+            tr.appendChild(td);
+          }
+          tbody.appendChild(tr);
+        }
+        tbl.appendChild(tbody);
+        scroller.appendChild(tbl);
+        blkWrap.appendChild(scroller);
+      } else if (blk.type === "grid") {
+        var grid = document.createElement("div");
+        grid.className = "review-cards-grid";
+        for (var ci = 0; ci < blk.cards.length; ci++) {
+          var cd = blk.cards[ci];
+          var cardEl = document.createElement("div");
+          cardEl.className = "review-dense-card";
+          var ch4 = document.createElement("h4");
+          ch4.innerHTML = cd.headingAr || "";
+          cardEl.appendChild(ch4);
+          var ul = document.createElement("ul");
+          for (var bi = 0; bi < cd.bullets.length; bi++) {
+            var li = document.createElement("li");
+            li.innerHTML = cd.bullets[bi];
+            ul.appendChild(li);
+          }
+          cardEl.appendChild(ul);
+          grid.appendChild(cardEl);
+        }
+        blkWrap.appendChild(grid);
+      } else if (blk.type === "pointers") {
+        var pList = document.createElement("ul");
+        pList.className = "review-pointer-list";
+        for (var pi = 0; pi < blk.items.length; pi++) {
+          var pli = document.createElement("li");
+          pli.innerHTML = blk.items[pi];
+          pList.appendChild(pli);
+        }
+        blkWrap.appendChild(pList);
+      } else if (blk.type === "traps") {
+        var tGrid = document.createElement("div");
+        tGrid.className = "review-traps-grid";
+        for (var ti = 0; ti < blk.traps.length; ti++) {
+          var trap = blk.traps[ti];
+          var tCard = document.createElement("div");
+          tCard.className = "review-trap-card";
+
+          var tHead = document.createElement("div");
+          tHead.className = "review-trap-head";
+          var tNum = document.createElement("span");
+          tNum.className = "review-trap-num";
+          tNum.textContent = "TRAP #" + trap.num;
+          tHead.appendChild(tNum);
+
+          var tCh = document.createElement("span");
+          tCh.className = "review-trap-ch";
+          tCh.textContent = trap.chapter;
+          tHead.appendChild(tCh);
+          tCard.appendChild(tHead);
+
+          var tEn = document.createElement("div");
+          tEn.className = "review-trap-title";
+          tEn.dir = "ltr";
+          tEn.textContent = trap.trapEn;
+          tCard.appendChild(tEn);
+
+          var tFix = document.createElement("div");
+          tFix.className = "review-trap-fix";
+          tFix.innerHTML = trap.fixAr;
+          tCard.appendChild(tFix);
+
+          tGrid.appendChild(tCard);
+        }
+        blkWrap.appendChild(tGrid);
+      }
+
+      panel.appendChild(blkWrap);
+    }
+
+    rootEl.appendChild(panel);
+  }
+
+  /* --------------------------------------------------------------------------
    * Mode 5: Settings & Data Safety (Export / Import / Double-Confirm Reset)
    * ----------------------------------------------------------------------- */
 
@@ -2657,6 +3099,8 @@
       renderMockView();
       if (runtime.activeMode === "study") {
         renderStudyView();
+      } else if (runtime.activeMode === "review") {
+        renderReviewView();
       }
 
       runtime.status.importFeedback = {
@@ -2716,6 +3160,8 @@
     renderMistakesView();
     if (runtime.activeMode === "study") {
       renderStudyView();
+    } else if (runtime.activeMode === "review") {
+      renderReviewView();
     }
     runtime.status.importFeedback = null;
     setInlineStatus("settings-import-status", "");
@@ -2900,6 +3346,34 @@
           }
         });
       })(studyChBtns[sIdx]);
+    }
+
+    // Rapid Final Review tabs & Sniper CTA
+    var reviewTabBtns = document.querySelectorAll(".review-tab-btn");
+    for (var rIdx = 0; rIdx < reviewTabBtns.length; rIdx++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          var tabId = btn.getAttribute("data-review-tab");
+          if (tabId) {
+            runtime.review.activeTab = tabId;
+            renderReviewView();
+          }
+        });
+      })(reviewTabBtns[rIdx]);
+    }
+    var reviewJumpTrapsBtn = el("review-jump-traps-btn");
+    if (reviewJumpTrapsBtn) {
+      reviewJumpTrapsBtn.addEventListener("click", function () {
+        runtime.review.activeTab = "traps";
+        renderReviewView();
+      });
+    }
+    var reviewLaunchSniperBtn = el("review-launch-sniper-btn");
+    if (reviewLaunchSniperBtn) {
+      reviewLaunchSniperBtn.addEventListener("click", function () {
+        applyModeSwitch("mock");
+        startMockExam("sniper");
+      });
     }
 
     // Mode 5: Settings

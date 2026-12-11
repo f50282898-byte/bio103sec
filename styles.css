@@ -1605,3 +1605,248 @@ html[dir="rtl"] .timer-readout {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+ * Rapid High-Speed Final Review & 30-Question Sniper Exam
+ * ======================================================================== */
+
+.review-top-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-top-copy {
+  flex: 1 1 360px;
+}
+
+.review-top-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.review-tabs-bar .filter-group {
+  flex-wrap: wrap;
+}
+
+.review-content-root {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-tab-panel {
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: 3px;
+  padding: 16px 18px;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-arabic);
+}
+
+.review-tab-headline {
+  margin: 0 0 6px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy-primary);
+}
+
+.review-tab-note {
+  margin: 0 0 14px 0;
+  padding: 8px 12px;
+  background-color: var(--bg-strip);
+  border-right: 3px solid var(--navy-primary);
+  font-size: 13.5px;
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+html[dir="ltr"] .review-tab-note {
+  border-right: none;
+  border-left: 3px solid var(--navy-primary);
+}
+
+.review-block {
+  margin-top: 14px;
+}
+
+.review-block-title {
+  margin: 0 0 8px 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--navy-primary);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.review-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.review-dense-card {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: 3px;
+  padding: 11px 13px;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.review-dense-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  color: var(--navy-primary);
+}
+
+.review-dense-card ul,
+.review-pointer-list {
+  margin: 0;
+  padding: 0 18px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.review-pointer-list {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: 3px;
+  padding: 11px 26px 11px 13px;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.review-traps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 10px;
+}
+
+.review-trap-card {
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-right: 3px solid var(--wrong-fg);
+  border-radius: 3px;
+  padding: 10px 12px;
+}
+
+.review-trap-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.review-trap-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wrong-fg);
+  background-color: var(--wrong-bg);
+  border: 1px solid var(--wrong-fg);
+  border-radius: 2px;
+  padding: 1px 6px;
+}
+
+.review-trap-ch {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--navy-primary);
+  background-color: var(--bg-strip);
+  border: 1px solid var(--border-hairline);
+  border-radius: 2px;
+  padding: 1px 6px;
+}
+
+.review-trap-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy-primary);
+  direction: ltr;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.review-trap-fix {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-main);
+}
+
+.sniper-row-card {
+  border-color: var(--navy-primary);
+  background-color: var(--bg-strip);
+}
+
+.sniper-row-title {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy-primary);
+}
+
+#mock-sniper-container {
+  margin-bottom: 12px;
+}
+
+.sniper-badge-kicker {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background-color: var(--navy-primary);
+  border-radius: 2px;
+}
+
+.sniper-svg-wrap {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  border-radius: 2px;
+  padding: 6px;
+}
+
+.sniper-svg-wrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.verdict-banner {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border-radius: 3px;
+  border: 1px solid var(--border-hairline);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.verdict-banner-ready {
+  background-color: var(--correct-bg);
+  border-color: var(--correct-fg);
+  color: var(--correct-fg);
+}
+
+.verdict-banner-close {
+  background-color: var(--warn-bg);
+  border-color: var(--warn-fg);
+  color: var(--warn-fg);
+}
+
+.verdict-banner-needs {
+  background-color: var(--wrong-bg);
+  border-color: var(--wrong-fg);
+  color: var(--wrong-fg);
+}
